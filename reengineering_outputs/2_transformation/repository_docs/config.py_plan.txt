@@ -1,0 +1,13 @@
+REFACTORING PLAN FOR: config.py
+----------------------------------------
+The following lines contain Deep Nesting (12+ spaces).
+Action Required: Apply 'Guard Clauses' or Extract Methods.
+
+ - Line 68
+ - Line 70
+ - Line 66
+ - Line 68
+ - Line 106
+ - Line 112
+ - Line 114
+ - Line 117

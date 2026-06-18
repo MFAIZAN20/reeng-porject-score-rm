@@ -1,0 +1,14 @@
+REFACTORING PLAN FOR: processing.py
+----------------------------------------
+The following lines contain Deep Nesting (12+ spaces).
+Action Required: Apply 'Guard Clauses' or Extract Methods.
+
+ - Line 21
+ - Line 22
+ - Line 39
+ - Line 41
+ - Line 51
+ - Line 20
+ - Line 22
+ - Line 41
+ - Line 50

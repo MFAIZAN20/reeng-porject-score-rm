@@ -1,0 +1,5801 @@
+{
+  "model": "SCORE/RM",
+  "stage": "4_interpretation",
+  "generated_on": "2026-05-09",
+  "code_representation": "interpreted_function_manifest",
+  "note": "FF handoff is represented as interpreted function classifications; source code is referenced, not duplicated.",
+  "input_artifacts": {
+    "code": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code",
+    "metrics": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/metrics.txt",
+    "documentation": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/documentation.txt"
+  },
+  "summary": {
+    "files": 51,
+    "files_with_parse_errors": 0,
+    "functions_total": 439,
+    "pure_candidate": 273,
+    "global_state_dependent": 72,
+    "object_state_mutating": 54,
+    "io_or_side_effecting": 40
+  },
+  "files": [
+    {
+      "relative_path": "httpie/__main__.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/__main__.py",
+      "parse_error": null,
+      "module_globals": [],
+      "ff_input_for_next_stage": "httpie/__main__.py",
+      "functions": [
+        {
+          "name": "main",
+          "kind": "function",
+          "lineno": 6,
+          "end_lineno": 14,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/cli/argparser.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/cli/argparser.py",
+      "parse_error": null,
+      "module_globals": [],
+      "ff_input_for_next_stage": "httpie/cli/argparser.py",
+      "functions": [
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 42,
+          "end_lineno": 45,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_split_lines",
+          "kind": "function",
+          "lineno": 47,
+          "end_lineno": 49,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "add_usage",
+          "kind": "function",
+          "lineno": 51,
+          "end_lineno": 76,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 82,
+          "end_lineno": 87,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 4
+        },
+        {
+          "name": "parse_args",
+          "kind": "function",
+          "lineno": 90,
+          "end_lineno": 106,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 3
+        },
+        {
+          "name": "_print_message",
+          "kind": "function",
+          "lineno": 109,
+          "end_lineno": 125,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "parse_known_args",
+          "kind": "function",
+          "lineno": 129,
+          "end_lineno": 135,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 146,
+          "end_lineno": 148,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "parse_args",
+          "kind": "function",
+          "lineno": 151,
+          "end_lineno": 194,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 3
+        },
+        {
+          "name": "_process_request_type",
+          "kind": "function",
+          "lineno": 196,
+          "end_lineno": 203,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_process_url",
+          "kind": "function",
+          "lineno": 205,
+          "end_lineno": 225,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "os.path.basename"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_setup_standard_streams",
+          "kind": "function",
+          "lineno": 227,
+          "end_lineno": 267,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_process_ssl_cert",
+          "kind": "function",
+          "lineno": 269,
+          "end_lineno": 280,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_process_auth",
+          "kind": "function",
+          "lineno": 282,
+          "end_lineno": 355,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_apply_no_options",
+          "kind": "function",
+          "lineno": 357,
+          "end_lineno": 380,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "setattr"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_body_from_file",
+          "kind": "function",
+          "lineno": 382,
+          "end_lineno": 389,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_body_from_input",
+          "kind": "function",
+          "lineno": 391,
+          "end_lineno": 397,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_ensure_one_data_source",
+          "kind": "function",
+          "lineno": 399,
+          "end_lineno": 407,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_guess_method",
+          "kind": "function",
+          "lineno": 409,
+          "end_lineno": 446,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_parse_items",
+          "kind": "function",
+          "lineno": 448,
+          "end_lineno": 490,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_process_output_options",
+          "kind": "function",
+          "lineno": 492,
+          "end_lineno": 529,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "check_options",
+          "kind": "function",
+          "lineno": 499,
+          "end_lineno": 502,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_process_pretty_options",
+          "kind": "function",
+          "lineno": 531,
+          "end_lineno": 540,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_process_download_options",
+          "kind": "function",
+          "lineno": 542,
+          "end_lineno": 552,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_process_format_options",
+          "kind": "function",
+          "lineno": 554,
+          "end_lineno": 559,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "print_manual",
+          "kind": "function",
+          "lineno": 561,
+          "end_lineno": 573,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "print_usage",
+          "kind": "function",
+          "lineno": 575,
+          "end_lineno": 596,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "error",
+          "kind": "function",
+          "lineno": 598,
+          "end_lineno": 613,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/cli/argtypes.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/cli/argtypes.py",
+      "parse_error": null,
+      "module_globals": [
+        "PARSED_DEFAULT_FORMAT_OPTIONS",
+        "parse_auth"
+      ],
+      "ff_input_for_next_stage": "httpie/cli/argtypes.py",
+      "functions": [
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 15,
+          "end_lineno": 19,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 4
+        },
+        {
+          "name": "__eq__",
+          "kind": "function",
+          "lineno": 21,
+          "end_lineno": 22,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__repr__",
+          "kind": "function",
+          "lineno": 24,
+          "end_lineno": 25,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 30,
+          "end_lineno": 31,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 1
+        },
+        {
+          "name": "__call__",
+          "kind": "function",
+          "lineno": 33,
+          "end_lineno": 38,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__repr__",
+          "kind": "function",
+          "lineno": 44,
+          "end_lineno": 45,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 58,
+          "end_lineno": 62,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 2
+        },
+        {
+          "name": "__call__",
+          "kind": "function",
+          "lineno": 64,
+          "end_lineno": 108,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "tokenize",
+          "kind": "function",
+          "lineno": 110,
+          "end_lineno": 130,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_prompt_password",
+          "kind": "function",
+          "lineno": 134,
+          "end_lineno": 140,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "sys.stderr.write"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_getpass",
+          "kind": "function",
+          "lineno": 143,
+          "end_lineno": 145,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 151,
+          "end_lineno": 152,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 1
+        },
+        {
+          "name": "prompt_password",
+          "kind": "function",
+          "lineno": 154,
+          "end_lineno": 155,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 1
+        },
+        {
+          "name": "has_password",
+          "kind": "function",
+          "lineno": 161,
+          "end_lineno": 162,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "prompt_password",
+          "kind": "function",
+          "lineno": 164,
+          "end_lineno": 165,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 1
+        },
+        {
+          "name": "__call__",
+          "kind": "function",
+          "lineno": 173,
+          "end_lineno": 188,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "readable_file_arg",
+          "kind": "function",
+          "lineno": 194,
+          "end_lineno": 199,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "open"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "parse_format_options",
+          "kind": "function",
+          "lineno": 202,
+          "end_lineno": 253,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "response_charset_type",
+          "kind": "function",
+          "lineno": 262,
+          "end_lineno": 268,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "response_mime_type",
+          "kind": "function",
+          "lineno": 271,
+          "end_lineno": 275,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/cli/definition.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/cli/definition.py",
+      "parse_error": null,
+      "module_globals": [
+        "CIPHERS_CURRENT_DEFAULTS",
+        "IS_MAN_PAGE",
+        "_sorted_kwargs",
+        "_unsorted_kwargs",
+        "authentication",
+        "content_types",
+        "network",
+        "options",
+        "output_options",
+        "output_processing",
+        "parser",
+        "positional_arguments",
+        "processing_options",
+        "session_name_validator",
+        "sessions",
+        "ssl",
+        "troubleshooting"
+      ],
+      "ff_input_for_next_stage": "httpie/cli/definition.py",
+      "functions": [
+        {
+          "name": "format_style_help",
+          "kind": "function",
+          "lineno": 249,
+          "end_lineno": 277,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "format_auth_help",
+          "kind": "function",
+          "lineno": 626,
+          "end_lineno": 666,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/cli/dicts.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/cli/dicts.py",
+      "parse_error": null,
+      "module_globals": [],
+      "ff_input_for_next_stage": "httpie/cli/dicts.py",
+      "functions": [
+        {
+          "name": "add",
+          "kind": "function",
+          "lineno": 18,
+          "end_lineno": 36,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "remove_item",
+          "kind": "function",
+          "lineno": 38,
+          "end_lineno": 46,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__setitem__",
+          "kind": "function",
+          "lineno": 56,
+          "end_lineno": 71,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "items",
+          "kind": "function",
+          "lineno": 73,
+          "end_lineno": 78,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/cli/nested_json/errors.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/cli/nested_json/errors.py",
+      "parse_error": null,
+      "module_globals": [],
+      "ff_input_for_next_stage": "httpie/cli/nested_json/errors.py",
+      "functions": [
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 7,
+          "end_lineno": 17,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 4
+        },
+        {
+          "name": "__str__",
+          "kind": "function",
+          "lineno": 19,
+          "end_lineno": 27,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/cli/nested_json/interpret.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/cli/nested_json/interpret.py",
+      "parse_error": null,
+      "module_globals": [
+        "JSONType",
+        "JSON_TYPE_MAPPING",
+        "__all__"
+      ],
+      "ff_input_for_next_stage": "httpie/cli/nested_json/interpret.py",
+      "functions": [
+        {
+          "name": "interpret_nested_json",
+          "kind": "function",
+          "lineno": 23,
+          "end_lineno": 27,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "interpret",
+          "kind": "function",
+          "lineno": 30,
+          "end_lineno": 104,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "JSONType",
+            "JSON_TYPE_MAPPING"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "type_check",
+          "kind": "function",
+          "lineno": 36,
+          "end_lineno": 58,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "JSONType",
+            "JSON_TYPE_MAPPING"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "object_for",
+          "kind": "function",
+          "lineno": 60,
+          "end_lineno": 66,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "wrap_with_dict",
+          "kind": "function",
+          "lineno": 107,
+          "end_lineno": 116,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "unwrap_top_level_list_if_needed",
+          "kind": "function",
+          "lineno": 119,
+          "end_lineno": 129,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/cli/nested_json/parse.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/cli/nested_json/parse.py",
+      "parse_error": null,
+      "module_globals": [
+        "__all__"
+      ],
+      "ff_input_for_next_stage": "httpie/cli/nested_json/parse.py",
+      "functions": [
+        {
+          "name": "parse",
+          "kind": "function",
+          "lineno": 23,
+          "end_lineno": 124,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "can_advance",
+          "kind": "function",
+          "lineno": 42,
+          "end_lineno": 43,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "expect",
+          "kind": "function",
+          "lineno": 46,
+          "end_lineno": 67,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "parse_root",
+          "kind": "function",
+          "lineno": 70,
+          "end_lineno": 104,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "tokenize",
+          "kind": "function",
+          "lineno": 127,
+          "end_lineno": 178,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "send_buffer",
+          "kind": "function",
+          "lineno": 132,
+          "end_lineno": 157,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "can_advance",
+          "kind": "function",
+          "lineno": 159,
+          "end_lineno": 160,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "check_escaped_int",
+          "kind": "function",
+          "lineno": 181,
+          "end_lineno": 189,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "assert_cant_happen",
+          "kind": "function",
+          "lineno": 192,
+          "end_lineno": 193,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/cli/nested_json/tokens.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/cli/nested_json/tokens.py",
+      "parse_error": null,
+      "module_globals": [
+        "BACKSLASH",
+        "CLOSE_BRACKET",
+        "EMPTY_STRING",
+        "HIGHLIGHTER",
+        "LITERAL_TOKENS",
+        "OPEN_BRACKET",
+        "OPERATORS",
+        "SPECIAL_CHARS"
+      ],
+      "ff_input_for_next_stage": "httpie/cli/nested_json/tokens.py",
+      "functions": [
+        {
+          "name": "to_name",
+          "kind": "function",
+          "lineno": 18,
+          "end_lineno": 23,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "OPERATORS"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "to_string",
+          "kind": "function",
+          "lineno": 51,
+          "end_lineno": 52,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 56,
+          "end_lineno": 66,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 4
+        },
+        {
+          "name": "reconstruct",
+          "kind": "function",
+          "lineno": 68,
+          "end_lineno": 76,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "CLOSE_BRACKET",
+            "OPEN_BRACKET"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/cli/options.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/cli/options.py",
+      "parse_error": null,
+      "module_globals": [
+        "ARGPARSE_IGNORE_KEYS",
+        "ARGPARSE_QUALIFIER_MAP",
+        "JSON_DIRECT_MIRROR_OPTIONS",
+        "JSON_QUALIFIER_TO_OPTIONS",
+        "PARSER_SPEC_VERSION",
+        "ParserType"
+      ],
+      "ff_input_for_next_stage": "httpie/cli/options.py",
+      "functions": [
+        {
+          "name": "map_qualifiers",
+          "kind": "function",
+          "lineno": 19,
+          "end_lineno": 25,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "drop_keys",
+          "kind": "function",
+          "lineno": 28,
+          "end_lineno": 35,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "finalize",
+          "kind": "function",
+          "lineno": 50,
+          "end_lineno": 57,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 2
+        },
+        {
+          "name": "add_group",
+          "kind": "function",
+          "lineno": 59,
+          "end_lineno": 62,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "serialize",
+          "kind": "function",
+          "lineno": 64,
+          "end_lineno": 69,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "finalize",
+          "kind": "function",
+          "lineno": 79,
+          "end_lineno": 81,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 1
+        },
+        {
+          "name": "add_argument",
+          "kind": "function",
+          "lineno": 83,
+          "end_lineno": 87,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "serialize",
+          "kind": "function",
+          "lineno": 89,
+          "end_lineno": 95,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "post_init",
+          "kind": "function",
+          "lineno": 102,
+          "end_lineno": 111,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "serialize",
+          "kind": "function",
+          "lineno": 113,
+          "end_lineno": 165,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "JSON_DIRECT_MIRROR_OPTIONS",
+            "JSON_QUALIFIER_TO_OPTIONS"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "is_positional",
+          "kind": "function",
+          "lineno": 168,
+          "end_lineno": 169,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "is_hidden",
+          "kind": "function",
+          "lineno": 172,
+          "end_lineno": 173,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__getattr__",
+          "kind": "function",
+          "lineno": 175,
+          "end_lineno": 179,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "to_argparse",
+          "kind": "function",
+          "lineno": 193,
+          "end_lineno": 221,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "ARGPARSE_IGNORE_KEYS",
+            "ARGPARSE_QUALIFIER_MAP",
+            "ParserType"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "to_data",
+          "kind": "function",
+          "lineno": 238,
+          "end_lineno": 239,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "PARSER_SPEC_VERSION"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "parser_to_parser_spec",
+          "kind": "function",
+          "lineno": 242,
+          "end_lineno": 249,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/cli/requestitems.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/cli/requestitems.py",
+      "parse_error": null,
+      "module_globals": [
+        "JSONType"
+      ],
+      "ff_input_for_next_stage": "httpie/cli/requestitems.py",
+      "functions": [
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 26,
+          "end_lineno": 34,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 7
+        },
+        {
+          "name": "from_args",
+          "kind": "function",
+          "lineno": 37,
+          "end_lineno": 120,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "process_header_arg",
+          "kind": "function",
+          "lineno": 126,
+          "end_lineno": 127,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "process_embed_header_arg",
+          "kind": "function",
+          "lineno": 130,
+          "end_lineno": 131,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "process_empty_header_arg",
+          "kind": "function",
+          "lineno": 134,
+          "end_lineno": 139,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "process_query_param_arg",
+          "kind": "function",
+          "lineno": 142,
+          "end_lineno": 143,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "process_embed_query_param_arg",
+          "kind": "function",
+          "lineno": 146,
+          "end_lineno": 147,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "process_file_upload_arg",
+          "kind": "function",
+          "lineno": 150,
+          "end_lineno": 162,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "open",
+            "os.path.basename",
+            "os.path.expanduser"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "convert_json_value_to_form_if_needed",
+          "kind": "function",
+          "lineno": 165,
+          "end_lineno": 186,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "JSONType"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "wrapper",
+          "kind": "function",
+          "lineno": 176,
+          "end_lineno": 184,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "process_data_item_arg",
+          "kind": "function",
+          "lineno": 189,
+          "end_lineno": 190,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "process_data_embed_file_contents_arg",
+          "kind": "function",
+          "lineno": 193,
+          "end_lineno": 194,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "process_data_embed_raw_json_file_arg",
+          "kind": "function",
+          "lineno": 197,
+          "end_lineno": 200,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "JSONType"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "process_data_raw_json_embed_arg",
+          "kind": "function",
+          "lineno": 203,
+          "end_lineno": 205,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "JSONType"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "process_data_nested_json_embed_args",
+          "kind": "function",
+          "lineno": 208,
+          "end_lineno": 209,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "JSONType"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "load_text_file",
+          "kind": "function",
+          "lineno": 212,
+          "end_lineno": 223,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "open",
+            "os.path.expanduser"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "load_json",
+          "kind": "function",
+          "lineno": 226,
+          "end_lineno": 230,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "JSONType"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/cli/utils.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/cli/utils.py",
+      "parse_error": null,
+      "module_globals": [
+        "T"
+      ],
+      "ff_input_for_next_stage": "httpie/cli/utils.py",
+      "functions": [
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 8,
+          "end_lineno": 21,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__call__",
+          "kind": "function",
+          "lineno": 23,
+          "end_lineno": 25,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 29,
+          "end_lineno": 47,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "T"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 6
+        },
+        {
+          "name": "load",
+          "kind": "function",
+          "lineno": 49,
+          "end_lineno": 54,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "T"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 1
+        },
+        {
+          "name": "help",
+          "kind": "function",
+          "lineno": 57,
+          "end_lineno": 63,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 1
+        },
+        {
+          "name": "help",
+          "kind": "function",
+          "lineno": 66,
+          "end_lineno": 67,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 1
+        },
+        {
+          "name": "__contains__",
+          "kind": "function",
+          "lineno": 69,
+          "end_lineno": 70,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__iter__",
+          "kind": "function",
+          "lineno": 72,
+          "end_lineno": 76,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "T"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__call__",
+          "kind": "function",
+          "lineno": 78,
+          "end_lineno": 79,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "setattr"
+          ],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/client.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/client.py",
+      "parse_error": null,
+      "module_globals": [
+        "DEFAULT_UA",
+        "FORM_CONTENT_TYPE",
+        "IGNORE_CONTENT_LENGTH_METHODS",
+        "JSON_ACCEPT",
+        "JSON_CONTENT_TYPE"
+      ],
+      "ff_input_for_next_stage": "httpie/client.py",
+      "functions": [
+        {
+          "name": "collect_messages",
+          "kind": "function",
+          "lineno": 43,
+          "end_lineno": 140,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "httpie_session.save",
+            "requests.Request"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "max_headers",
+          "kind": "function",
+          "lineno": 145,
+          "end_lineno": 153,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "build_requests_session",
+          "kind": "function",
+          "lineno": 156,
+          "end_lineno": 184,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "requests.Session"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "dump_request",
+          "kind": "function",
+          "lineno": 187,
+          "end_lineno": 189,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "sys.stderr.write"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "finalize_headers",
+          "kind": "function",
+          "lineno": 192,
+          "end_lineno": 209,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "transform_headers",
+          "kind": "function",
+          "lineno": 212,
+          "end_lineno": 230,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "IGNORE_CONTENT_LENGTH_METHODS"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "apply_missing_repeated_headers",
+          "kind": "function",
+          "lineno": 233,
+          "end_lineno": 260,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "make_default_headers",
+          "kind": "function",
+          "lineno": 263,
+          "end_lineno": 278,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "DEFAULT_UA",
+            "FORM_CONTENT_TYPE",
+            "JSON_ACCEPT",
+            "JSON_CONTENT_TYPE"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "make_send_kwargs",
+          "kind": "function",
+          "lineno": 281,
+          "end_lineno": 285,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "make_send_kwargs_mergeable_from_env",
+          "kind": "function",
+          "lineno": 288,
+          "end_lineno": 311,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "json_dict_to_request_body",
+          "kind": "function",
+          "lineno": 314,
+          "end_lineno": 322,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "make_request_kwargs",
+          "kind": "function",
+          "lineno": 325,
+          "end_lineno": 374,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "ensure_path_as_is",
+          "kind": "function",
+          "lineno": 377,
+          "end_lineno": 400,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/compat.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/compat.py",
+      "parse_error": null,
+      "module_globals": [
+        "MAX_SUPPORTED_PY_VERSION",
+        "MIN_SUPPORTED_PY_VERSION",
+        "is_frozen",
+        "is_windows"
+      ],
+      "ff_input_for_next_stage": "httpie/compat.py",
+      "functions": [
+        {
+          "name": "func",
+          "kind": "function",
+          "lineno": 38,
+          "end_lineno": 42,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 44,
+          "end_lineno": 46,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 2
+        },
+        {
+          "name": "__set_name__",
+          "kind": "function",
+          "lineno": 48,
+          "end_lineno": 56,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 2
+        },
+        {
+          "name": "__get__",
+          "kind": "function",
+          "lineno": 58,
+          "end_lineno": 67,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "find_entry_points",
+          "kind": "function",
+          "lineno": 79,
+          "end_lineno": 83,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "get_dist_name",
+          "kind": "function",
+          "lineno": 86,
+          "end_lineno": 101,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "ensure_default_certs_loaded",
+          "kind": "function",
+          "lineno": 104,
+          "end_lineno": 113,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/config.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/config.py",
+      "parse_error": null,
+      "module_globals": [
+        "DEFAULT_CONFIG_DIR",
+        "DEFAULT_CONFIG_DIRNAME",
+        "DEFAULT_RELATIVE_LEGACY_CONFIG_DIR",
+        "DEFAULT_RELATIVE_XDG_CONFIG_HOME",
+        "DEFAULT_WINDOWS_CONFIG_DIR",
+        "ENV_HTTPIE_CONFIG_DIR",
+        "ENV_XDG_CONFIG_HOME"
+      ],
+      "ff_input_for_next_stage": "httpie/config.py",
+      "functions": [
+        {
+          "name": "get_default_config_dir",
+          "kind": "function",
+          "lineno": 20,
+          "end_lineno": 55,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "DEFAULT_CONFIG_DIRNAME",
+            "DEFAULT_RELATIVE_LEGACY_CONFIG_DIR",
+            "DEFAULT_RELATIVE_XDG_CONFIG_HOME",
+            "DEFAULT_WINDOWS_CONFIG_DIR",
+            "ENV_HTTPIE_CONFIG_DIR",
+            "ENV_XDG_CONFIG_HOME"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [
+            "os.environ.get"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "read_raw_config",
+          "kind": "function",
+          "lineno": 65,
+          "end_lineno": 77,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 85,
+          "end_lineno": 87,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 1
+        },
+        {
+          "name": "ensure_directory",
+          "kind": "function",
+          "lineno": 89,
+          "end_lineno": 90,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "is_new",
+          "kind": "function",
+          "lineno": 92,
+          "end_lineno": 93,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "pre_process_data",
+          "kind": "function",
+          "lineno": 95,
+          "end_lineno": 97,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "post_process_data",
+          "kind": "function",
+          "lineno": 99,
+          "end_lineno": 101,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "load",
+          "kind": "function",
+          "lineno": 103,
+          "end_lineno": 108,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "save",
+          "kind": "function",
+          "lineno": 110,
+          "end_lineno": 128,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "self.path.write_text"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "version",
+          "kind": "function",
+          "lineno": 131,
+          "end_lineno": 134,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 143,
+          "end_lineno": 146,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "DEFAULT_CONFIG_DIR"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 1
+        },
+        {
+          "name": "default_options",
+          "kind": "function",
+          "lineno": 149,
+          "end_lineno": 150,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_configured_path",
+          "kind": "function",
+          "lineno": 152,
+          "end_lineno": 155,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "plugins_dir",
+          "kind": "function",
+          "lineno": 158,
+          "end_lineno": 159,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "version_info_file",
+          "kind": "function",
+          "lineno": 162,
+          "end_lineno": 163,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "developer_mode",
+          "kind": "function",
+          "lineno": 166,
+          "end_lineno": 172,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/context.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/context.py",
+      "parse_error": null,
+      "module_globals": [
+        "LOG_LEVEL_COLORS",
+        "LOG_LEVEL_DISPLAY_THRESHOLDS"
+      ],
+      "ff_input_for_next_stage": "httpie/context.py",
+      "functions": [
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 93,
+          "end_lineno": 121,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 5
+        },
+        {
+          "name": "__str__",
+          "kind": "function",
+          "lineno": 123,
+          "end_lineno": 132,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__repr__",
+          "kind": "function",
+          "lineno": 134,
+          "end_lineno": 135,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "config",
+          "kind": "function",
+          "lineno": 140,
+          "end_lineno": 149,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 1
+        },
+        {
+          "name": "devnull",
+          "kind": "function",
+          "lineno": 152,
+          "end_lineno": 155,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "open"
+          ],
+          "self_state_writes": 1
+        },
+        {
+          "name": "as_silent",
+          "kind": "function",
+          "lineno": 158,
+          "end_lineno": 168,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 4
+        },
+        {
+          "name": "log_error",
+          "kind": "function",
+          "lineno": 170,
+          "end_lineno": 182,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "LOG_LEVEL_COLORS",
+            "LOG_LEVEL_DISPLAY_THRESHOLDS"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "apply_warnings_filter",
+          "kind": "function",
+          "lineno": 184,
+          "end_lineno": 186,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "LOG_LEVEL_DISPLAY_THRESHOLDS"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_make_rich_console",
+          "kind": "function",
+          "lineno": 188,
+          "end_lineno": 205,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "rich_console",
+          "kind": "function",
+          "lineno": 212,
+          "end_lineno": 213,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "rich_error_console",
+          "kind": "function",
+          "lineno": 216,
+          "end_lineno": 217,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/cookies.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/cookies.py",
+      "parse_error": null,
+      "module_globals": [
+        "_LOCALHOST",
+        "_LOCALHOST_SUFFIX"
+      ],
+      "ff_input_for_next_stage": "httpie/cookies.py",
+      "functions": [
+        {
+          "name": "return_ok_secure",
+          "kind": "function",
+          "lineno": 9,
+          "end_lineno": 20,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_is_local_host",
+          "kind": "function",
+          "lineno": 22,
+          "end_lineno": 25,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "_LOCALHOST",
+            "_LOCALHOST_SUFFIX"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/core.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/core.py",
+      "parse_error": null,
+      "module_globals": [],
+      "ff_input_for_next_stage": "httpie/core.py",
+      "functions": [
+        {
+          "name": "raw_main",
+          "kind": "function",
+          "lineno": 32,
+          "end_lineno": 143,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "env.stderr.write",
+            "os.path.basename"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "handle_generic_error",
+          "kind": "function",
+          "lineno": 54,
+          "end_lineno": 67,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "main",
+          "kind": "function",
+          "lineno": 146,
+          "end_lineno": 167,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "program",
+          "kind": "function",
+          "lineno": 170,
+          "end_lineno": 267,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "separate",
+          "kind": "function",
+          "lineno": 182,
+          "end_lineno": 183,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "request_body_read_callback",
+          "kind": "function",
+          "lineno": 185,
+          "end_lineno": 200,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "print_debug_info",
+          "kind": "function",
+          "lineno": 270,
+          "end_lineno": 282,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "env.stderr.write",
+            "env.stderr.writelines"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "decode_raw_args",
+          "kind": "function",
+          "lineno": 285,
+          "end_lineno": 298,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/downloads.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/downloads.py",
+      "parse_error": null,
+      "module_globals": [
+        "PARTIAL_CONTENT"
+      ],
+      "ff_input_for_next_stage": "httpie/downloads.py",
+      "functions": [
+        {
+          "name": "parse_content_range",
+          "kind": "function",
+          "lineno": 27,
+          "end_lineno": 82,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "filename_from_content_disposition",
+          "kind": "function",
+          "lineno": 85,
+          "end_lineno": 103,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "os.path.basename"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "filename_from_url",
+          "kind": "function",
+          "lineno": 106,
+          "end_lineno": 123,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "os.path.basename"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "trim_filename",
+          "kind": "function",
+          "lineno": 126,
+          "end_lineno": 134,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "os.path.splitext"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "get_filename_max_length",
+          "kind": "function",
+          "lineno": 137,
+          "end_lineno": 141,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "os.pathconf"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "trim_filename_if_needed",
+          "kind": "function",
+          "lineno": 144,
+          "end_lineno": 148,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "get_unique_filename",
+          "kind": "function",
+          "lineno": 151,
+          "end_lineno": 159,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 164,
+          "end_lineno": 184,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 5
+        },
+        {
+          "name": "pre_request",
+          "kind": "function",
+          "lineno": 186,
+          "end_lineno": 200,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "os.path.getsize"
+          ],
+          "self_state_writes": 1
+        },
+        {
+          "name": "start",
+          "kind": "function",
+          "lineno": 202,
+          "end_lineno": 260,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "PARTIAL_CONTENT"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 2
+        },
+        {
+          "name": "finish",
+          "kind": "function",
+          "lineno": 262,
+          "end_lineno": 265,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 1
+        },
+        {
+          "name": "failed",
+          "kind": "function",
+          "lineno": 267,
+          "end_lineno": 268,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "interrupted",
+          "kind": "function",
+          "lineno": 271,
+          "end_lineno": 276,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "chunk_downloaded",
+          "kind": "function",
+          "lineno": 278,
+          "end_lineno": 286,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_get_output_file_from_response",
+          "kind": "function",
+          "lineno": 289,
+          "end_lineno": 304,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "open"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 310,
+          "end_lineno": 316,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 6
+        },
+        {
+          "name": "started",
+          "kind": "function",
+          "lineno": 318,
+          "end_lineno": 323,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 4
+        },
+        {
+          "name": "start_display",
+          "kind": "function",
+          "lineno": 325,
+          "end_lineno": 347,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 3
+        },
+        {
+          "name": "chunk_downloaded",
+          "kind": "function",
+          "lineno": 349,
+          "end_lineno": 352,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 1
+        },
+        {
+          "name": "has_finished",
+          "kind": "function",
+          "lineno": 355,
+          "end_lineno": 356,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "time_spent",
+          "kind": "function",
+          "lineno": 359,
+          "end_lineno": 366,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "finished",
+          "kind": "function",
+          "lineno": 368,
+          "end_lineno": 373,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 1
+        },
+        {
+          "name": "terminate",
+          "kind": "function",
+          "lineno": 375,
+          "end_lineno": 377,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/encoding.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/encoding.py",
+      "parse_error": null,
+      "module_globals": [
+        "ContentBytes",
+        "UTF8"
+      ],
+      "ff_input_for_next_stage": "httpie/encoding.py",
+      "functions": [
+        {
+          "name": "detect_encoding",
+          "kind": "function",
+          "lineno": 11,
+          "end_lineno": 29,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "ContentBytes",
+            "UTF8"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "smart_decode",
+          "kind": "function",
+          "lineno": 32,
+          "end_lineno": 41,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "ContentBytes"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "smart_encode",
+          "kind": "function",
+          "lineno": 44,
+          "end_lineno": 50,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/internal/daemons.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/internal/daemons.py",
+      "parse_error": null,
+      "module_globals": [
+        "ProcessContext"
+      ],
+      "ff_input_for_next_stage": "httpie/internal/daemons.py",
+      "functions": [
+        {
+          "name": "_start_process",
+          "kind": "function",
+          "lineno": 22,
+          "end_lineno": 29,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_spawn_windows",
+          "kind": "function",
+          "lineno": 32,
+          "end_lineno": 52,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "ProcessContext"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_spawn_posix",
+          "kind": "function",
+          "lineno": 55,
+          "end_lineno": 99,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "ProcessContext"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [
+            "os._exit",
+            "os.environ.update",
+            "os.fork",
+            "os.setsid"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_spawn",
+          "kind": "function",
+          "lineno": 102,
+          "end_lineno": 109,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "ProcessContext"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "spawn_daemon",
+          "kind": "function",
+          "lineno": 112,
+          "end_lineno": 121,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "os.environ.copy",
+            "os.path.abspath",
+            "os.path.dirname"
+          ],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/internal/update_warnings.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/internal/update_warnings.py",
+      "parse_error": null,
+      "module_globals": [
+        "ALREADY_UP_TO_DATE_MESSAGE",
+        "FETCH_INTERVAL",
+        "PACKAGE_INDEX_LINK",
+        "UPDATE_MESSAGE_FORMAT",
+        "WARN_INTERVAL"
+      ],
+      "ff_input_for_next_stage": "httpie/internal/update_warnings.py",
+      "functions": [
+        {
+          "name": "_read_data_error_free",
+          "kind": "function",
+          "lineno": 31,
+          "end_lineno": 37,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "open"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_fetch_updates",
+          "kind": "function",
+          "lineno": 40,
+          "end_lineno": 52,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "PACKAGE_INDEX_LINK"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [
+            "requests.get"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "fetch_updates",
+          "kind": "function",
+          "lineno": 55,
+          "end_lineno": 59,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "maybe_fetch_updates",
+          "kind": "function",
+          "lineno": 62,
+          "end_lineno": 75,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "FETCH_INTERVAL"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_get_suppress_context",
+          "kind": "function",
+          "lineno": 78,
+          "end_lineno": 88,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_update_checker",
+          "kind": "function",
+          "lineno": 91,
+          "end_lineno": 104,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "wrapper",
+          "kind": "function",
+          "lineno": 97,
+          "end_lineno": 102,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_get_update_status",
+          "kind": "function",
+          "lineno": 107,
+          "end_lineno": 133,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "UPDATE_MESSAGE_FORMAT"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "get_update_status",
+          "kind": "function",
+          "lineno": 136,
+          "end_lineno": 137,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "ALREADY_UP_TO_DATE_MESSAGE"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "check_updates",
+          "kind": "function",
+          "lineno": 141,
+          "end_lineno": 171,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "WARN_INTERVAL"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/legacy/v3_1_0_session_cookie_format.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/legacy/v3_1_0_session_cookie_format.py",
+      "parse_error": null,
+      "module_globals": [
+        "INSECURE_COOKIE_JAR_WARNING",
+        "INSECURE_COOKIE_JAR_WARNING_FOR_NAMED_SESSIONS",
+        "INSECURE_COOKIE_SECURITY_LINK"
+      ],
+      "ff_input_for_next_stage": "httpie/legacy/v3_1_0_session_cookie_format.py",
+      "functions": [
+        {
+          "name": "pre_process",
+          "kind": "function",
+          "lineno": 36,
+          "end_lineno": 64,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "INSECURE_COOKIE_JAR_WARNING",
+            "INSECURE_COOKIE_JAR_WARNING_FOR_NAMED_SESSIONS",
+            "INSECURE_COOKIE_SECURITY_LINK"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "post_process",
+          "kind": "function",
+          "lineno": 67,
+          "end_lineno": 81,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "fix_layout",
+          "kind": "function",
+          "lineno": 84,
+          "end_lineno": 100,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/legacy/v3_2_0_session_header_format.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/legacy/v3_2_0_session_header_format.py",
+      "parse_error": null,
+      "module_globals": [
+        "OLD_HEADER_STORE_LINK",
+        "OLD_HEADER_STORE_WARNING",
+        "OLD_HEADER_STORE_WARNING_FOR_NAMED_SESSIONS"
+      ],
+      "ff_input_for_next_stage": "httpie/legacy/v3_2_0_session_header_format.py",
+      "functions": [
+        {
+          "name": "pre_process",
+          "kind": "function",
+          "lineno": 26,
+          "end_lineno": 46,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "OLD_HEADER_STORE_LINK",
+            "OLD_HEADER_STORE_WARNING",
+            "OLD_HEADER_STORE_WARNING_FOR_NAMED_SESSIONS"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "post_process",
+          "kind": "function",
+          "lineno": 49,
+          "end_lineno": 64,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "fix_layout",
+          "kind": "function",
+          "lineno": 67,
+          "end_lineno": 73,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/manager/__main__.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/manager/__main__.py",
+      "parse_error": null,
+      "module_globals": [],
+      "ff_input_for_next_stage": "httpie/manager/__main__.py",
+      "functions": [
+        {
+          "name": "is_http_command",
+          "kind": "function",
+          "lineno": 12,
+          "end_lineno": 29,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "main",
+          "kind": "function",
+          "lineno": 32,
+          "end_lineno": 48,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "env.stderr.write"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "program",
+          "kind": "function",
+          "lineno": 51,
+          "end_lineno": 57,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/manager/cli.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/manager/cli.py",
+      "parse_error": null,
+      "module_globals": [
+        "CLI_SESSION_UPGRADE_FLAGS",
+        "COMMANDS",
+        "man_page_hint",
+        "options",
+        "parser"
+      ],
+      "ff_input_for_next_stage": "httpie/manager/cli.py",
+      "functions": [
+        {
+          "name": "missing_subcommand",
+          "kind": "function",
+          "lineno": 95,
+          "end_lineno": 102,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "COMMANDS"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "generate_subparsers",
+          "kind": "function",
+          "lineno": 105,
+          "end_lineno": 126,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/manager/compat.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/manager/compat.py",
+      "parse_error": null,
+      "module_globals": [],
+      "ff_input_for_next_stage": "httpie/manager/compat.py",
+      "functions": [
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 13,
+          "end_lineno": 15,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 2
+        },
+        {
+          "name": "_discover_system_pip",
+          "kind": "function",
+          "lineno": 18,
+          "end_lineno": 42,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "subprocess.check_output"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_check_pip_version",
+          "kind": "function",
+          "lineno": 25,
+          "end_lineno": 31,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "subprocess.check_output"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_run_pip_subprocess",
+          "kind": "function",
+          "lineno": 45,
+          "end_lineno": 59,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "subprocess.run"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "run_pip",
+          "kind": "function",
+          "lineno": 62,
+          "end_lineno": 68,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/manager/tasks/plugins.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/manager/tasks/plugins.py",
+      "parse_error": null,
+      "module_globals": [
+        "PEP_503"
+      ],
+      "ff_input_for_next_stage": "httpie/manager/tasks/plugins.py",
+      "functions": [
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 23,
+          "end_lineno": 28,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 3
+        },
+        {
+          "name": "setup_plugins_dir",
+          "kind": "function",
+          "lineno": 30,
+          "end_lineno": 43,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "self.env.stderr.write"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "fail",
+          "kind": "function",
+          "lineno": 45,
+          "end_lineno": 58,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "self.env.stderr.write"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_install",
+          "kind": "function",
+          "lineno": 60,
+          "end_lineno": 103,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "self.env.stderr.write",
+            "self.env.stdout.write"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "install",
+          "kind": "function",
+          "lineno": 105,
+          "end_lineno": 109,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "self.env.stdout.write"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_clear_metadata",
+          "kind": "function",
+          "lineno": 111,
+          "end_lineno": 130,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "PEP_503"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "upgrade",
+          "kind": "function",
+          "lineno": 132,
+          "end_lineno": 146,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "self.env.stdout.write"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_uninstall",
+          "kind": "function",
+          "lineno": 148,
+          "end_lineno": 182,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "os.unlink",
+            "self.env.stdout.write"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "uninstall",
+          "kind": "function",
+          "lineno": 184,
+          "end_lineno": 194,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "list",
+          "kind": "function",
+          "lineno": 196,
+          "end_lineno": 215,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "self.env.stdout.write"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "run",
+          "kind": "function",
+          "lineno": 217,
+          "end_lineno": 237,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "cli_plugins",
+          "kind": "function",
+          "lineno": 240,
+          "end_lineno": 248,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/manager/tasks/sessions.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/manager/tasks/sessions.py",
+      "parse_error": null,
+      "module_globals": [
+        "FIXERS_TO_VERSIONS"
+      ],
+      "ff_input_for_next_stage": "httpie/manager/tasks/sessions.py",
+      "functions": [
+        {
+          "name": "cli_sessions",
+          "kind": "function",
+          "lineno": 17,
+          "end_lineno": 27,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "upgrade_session",
+          "kind": "function",
+          "lineno": 30,
+          "end_lineno": 60,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "FIXERS_TO_VERSIONS"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [
+            "env.stdout.write",
+            "session.save"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "cli_upgrade_session",
+          "kind": "function",
+          "lineno": 63,
+          "end_lineno": 69,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "cli_upgrade_all_sessions",
+          "kind": "function",
+          "lineno": 72,
+          "end_lineno": 86,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/models.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/models.py",
+      "parse_error": null,
+      "module_globals": [
+        "ELAPSED_TIME_LABEL",
+        "OPTION_TO_PARAM",
+        "RequestsMessage"
+      ],
+      "ff_input_for_next_stage": "httpie/models.py",
+      "functions": [
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 26,
+          "end_lineno": 27,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 1
+        },
+        {
+          "name": "iter_body",
+          "kind": "function",
+          "lineno": 29,
+          "end_lineno": 31,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "iter_lines",
+          "kind": "function",
+          "lineno": 33,
+          "end_lineno": 35,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "headers",
+          "kind": "function",
+          "lineno": 38,
+          "end_lineno": 40,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "metadata",
+          "kind": "function",
+          "lineno": 43,
+          "end_lineno": 45,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "encoding",
+          "kind": "function",
+          "lineno": 48,
+          "end_lineno": 50,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "content_type",
+          "kind": "function",
+          "lineno": 53,
+          "end_lineno": 58,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "iter_body",
+          "kind": "function",
+          "lineno": 64,
+          "end_lineno": 65,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "iter_lines",
+          "kind": "function",
+          "lineno": 67,
+          "end_lineno": 68,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "headers",
+          "kind": "function",
+          "lineno": 71,
+          "end_lineno": 86,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "metadata",
+          "kind": "function",
+          "lineno": 89,
+          "end_lineno": 101,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "ELAPSED_TIME_LABEL"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "version",
+          "kind": "function",
+          "lineno": 104,
+          "end_lineno": 127,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "iter_body",
+          "kind": "function",
+          "lineno": 133,
+          "end_lineno": 134,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "iter_lines",
+          "kind": "function",
+          "lineno": 136,
+          "end_lineno": 137,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "headers",
+          "kind": "function",
+          "lineno": 140,
+          "end_lineno": 161,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "body",
+          "kind": "function",
+          "lineno": 164,
+          "end_lineno": 169,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "infer_requests_message_kind",
+          "kind": "function",
+          "lineno": 180,
+          "end_lineno": 186,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "RequestsMessage"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "any",
+          "kind": "function",
+          "lineno": 208,
+          "end_lineno": 213,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "from_message",
+          "kind": "function",
+          "lineno": 216,
+          "end_lineno": 233,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "OPTION_TO_PARAM",
+            "RequestsMessage"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/output/formatters/colors.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/output/formatters/colors.py",
+      "parse_error": null,
+      "module_globals": [
+        "BUNDLED_STYLES",
+        "DEFAULT_STYLE",
+        "PIE_BODY_STYLE",
+        "PIE_HEADER_STYLE",
+        "PIE_STYLES",
+        "PIE_STYLE_NAMES",
+        "PYGMENTS_BOLD",
+        "PYGMENTS_ITALIC",
+        "SOLARIZED_STYLE"
+      ],
+      "ff_input_for_next_stage": "httpie/output/formatters/colors.py",
+      "functions": [
+        {
+          "name": "get_available_styles",
+          "kind": "function",
+          "lineno": 36,
+          "end_lineno": 37,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "BUNDLED_STYLES"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 51,
+          "end_lineno": 79,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "DEFAULT_STYLE"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 6
+        },
+        {
+          "name": "format_headers",
+          "kind": "function",
+          "lineno": 81,
+          "end_lineno": 86,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "format_body",
+          "kind": "function",
+          "lineno": 88,
+          "end_lineno": 96,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "format_metadata",
+          "kind": "function",
+          "lineno": 98,
+          "end_lineno": 103,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "get_lexer_for_body",
+          "kind": "function",
+          "lineno": 105,
+          "end_lineno": 113,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "get_formatters",
+          "kind": "function",
+          "lineno": 115,
+          "end_lineno": 132,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "PIE_STYLES"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "get_style_class",
+          "kind": "function",
+          "lineno": 135,
+          "end_lineno": 139,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "get_lexer",
+          "kind": "function",
+          "lineno": 142,
+          "end_lineno": 194,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "make_style",
+          "kind": "function",
+          "lineno": 354,
+          "end_lineno": 368,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "format_value",
+          "kind": "function",
+          "lineno": 355,
+          "end_lineno": 359,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "make_styles",
+          "kind": "function",
+          "lineno": 371,
+          "end_lineno": 383,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "PIE_BODY_STYLE",
+            "PIE_HEADER_STYLE"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/output/formatters/json.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/output/formatters/json.py",
+      "parse_error": null,
+      "module_globals": [],
+      "ff_input_for_next_stage": "httpie/output/formatters/json.py",
+      "functions": [
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 8,
+          "end_lineno": 10,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 1
+        },
+        {
+          "name": "format_body",
+          "kind": "function",
+          "lineno": 12,
+          "end_lineno": 34,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/output/formatters/xml.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/output/formatters/xml.py",
+      "parse_error": null,
+      "module_globals": [
+        "XML_DECLARATION_CLOSE",
+        "XML_DECLARATION_OPEN"
+      ],
+      "ff_input_for_next_stage": "httpie/output/formatters/xml.py",
+      "functions": [
+        {
+          "name": "parse_xml",
+          "kind": "function",
+          "lineno": 14,
+          "end_lineno": 17,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "parse_declaration",
+          "kind": "function",
+          "lineno": 20,
+          "end_lineno": 26,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "XML_DECLARATION_CLOSE",
+            "XML_DECLARATION_OPEN"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "pretty_xml",
+          "kind": "function",
+          "lineno": 29,
+          "end_lineno": 50,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 55,
+          "end_lineno": 57,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 1
+        },
+        {
+          "name": "format_body",
+          "kind": "function",
+          "lineno": 59,
+          "end_lineno": 79,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/output/lexers/metadata.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/output/lexers/metadata.py",
+      "parse_error": null,
+      "module_globals": [
+        "SPEED_TOKENS"
+      ],
+      "ff_input_for_next_stage": "httpie/output/lexers/metadata.py",
+      "functions": [
+        {
+          "name": "speed_based_token",
+          "kind": "function",
+          "lineno": 13,
+          "end_lineno": 30,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "SPEED_TOKENS"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/output/models.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/output/models.py",
+      "parse_error": null,
+      "module_globals": [],
+      "ff_input_for_next_stage": "httpie/output/models.py",
+      "functions": [
+        {
+          "name": "get_prettify",
+          "kind": "function",
+          "lineno": 28,
+          "end_lineno": 32,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "from_raw_args",
+          "kind": "function",
+          "lineno": 35,
+          "end_lineno": 40,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "show_traceback",
+          "kind": "function",
+          "lineno": 43,
+          "end_lineno": 44,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/output/processing.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/output/processing.py",
+      "parse_error": null,
+      "module_globals": [
+        "MIME_RE"
+      ],
+      "ff_input_for_next_stage": "httpie/output/processing.py",
+      "functions": [
+        {
+          "name": "is_valid_mime",
+          "kind": "function",
+          "lineno": 12,
+          "end_lineno": 13,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "MIME_RE"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "get_converter",
+          "kind": "function",
+          "lineno": 19,
+          "end_lineno": 23,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 29,
+          "end_lineno": 42,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 1
+        },
+        {
+          "name": "format_headers",
+          "kind": "function",
+          "lineno": 44,
+          "end_lineno": 47,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "format_body",
+          "kind": "function",
+          "lineno": 49,
+          "end_lineno": 53,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "format_metadata",
+          "kind": "function",
+          "lineno": 55,
+          "end_lineno": 58,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/output/streams.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/output/streams.py",
+      "parse_error": null,
+      "module_globals": [
+        "BINARY_SUPPRESSED_NOTICE",
+        "ENCODING_GUESS_THRESHOLD"
+      ],
+      "ff_input_for_next_stage": "httpie/output/streams.py",
+      "functions": [
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 33,
+          "end_lineno": 49,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 4
+        },
+        {
+          "name": "get_headers",
+          "kind": "function",
+          "lineno": 51,
+          "end_lineno": 53,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "get_metadata",
+          "kind": "function",
+          "lineno": 55,
+          "end_lineno": 57,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "iter_body",
+          "kind": "function",
+          "lineno": 60,
+          "end_lineno": 61,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__iter__",
+          "kind": "function",
+          "lineno": 63,
+          "end_lineno": 85,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 94,
+          "end_lineno": 96,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 1
+        },
+        {
+          "name": "iter_body",
+          "kind": "function",
+          "lineno": 98,
+          "end_lineno": 99,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 115,
+          "end_lineno": 136,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 4
+        },
+        {
+          "name": "iter_body",
+          "kind": "function",
+          "lineno": 138,
+          "end_lineno": 143,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "decode_chunk",
+          "kind": "function",
+          "lineno": 145,
+          "end_lineno": 148,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "encoding",
+          "kind": "function",
+          "lineno": 151,
+          "end_lineno": 163,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "ENCODING_GUESS_THRESHOLD"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 1
+        },
+        {
+          "name": "encoding",
+          "kind": "function",
+          "lineno": 166,
+          "end_lineno": 167,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 1
+        },
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 181,
+          "end_lineno": 188,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 2
+        },
+        {
+          "name": "get_headers",
+          "kind": "function",
+          "lineno": 190,
+          "end_lineno": 192,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "get_metadata",
+          "kind": "function",
+          "lineno": 194,
+          "end_lineno": 196,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "iter_body",
+          "kind": "function",
+          "lineno": 198,
+          "end_lineno": 217,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "process_body",
+          "kind": "function",
+          "lineno": 219,
+          "end_lineno": 225,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "iter_body",
+          "kind": "function",
+          "lineno": 238,
+          "end_lineno": 254,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/output/ui/man_pages.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/output/ui/man_pages.py",
+      "parse_error": null,
+      "module_globals": [
+        "MAN_COMMAND",
+        "MAN_PAGE_SECTION",
+        "NO_MAN_PAGES"
+      ],
+      "ff_input_for_next_stage": "httpie/output/ui/man_pages.py",
+      "functions": [
+        {
+          "name": "is_available",
+          "kind": "function",
+          "lineno": 16,
+          "end_lineno": 36,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "MAN_COMMAND",
+            "MAN_PAGE_SECTION",
+            "NO_MAN_PAGES"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [
+            "subprocess.run"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "display_for",
+          "kind": "function",
+          "lineno": 39,
+          "end_lineno": 48,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "MAN_COMMAND",
+            "MAN_PAGE_SECTION"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [
+            "subprocess.run"
+          ],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/output/ui/palette.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/output/ui/palette.py",
+      "parse_error": null,
+      "module_globals": [
+        "AUTO_STYLE",
+        "COLOR_PALETTE",
+        "PIE_STYLE_TO_SHADE",
+        "PYGMENTS_BRIGHT_BLACK",
+        "SHADE_TO_PIE_STYLE"
+      ],
+      "ff_input_for_next_stage": "httpie/output/ui/palette.py",
+      "functions": [
+        {
+          "name": "__or__",
+          "kind": "function",
+          "lineno": 33,
+          "end_lineno": 52,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "apply_style",
+          "kind": "function",
+          "lineno": 91,
+          "end_lineno": 101,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "PIE_STYLE_TO_SHADE"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "boldify",
+          "kind": "function",
+          "lineno": 255,
+          "end_lineno": 256,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "get_color",
+          "kind": "function",
+          "lineno": 260,
+          "end_lineno": 269,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "COLOR_PALETTE"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/output/ui/rich_help.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/output/ui/rich_help.py",
+      "parse_error": null,
+      "module_globals": [
+        "LEFT_INDENT_2",
+        "LEFT_INDENT_3",
+        "LEFT_INDENT_BOTTOM_3",
+        "LEFT_PADDING_2",
+        "LEFT_PADDING_3",
+        "LEFT_PADDING_4",
+        "LEFT_PADDING_5",
+        "MAX_CHOICE_CHARS",
+        "MORE_INFO_COMMANDS",
+        "SEPARATORS",
+        "STYLE_BOLD",
+        "STYLE_METAVAR",
+        "STYLE_PROGRAM_NAME",
+        "STYLE_SWITCH",
+        "STYLE_USAGE_ERROR",
+        "STYLE_USAGE_MISSING",
+        "STYLE_USAGE_OPTIONAL",
+        "STYLE_USAGE_REGULAR",
+        "options_highlighter"
+      ],
+      "ff_input_for_next_stage": "httpie/output/ui/rich_help.py",
+      "functions": [
+        {
+          "name": "unpack_argument",
+          "kind": "function",
+          "lineno": 54,
+          "end_lineno": 69,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "STYLE_USAGE_REGULAR"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "to_usage",
+          "kind": "function",
+          "lineno": 72,
+          "end_lineno": 123,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "STYLE_BOLD",
+            "STYLE_USAGE_ERROR",
+            "STYLE_USAGE_MISSING",
+            "STYLE_USAGE_OPTIONAL",
+            "STYLE_USAGE_REGULAR"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "to_help_message",
+          "kind": "function",
+          "lineno": 128,
+          "end_lineno": 230,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "LEFT_INDENT_2",
+            "LEFT_INDENT_3",
+            "LEFT_INDENT_BOTTOM_3",
+            "LEFT_PADDING_2",
+            "LEFT_PADDING_3",
+            "LEFT_PADDING_4",
+            "MAX_CHOICE_CHARS",
+            "MORE_INFO_COMMANDS",
+            "STYLE_METAVAR",
+            "STYLE_SWITCH",
+            "STYLE_USAGE_OPTIONAL",
+            "options_highlighter"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/output/ui/rich_palette.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/output/ui/rich_palette.py",
+      "parse_error": null,
+      "module_globals": [
+        "CUSTOM_STYLES",
+        "RICH_BOLD"
+      ],
+      "ff_input_for_next_stage": "httpie/output/ui/rich_palette.py",
+      "functions": [
+        {
+          "name": "_translate",
+          "kind": "function",
+          "lineno": 32,
+          "end_lineno": 36,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__getitem__",
+          "kind": "function",
+          "lineno": 38,
+          "end_lineno": 39,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "get",
+          "kind": "function",
+          "lineno": 41,
+          "end_lineno": 42,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_make_rich_color_theme",
+          "kind": "function",
+          "lineno": 45,
+          "end_lineno": 73,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "CUSTOM_STYLES"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/output/ui/rich_progress.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/output/ui/rich_progress.py",
+      "parse_error": null,
+      "module_globals": [],
+      "ff_input_for_next_stage": "httpie/output/ui/rich_progress.py",
+      "functions": [
+        {
+          "name": "start",
+          "kind": "function",
+          "lineno": 14,
+          "end_lineno": 17,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "update",
+          "kind": "function",
+          "lineno": 19,
+          "end_lineno": 20,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "stop",
+          "kind": "function",
+          "lineno": 22,
+          "end_lineno": 23,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "console",
+          "kind": "function",
+          "lineno": 26,
+          "end_lineno": 28,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_print_summary",
+          "kind": "function",
+          "lineno": 30,
+          "end_lineno": 52,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "start",
+          "kind": "function",
+          "lineno": 63,
+          "end_lineno": 72,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 3
+        },
+        {
+          "name": "update",
+          "kind": "function",
+          "lineno": 74,
+          "end_lineno": 84,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 1
+        },
+        {
+          "name": "stop",
+          "kind": "function",
+          "lineno": 86,
+          "end_lineno": 94,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "start",
+          "kind": "function",
+          "lineno": 98,
+          "end_lineno": 127,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 2
+        },
+        {
+          "name": "update",
+          "kind": "function",
+          "lineno": 129,
+          "end_lineno": 130,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "stop",
+          "kind": "function",
+          "lineno": 132,
+          "end_lineno": 141,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/output/ui/rich_utils.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/output/ui/rich_utils.py",
+      "parse_error": null,
+      "module_globals": [],
+      "ff_input_for_next_stage": "httpie/output/ui/rich_utils.py",
+      "functions": [
+        {
+          "name": "render_as_string",
+          "kind": "function",
+          "lineno": 12,
+          "end_lineno": 19,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "open"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "enable_highlighter",
+          "kind": "function",
+          "lineno": 23,
+          "end_lineno": 34,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/output/utils.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/output/utils.py",
+      "parse_error": null,
+      "module_globals": [],
+      "ff_input_for_next_stage": "httpie/output/utils.py",
+      "functions": [
+        {
+          "name": "load_prefixed_json",
+          "kind": "function",
+          "lineno": 9,
+          "end_lineno": 24,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "parse_prefixed_json",
+          "kind": "function",
+          "lineno": 27,
+          "end_lineno": 37,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/output/writer.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/output/writer.py",
+      "parse_error": null,
+      "module_globals": [
+        "MESSAGE_SEPARATOR",
+        "MESSAGE_SEPARATOR_BYTES"
+      ],
+      "ff_input_for_next_stage": "httpie/output/writer.py",
+      "functions": [
+        {
+          "name": "write_message",
+          "kind": "function",
+          "lineno": 27,
+          "end_lineno": 58,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "env.stderr.write"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "write_stream",
+          "kind": "function",
+          "lineno": 61,
+          "end_lineno": 76,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "buf.write"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "write_stream_with_colors_win",
+          "kind": "function",
+          "lineno": 79,
+          "end_lineno": 97,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "outfile.buffer.write",
+            "outfile.write"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "write_raw_data",
+          "kind": "function",
+          "lineno": 100,
+          "end_lineno": 119,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "requests.PreparedRequest"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "build_output_stream_for_message",
+          "kind": "function",
+          "lineno": 122,
+          "end_lineno": 150,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "MESSAGE_SEPARATOR_BYTES"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "get_stream_type_and_kwargs",
+          "kind": "function",
+          "lineno": 153,
+          "end_lineno": 204,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/plugins/base.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/plugins/base.py",
+      "parse_error": null,
+      "module_globals": [],
+      "ff_input_for_next_stage": "httpie/plugins/base.py",
+      "functions": [
+        {
+          "name": "get_auth",
+          "kind": "function",
+          "lineno": 58,
+          "end_lineno": 69,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "get_adapter",
+          "kind": "function",
+          "lineno": 87,
+          "end_lineno": 93,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 106,
+          "end_lineno": 107,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 1
+        },
+        {
+          "name": "convert",
+          "kind": "function",
+          "lineno": 109,
+          "end_lineno": 117,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "supports",
+          "kind": "function",
+          "lineno": 120,
+          "end_lineno": 121,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 131,
+          "end_lineno": 140,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 3
+        },
+        {
+          "name": "format_headers",
+          "kind": "function",
+          "lineno": 142,
+          "end_lineno": 148,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "format_body",
+          "kind": "function",
+          "lineno": 150,
+          "end_lineno": 157,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "format_metadata",
+          "kind": "function",
+          "lineno": 159,
+          "end_lineno": 165,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/plugins/manager.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/plugins/manager.py",
+      "parse_error": null,
+      "module_globals": [
+        "ENTRY_POINT_CLASSES",
+        "ENTRY_POINT_NAMES"
+      ],
+      "ff_input_for_next_stage": "httpie/plugins/manager.py",
+      "functions": [
+        {
+          "name": "_load_directories",
+          "kind": "function",
+          "lineno": 28,
+          "end_lineno": 38,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "os.fspath"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "enable_plugins",
+          "kind": "function",
+          "lineno": 41,
+          "end_lineno": 45,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "register",
+          "kind": "function",
+          "lineno": 49,
+          "end_lineno": 51,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "unregister",
+          "kind": "function",
+          "lineno": 53,
+          "end_lineno": 54,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "filter",
+          "kind": "function",
+          "lineno": 56,
+          "end_lineno": 57,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "iter_entry_points",
+          "kind": "function",
+          "lineno": 59,
+          "end_lineno": 64,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "ENTRY_POINT_NAMES"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "load_installed_plugins",
+          "kind": "function",
+          "lineno": 66,
+          "end_lineno": 80,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "get_auth_plugins",
+          "kind": "function",
+          "lineno": 83,
+          "end_lineno": 84,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "get_auth_plugin_mapping",
+          "kind": "function",
+          "lineno": 86,
+          "end_lineno": 89,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "get_auth_plugin",
+          "kind": "function",
+          "lineno": 91,
+          "end_lineno": 92,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "get_formatters",
+          "kind": "function",
+          "lineno": 95,
+          "end_lineno": 96,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "get_formatters_grouped",
+          "kind": "function",
+          "lineno": 98,
+          "end_lineno": 103,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "get_converters",
+          "kind": "function",
+          "lineno": 105,
+          "end_lineno": 106,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "get_transport_plugins",
+          "kind": "function",
+          "lineno": 109,
+          "end_lineno": 110,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__str__",
+          "kind": "function",
+          "lineno": 112,
+          "end_lineno": 118,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__repr__",
+          "kind": "function",
+          "lineno": 120,
+          "end_lineno": 121,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/sessions.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/sessions.py",
+      "parse_error": null,
+      "module_globals": [
+        "DEFAULT_COOKIE_PATH",
+        "DEFAULT_SESSIONS_DIR",
+        "KEPT_COOKIE_OPTIONS",
+        "SESSIONS_DIR_NAME",
+        "SESSION_IGNORED_HEADER_PREFIXES",
+        "VALID_SESSION_NAME_PATTERN"
+      ],
+      "ff_input_for_next_stage": "httpie/sessions.py",
+      "functions": [
+        {
+          "name": "is_anonymous_session",
+          "kind": "function",
+          "lineno": 42,
+          "end_lineno": 43,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "session_hostname_to_dirname",
+          "kind": "function",
+          "lineno": 46,
+          "end_lineno": 53,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "SESSIONS_DIR_NAME"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [
+            "os.path.join"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "strip_port",
+          "kind": "function",
+          "lineno": 56,
+          "end_lineno": 57,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "materialize_cookie",
+          "kind": "function",
+          "lineno": 60,
+          "end_lineno": 72,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "KEPT_COOKIE_OPTIONS"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "materialize_cookies",
+          "kind": "function",
+          "lineno": 75,
+          "end_lineno": 79,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "materialize_headers",
+          "kind": "function",
+          "lineno": 82,
+          "end_lineno": 89,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "get_httpie_session",
+          "kind": "function",
+          "lineno": 92,
+          "end_lineno": 121,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "os.path.expanduser"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 128,
+          "end_lineno": 156,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 6
+        },
+        {
+          "name": "_add_cookies",
+          "kind": "function",
+          "lineno": 158,
+          "end_lineno": 168,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "pre_process_data",
+          "kind": "function",
+          "lineno": 170,
+          "end_lineno": 183,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "post_process_data",
+          "kind": "function",
+          "lineno": 185,
+          "end_lineno": 198,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_compute_new_headers",
+          "kind": "function",
+          "lineno": 200,
+          "end_lineno": 228,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "DEFAULT_COOKIE_PATH",
+            "SESSION_IGNORED_HEADER_PREFIXES"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "update_headers",
+          "kind": "function",
+          "lineno": 230,
+          "end_lineno": 248,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 1
+        },
+        {
+          "name": "headers",
+          "kind": "function",
+          "lineno": 251,
+          "end_lineno": 252,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "cookies",
+          "kind": "function",
+          "lineno": 255,
+          "end_lineno": 257,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "cookies",
+          "kind": "function",
+          "lineno": 260,
+          "end_lineno": 261,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 1
+        },
+        {
+          "name": "remove_cookies",
+          "kind": "function",
+          "lineno": 263,
+          "end_lineno": 270,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "auth",
+          "kind": "function",
+          "lineno": 273,
+          "end_lineno": 299,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "auth",
+          "kind": "function",
+          "lineno": 302,
+          "end_lineno": 304,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "is_anonymous",
+          "kind": "function",
+          "lineno": 307,
+          "end_lineno": 308,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "warn_legacy_usage",
+          "kind": "function",
+          "lineno": 310,
+          "end_lineno": 322,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 1
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/ssl_.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/ssl_.py",
+      "parse_error": null,
+      "module_globals": [
+        "AVAILABLE_SSL_VERSION_ARG_MAPPING",
+        "DEFAULT_SSL_CIPHERS_STRING",
+        "SSL_VERSION_ARG_MAPPING"
+      ],
+      "ff_input_for_next_stage": "httpie/ssl_.py",
+      "functions": [
+        {
+          "name": "to_raw_cert",
+          "kind": "function",
+          "lineno": 34,
+          "end_lineno": 37,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 41,
+          "end_lineno": 53,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 1
+        },
+        {
+          "name": "init_poolmanager",
+          "kind": "function",
+          "lineno": 55,
+          "end_lineno": 57,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "proxy_manager_for",
+          "kind": "function",
+          "lineno": 59,
+          "end_lineno": 61,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "cert_verify",
+          "kind": "function",
+          "lineno": 63,
+          "end_lineno": 68,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_create_ssl_context",
+          "kind": "function",
+          "lineno": 71,
+          "end_lineno": 85,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "get_default_ciphers_names",
+          "kind": "function",
+          "lineno": 88,
+          "end_lineno": 89,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_is_key_file_encrypted",
+          "kind": "function",
+          "lineno": 92,
+          "end_lineno": 103,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "open"
+          ],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/uploads.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/uploads.py",
+      "parse_error": null,
+      "module_globals": [
+        "CallbackT",
+        "READ_THRESHOLD"
+      ],
+      "ff_input_for_next_stage": "httpie/uploads.py",
+      "functions": [
+        {
+          "name": "__iter__",
+          "kind": "function",
+          "lineno": 21,
+          "end_lineno": 22,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 26,
+          "end_lineno": 34,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 3
+        },
+        {
+          "name": "__iter__",
+          "kind": "function",
+          "lineno": 36,
+          "end_lineno": 41,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 47,
+          "end_lineno": 53,
+          "classification": "object_state_mutating",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 2
+        },
+        {
+          "name": "__iter__",
+          "kind": "function",
+          "lineno": 55,
+          "end_lineno": 62,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "as_bytes",
+          "kind": "function",
+          "lineno": 65,
+          "end_lineno": 69,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_wrap_function_with_callback",
+          "kind": "function",
+          "lineno": 75,
+          "end_lineno": 84,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "CallbackT"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "wrapped",
+          "kind": "function",
+          "lineno": 80,
+          "end_lineno": 83,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "is_stdin",
+          "kind": "function",
+          "lineno": 87,
+          "end_lineno": 93,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "observe_stdin_for_data_thread",
+          "kind": "function",
+          "lineno": 99,
+          "end_lineno": 127,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "READ_THRESHOLD"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [
+            "env.stderr.write"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "worker",
+          "kind": "function",
+          "lineno": 111,
+          "end_lineno": 117,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "READ_THRESHOLD"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [
+            "env.stderr.write"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_read_file_with_selectors",
+          "kind": "function",
+          "lineno": 130,
+          "end_lineno": 143,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "READ_THRESHOLD"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_prepare_file_for_upload",
+          "kind": "function",
+          "lineno": 146,
+          "end_lineno": 188,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "CallbackT"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "prepare_request_body",
+          "kind": "function",
+          "lineno": 191,
+          "end_lineno": 227,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "CallbackT"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "get_multipart_data_and_content_type",
+          "kind": "function",
+          "lineno": 230,
+          "end_lineno": 249,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "compress_request",
+          "kind": "function",
+          "lineno": 252,
+          "end_lineno": 269,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    },
+    {
+      "relative_path": "httpie/utils.py",
+      "normalized_input_path": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code/httpie/utils.py",
+      "parse_error": null,
+      "module_globals": [
+        "Item",
+        "Items",
+        "RE_COOKIE_SPLIT",
+        "T"
+      ],
+      "ff_input_for_next_stage": "httpie/utils.py",
+      "functions": [
+        {
+          "name": "__init__",
+          "kind": "function",
+          "lineno": 36,
+          "end_lineno": 38,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "Items"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 1
+        },
+        {
+          "name": "_ensure_items_used",
+          "kind": "function",
+          "lineno": 40,
+          "end_lineno": 63,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "items",
+          "kind": "function",
+          "lineno": 65,
+          "end_lineno": 69,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "Items"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "load_json_preserve_order_and_dupe_keys",
+          "kind": "function",
+          "lineno": 72,
+          "end_lineno": 73,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "repr_dict",
+          "kind": "function",
+          "lineno": 76,
+          "end_lineno": 77,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "humanize_bytes",
+          "kind": "function",
+          "lineno": 80,
+          "end_lineno": 121,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "__call__",
+          "kind": "function",
+          "lineno": 129,
+          "end_lineno": 130,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "get_content_type",
+          "kind": "function",
+          "lineno": 133,
+          "end_lineno": 140,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "split_cookies",
+          "kind": "function",
+          "lineno": 143,
+          "end_lineno": 153,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "RE_COOKIE_SPLIT"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "get_expired_cookies",
+          "kind": "function",
+          "lineno": 156,
+          "end_lineno": 185,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "is_expired",
+          "kind": "function",
+          "lineno": 163,
+          "end_lineno": 164,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "_max_age_to_expires",
+          "kind": "function",
+          "lineno": 188,
+          "end_lineno": 200,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "parse_content_type_header",
+          "kind": "function",
+          "lineno": 203,
+          "end_lineno": 218,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "as_site",
+          "kind": "function",
+          "lineno": 221,
+          "end_lineno": 226,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "get_site_paths",
+          "kind": "function",
+          "lineno": 229,
+          "end_lineno": 245,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "split_iterable",
+          "kind": "function",
+          "lineno": 248,
+          "end_lineno": 255,
+          "classification": "global_state_dependent",
+          "global_reads": [
+            "T"
+          ],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "unwrap_context",
+          "kind": "function",
+          "lineno": 258,
+          "end_lineno": 263,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "url_as_host",
+          "kind": "function",
+          "lineno": 266,
+          "end_lineno": 267,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "open_with_lockfile",
+          "kind": "function",
+          "lineno": 275,
+          "end_lineno": 290,
+          "classification": "io_or_side_effecting",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [
+            "open",
+            "os.fsencode"
+          ],
+          "self_state_writes": 0
+        },
+        {
+          "name": "is_version_greater",
+          "kind": "function",
+          "lineno": 293,
+          "end_lineno": 309,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        },
+        {
+          "name": "split_version",
+          "kind": "function",
+          "lineno": 300,
+          "end_lineno": 307,
+          "classification": "pure_candidate",
+          "global_reads": [],
+          "global_writes": [],
+          "side_effect_calls": [],
+          "self_state_writes": 0
+        }
+      ]
+    }
+  ]
+}

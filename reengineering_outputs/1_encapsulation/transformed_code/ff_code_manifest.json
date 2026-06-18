@@ -1,0 +1,408 @@
+{
+  "model": "SCORE/RM",
+  "stage": "1_encapsulation",
+  "generated_on": "2026-05-09",
+  "code_representation": "reference_manifest",
+  "note": "FF handoff uses source references and encapsulation intent; code is not duplicated.",
+  "summary": {
+    "files": 78,
+    "source_root": "httpie"
+  },
+  "artifacts": {
+    "metrics": "metrics.txt",
+    "documentation": "documentation.txt",
+    "code_handoff": "transformed_code/ff_code_manifest.json"
+  },
+  "files": [
+    {
+      "source_path": "httpie/__init__.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/__init__.py"
+    },
+    {
+      "source_path": "httpie/__main__.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/__main__.py"
+    },
+    {
+      "source_path": "httpie/adapters.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/adapters.py"
+    },
+    {
+      "source_path": "httpie/cli/__init__.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/cli/__init__.py"
+    },
+    {
+      "source_path": "httpie/cli/argparser.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/cli/argparser.py"
+    },
+    {
+      "source_path": "httpie/cli/argtypes.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/cli/argtypes.py"
+    },
+    {
+      "source_path": "httpie/cli/constants.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/cli/constants.py"
+    },
+    {
+      "source_path": "httpie/cli/definition.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/cli/definition.py"
+    },
+    {
+      "source_path": "httpie/cli/dicts.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/cli/dicts.py"
+    },
+    {
+      "source_path": "httpie/cli/exceptions.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/cli/exceptions.py"
+    },
+    {
+      "source_path": "httpie/cli/nested_json/__init__.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/cli/nested_json/__init__.py"
+    },
+    {
+      "source_path": "httpie/cli/nested_json/errors.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/cli/nested_json/errors.py"
+    },
+    {
+      "source_path": "httpie/cli/nested_json/interpret.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/cli/nested_json/interpret.py"
+    },
+    {
+      "source_path": "httpie/cli/nested_json/parse.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/cli/nested_json/parse.py"
+    },
+    {
+      "source_path": "httpie/cli/nested_json/tokens.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/cli/nested_json/tokens.py"
+    },
+    {
+      "source_path": "httpie/cli/options.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/cli/options.py"
+    },
+    {
+      "source_path": "httpie/cli/requestitems.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/cli/requestitems.py"
+    },
+    {
+      "source_path": "httpie/cli/utils.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/cli/utils.py"
+    },
+    {
+      "source_path": "httpie/client.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/client.py"
+    },
+    {
+      "source_path": "httpie/compat.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/compat.py"
+    },
+    {
+      "source_path": "httpie/config.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/config.py"
+    },
+    {
+      "source_path": "httpie/context.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/context.py"
+    },
+    {
+      "source_path": "httpie/cookies.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/cookies.py"
+    },
+    {
+      "source_path": "httpie/core.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/core.py"
+    },
+    {
+      "source_path": "httpie/downloads.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/downloads.py"
+    },
+    {
+      "source_path": "httpie/encoding.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/encoding.py"
+    },
+    {
+      "source_path": "httpie/internal/__build_channel__.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/internal/__build_channel__.py"
+    },
+    {
+      "source_path": "httpie/internal/__init__.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/internal/__init__.py"
+    },
+    {
+      "source_path": "httpie/internal/daemon_runner.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/internal/daemon_runner.py"
+    },
+    {
+      "source_path": "httpie/internal/daemons.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/internal/daemons.py"
+    },
+    {
+      "source_path": "httpie/internal/update_warnings.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/internal/update_warnings.py"
+    },
+    {
+      "source_path": "httpie/legacy/__init__.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/legacy/__init__.py"
+    },
+    {
+      "source_path": "httpie/legacy/v3_1_0_session_cookie_format.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/legacy/v3_1_0_session_cookie_format.py"
+    },
+    {
+      "source_path": "httpie/legacy/v3_2_0_session_header_format.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/legacy/v3_2_0_session_header_format.py"
+    },
+    {
+      "source_path": "httpie/manager/__init__.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/manager/__init__.py"
+    },
+    {
+      "source_path": "httpie/manager/__main__.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/manager/__main__.py"
+    },
+    {
+      "source_path": "httpie/manager/cli.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/manager/cli.py"
+    },
+    {
+      "source_path": "httpie/manager/compat.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/manager/compat.py"
+    },
+    {
+      "source_path": "httpie/manager/core.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/manager/core.py"
+    },
+    {
+      "source_path": "httpie/manager/tasks/__init__.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/manager/tasks/__init__.py"
+    },
+    {
+      "source_path": "httpie/manager/tasks/check_updates.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/manager/tasks/check_updates.py"
+    },
+    {
+      "source_path": "httpie/manager/tasks/export_args.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/manager/tasks/export_args.py"
+    },
+    {
+      "source_path": "httpie/manager/tasks/plugins.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/manager/tasks/plugins.py"
+    },
+    {
+      "source_path": "httpie/manager/tasks/sessions.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/manager/tasks/sessions.py"
+    },
+    {
+      "source_path": "httpie/models.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/models.py"
+    },
+    {
+      "source_path": "httpie/output/__init__.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/output/__init__.py"
+    },
+    {
+      "source_path": "httpie/output/formatters/__init__.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/output/formatters/__init__.py"
+    },
+    {
+      "source_path": "httpie/output/formatters/colors.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/output/formatters/colors.py"
+    },
+    {
+      "source_path": "httpie/output/formatters/headers.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/output/formatters/headers.py"
+    },
+    {
+      "source_path": "httpie/output/formatters/json.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/output/formatters/json.py"
+    },
+    {
+      "source_path": "httpie/output/formatters/xml.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/output/formatters/xml.py"
+    },
+    {
+      "source_path": "httpie/output/lexers/__init__.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/output/lexers/__init__.py"
+    },
+    {
+      "source_path": "httpie/output/lexers/common.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/output/lexers/common.py"
+    },
+    {
+      "source_path": "httpie/output/lexers/http.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/output/lexers/http.py"
+    },
+    {
+      "source_path": "httpie/output/lexers/json.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/output/lexers/json.py"
+    },
+    {
+      "source_path": "httpie/output/lexers/metadata.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/output/lexers/metadata.py"
+    },
+    {
+      "source_path": "httpie/output/models.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/output/models.py"
+    },
+    {
+      "source_path": "httpie/output/processing.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/output/processing.py"
+    },
+    {
+      "source_path": "httpie/output/streams.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/output/streams.py"
+    },
+    {
+      "source_path": "httpie/output/ui/__init__.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/output/ui/__init__.py"
+    },
+    {
+      "source_path": "httpie/output/ui/man_pages.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/output/ui/man_pages.py"
+    },
+    {
+      "source_path": "httpie/output/ui/palette.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/output/ui/palette.py"
+    },
+    {
+      "source_path": "httpie/output/ui/rich_help.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/output/ui/rich_help.py"
+    },
+    {
+      "source_path": "httpie/output/ui/rich_palette.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/output/ui/rich_palette.py"
+    },
+    {
+      "source_path": "httpie/output/ui/rich_progress.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/output/ui/rich_progress.py"
+    },
+    {
+      "source_path": "httpie/output/ui/rich_utils.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/output/ui/rich_utils.py"
+    },
+    {
+      "source_path": "httpie/output/utils.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/output/utils.py"
+    },
+    {
+      "source_path": "httpie/output/writer.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/output/writer.py"
+    },
+    {
+      "source_path": "httpie/plugins/__init__.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/plugins/__init__.py"
+    },
+    {
+      "source_path": "httpie/plugins/base.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/plugins/base.py"
+    },
+    {
+      "source_path": "httpie/plugins/builtin.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/plugins/builtin.py"
+    },
+    {
+      "source_path": "httpie/plugins/manager.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/plugins/manager.py"
+    },
+    {
+      "source_path": "httpie/plugins/registry.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/plugins/registry.py"
+    },
+    {
+      "source_path": "httpie/sessions.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/sessions.py"
+    },
+    {
+      "source_path": "httpie/ssl_.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/ssl_.py"
+    },
+    {
+      "source_path": "httpie/status.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/status.py"
+    },
+    {
+      "source_path": "httpie/uploads.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/uploads.py"
+    },
+    {
+      "source_path": "httpie/utils.py",
+      "encapsulation_status": "analyzed_for_boundary_wrapping",
+      "ff_input_for_next_stage": "httpie/utils.py"
+    }
+  ]
+}

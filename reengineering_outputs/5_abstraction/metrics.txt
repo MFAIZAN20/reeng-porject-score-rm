@@ -1,0 +1,26 @@
+========== ABSTRACTION METRICATION OUTPUT (SCORE/RM) ==========
+Generated: 2026-05-09
+
+Stage Chaining:
+- Input FF/code artifact: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/4_interpretation/interpreted_code/ff_code_manifest.json
+- Input MF/metrics artifact: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/4_interpretation/metrics.txt
+- Input DF/docs artifact: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/4_interpretation/documentation.txt
+- Output FF/code artifact: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/5_abstraction/abstracted_code/ff_code_manifest.json
+
+Abstraction Summary:
+- Files interpreted: 51
+- Abstraction units: 51
+- Domains: 6
+- Stateless utilities: 6
+- Stateful services: 14
+- Side-effect adapters: 8
+- Hybrid services: 23
+
+Domain Breakdown:
+domain | units | functions | non_pure_functions
+CLI | 11 | 117 | 38
+CORE_RUNTIME | 11 | 138 | 52
+INTERNAL | 2 | 15 | 10
+OUTPUT | 15 | 81 | 33
+PLUGIN_MGMT | 7 | 51 | 20
+SESSION_AUTH | 5 | 37 | 13

@@ -1,0 +1,83 @@
+## Executive Summary
+- This stage produces encapsulation-oriented analysis artifacts, not a final architecture rewrite.
+- Scope is restricted to `httpie/**/*.py`; no source code changes are applied in this stage.
+- Baseline risk signals: coupling=106, loose_blocks=77, mixed_functions=10.
+- The outcome is a boundary-first plan: wrappers, facades, controlled state access, and staged extraction points.
+
+## Encapsulation Findings
+### Loose Code
+- Import-time executable logic exists in parser/registry/palette/client modules; this should be wrapped into explicit initializer methods.
+### Module Candidates
+- `ArgumentNormalizationService` for CLI argument normalization and mutation control.
+- `RequestOrchestrator` for request lifecycle and response orchestration.
+- `SessionStateGateway` for auth/cookie/session ownership.
+- `OutputPipelineFacade` for stream and formatter selection.
+- `PluginRegistryFacade` for controlled plugin access.
+### Scope Problems
+- Shared mutable `args` and `env` state crosses boundaries.
+- Global singleton usage (`plugin_manager`) leaks infrastructure concerns into feature modules.
+### Encapsulation Risks
+- Hidden side effects from import-time execution order.
+- Mixed responsibilities in large orchestration functions.
+- Tight coupling hubs with high fan-out and control complexity.
+
+## Structural Metrics Before/After
+### Before
+- Coupling Count = 106
+- Cohesion Score = 0.483
+- Global Variable Access Count = 150
+- Lack of Encapsulation Score = 46.41
+- Number of Loose Code Blocks = 77
+- Number of Mixed-Responsibility Functions = 10
+### After (Estimated)
+- Coupling reduced to 58
+- Cohesion improved to 0.703
+- Global accesses reduced to 60
+- Lack of encapsulation reduced by 66.9% (46.41 -> 15.38)
+- Module boundaries improved by 45.3%
+
+## Proposed Module Structure
+- CLI Boundary: parse and normalize only; emits immutable request options DTO.
+- Request Execution Boundary: request lifecycle and network orchestration.
+- Session/Auth Boundary: session persistence + auth/cookie policy ownership.
+- Output Boundary: rendering/formatting/streaming pipeline.
+- Plugin/Manager Boundary: plugin discovery and installation operations.
+- Internal Update/Daemon Boundary: update-check and background task routines.
+
+## Access Matrix
+| Data/State | Owner | Read | Write | Encapsulation Rule |
+|---|---|---|---|---|
+| Request options DTO | CLI Boundary | Execution, Output | CLI Boundary | Immutable outside CLI boundary |
+| Runtime env streams | Runtime Context Facade | Core, Output, Manager | Runtime Context Facade | No direct stream mutation outside facade |
+| Session/auth/cookies | SessionStateGateway | Request execution | SessionStateGateway | Expose methods only |
+| Plugin registry | PluginRegistryFacade | CLI/Auth/Output/Manager | PluginRegistryFacade | No direct singleton writes |
+| Output stream policy | OutputPipelineFacade | Core/Client | OutputPipelineFacade | Hide stream internals |
+
+## Encapsulation Violations
+- Cross-module mutation of `args` and `env` fields.
+- Direct singleton access (`plugin_manager`) from multiple subsystem modules.
+- Import-time side effects that should move behind explicit methods.
+- Oversized mixed-responsibility functions (see metrics hotspot list).
+
+## Refactoring Plan
+### Critical
+- Introduce immutable request/options DTO boundary.
+- Extract request orchestration service from large core/client routines.
+- Add plugin registry facade to isolate global singleton access.
+- Convert import-time executable setup to explicit factory/bootstrap methods.
+### Medium
+- Split auth/session normalization out of parser internals.
+- Encapsulate output stream selection behind output facade.
+- Isolate update/daemon file IO behind dedicated service wrapper.
+### Low
+- Tighten visibility for helper symbols.
+- Consolidate constants/state ownership per module boundary.
+- Reduce namespace leakage in utility-heavy modules.
+
+## Improved Code / Structure (if requested)
+- This stage provides encapsulation-oriented artifacts and a rewrite blueprint only.
+- Proposed implementation pattern for next phase:
+  1. Add thin facades/wrappers first (no behavior change).
+  2. Route side effects through wrappers.
+  3. Move logic into boundary services incrementally.
+  4. Keep adapters for backward compatibility until full migration.

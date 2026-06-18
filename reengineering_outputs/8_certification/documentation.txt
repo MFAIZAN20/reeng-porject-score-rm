@@ -1,0 +1,45 @@
+Certification Stage Documentation (SCORE/RM)
+
+Layer chaining:
+- This stage consumes regeneration artifacts from (N-1).
+- (N-1)-FF input: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/7_regeneration/code/httpie-rust
+- (N-1)-MF input: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/7_regeneration/metrics.txt
+- (N-1)-DF input: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/7_regeneration/documentation.txt
+- (N)-FF output: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/8_certification/certified_code
+
+Certification objective:
+- Validate that regenerated Rust code is production-ready and traceable to causation requirements.
+- Confirm quality gates: formatting, static analysis, build, tests, and requirement traceability.
+- Produce a certifiable release manifest with integrity evidence.
+
+Certification scope:
+- Project: ferrite (binary name: http)
+- Source root: 7_regeneration/code/httpie-rust
+- Validation commands:
+  - cargo fmt --all
+  - cargo clippy -- -D warnings
+  - cargo test --all
+  - cargo build --release
+
+Traceability validation:
+- Causation manifest requirements: 22 IDs
+- IDs found in regenerated src/: 22 IDs
+- Missing IDs: none
+- Extra IDs outside causation manifest: none
+- P1 IDs verified in source:
+  - CAUS-CORERUNTIM-02
+  - CAUS-OUTPUT-12
+  - CAUS-CLI-22
+  - CAUS-PLUGINMGMT-33
+  - CAUS-SESSIONAUT-42
+
+Release integrity evidence:
+- Release artifact: target/release/http
+- SHA-256: 3a9a928f325ff6c69843c3128bb90d4b1d8873391aede7a29da68ebcfe993386
+
+Notes on 7_regeneration/improved_code:
+- The improved_code directory is a placeholder and intentionally does not duplicate project content.
+- Canonical regenerated code is maintained in 7_regeneration/code/httpie-rust as single source of truth.
+
+Certification status:
+- CERTIFIED (all mandatory gates passed)

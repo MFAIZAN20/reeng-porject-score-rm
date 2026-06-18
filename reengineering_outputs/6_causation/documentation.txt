@@ -1,0 +1,53 @@
+Causation Stage Documentation (SCORE/RM)
+
+Layer chaining:
+- This stage consumes abstraction artifacts from (N-1).
+- (N-1)-FF input: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/5_abstraction/abstracted_code/ff_code_manifest.json
+- (N-1)-MF input: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/5_abstraction/metrics.txt
+- (N-1)-DF input: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/5_abstraction/documentation.txt
+- (N)-FF output: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/6_causation/causal_specs/ff_code_manifest.json
+
+Causation objective:
+- Convert abstraction units into requirement/spec causality.
+- Explain why domain constraints are needed (state, side effects, dependency density).
+- Produce regeneration-ready requirement IDs and acceptance criteria.
+
+Generated requirement themes:
+- Boundary contracts
+- State isolation
+- Side-effect containment
+- Dependency rationalization
+- Verification readiness
+
+Domain requirement counts:
+- CORE_RUNTIME: 5 requirements
+  - CAUS-CORERUNTIM-01 [P2] CORE_RUNTIME Boundary Contract (units=11)
+  - CAUS-CORERUNTIM-02 [P1] CORE_RUNTIME State Isolation (units=8)
+  - CAUS-CORERUNTIM-03 [P2] CORE_RUNTIME Side-Effect Containment (units=2)
+  - CAUS-CORERUNTIM-04 [P2] CORE_RUNTIME Dependency Rationalization (units=8)
+  - CAUS-CORERUNTIM-05 [P2] CORE_RUNTIME Verification Readiness (units=11)
+- OUTPUT: 4 requirements
+  - CAUS-OUTPUT-11 [P2] OUTPUT Boundary Contract (units=15)
+  - CAUS-OUTPUT-12 [P1] OUTPUT State Isolation (units=11)
+  - CAUS-OUTPUT-13 [P2] OUTPUT Side-Effect Containment (units=2)
+  - CAUS-OUTPUT-15 [P2] OUTPUT Verification Readiness (units=15)
+- CLI: 3 requirements
+  - CAUS-CLI-21 [P2] CLI Boundary Contract (units=11)
+  - CAUS-CLI-22 [P1] CLI State Isolation (units=8)
+  - CAUS-CLI-25 [P2] CLI Verification Readiness (units=11)
+- PLUGIN_MGMT: 4 requirements
+  - CAUS-PLUGINMGMT-31 [P2] PLUGIN_MGMT Boundary Contract (units=7)
+  - CAUS-PLUGINMGMT-32 [P2] PLUGIN_MGMT State Isolation (units=3)
+  - CAUS-PLUGINMGMT-33 [P1] PLUGIN_MGMT Side-Effect Containment (units=4)
+  - CAUS-PLUGINMGMT-35 [P2] PLUGIN_MGMT Verification Readiness (units=7)
+- SESSION_AUTH: 3 requirements
+  - CAUS-SESSIONAUT-41 [P2] SESSION_AUTH Boundary Contract (units=5)
+  - CAUS-SESSIONAUT-42 [P1] SESSION_AUTH State Isolation (units=5)
+  - CAUS-SESSIONAUT-45 [P2] SESSION_AUTH Verification Readiness (units=5)
+- INTERNAL: 3 requirements
+  - CAUS-INTERNAL-51 [P2] INTERNAL Boundary Contract (units=2)
+  - CAUS-INTERNAL-52 [P2] INTERNAL State Isolation (units=2)
+  - CAUS-INTERNAL-55 [P2] INTERNAL Verification Readiness (units=2)
+
+Diagram artifact:
+- /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/6_causation/diagrams/causal_traceability.mmd

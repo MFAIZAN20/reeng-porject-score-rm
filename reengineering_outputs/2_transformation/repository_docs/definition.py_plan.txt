@@ -1,0 +1,13 @@
+REFACTORING PLAN FOR: definition.py
+----------------------------------------
+The following lines contain Deep Nesting (12+ spaces).
+Action Required: Apply 'Guard Clauses' or Extract Methods.
+
+ - Line 637
+ - Line 638
+ - Line 650
+ - Line 655
+ - Line 257
+ - Line 638
+ - Line 650
+ - Line 655

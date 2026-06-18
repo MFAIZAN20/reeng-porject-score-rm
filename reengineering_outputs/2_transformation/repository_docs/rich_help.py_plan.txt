@@ -1,0 +1,24 @@
+REFACTORING PLAN FOR: rich_help.py
+----------------------------------------
+The following lines contain Deep Nesting (12+ spaces).
+Action Required: Apply 'Guard Clauses' or Extract Methods.
+
+ - Line 111
+ - Line 147
+ - Line 151
+ - Line 159
+ - Line 164
+ - Line 182
+ - Line 196
+ - Line 38
+ - Line 61
+ - Line 82
+ - Line 94
+ - Line 100
+ - Line 111
+ - Line 116
+ - Line 147
+ - Line 151
+ - Line 159
+ - Line 164
+ - Line 182

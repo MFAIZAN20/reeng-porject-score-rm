@@ -1,0 +1,18 @@
+REFACTORING PLAN FOR: requestitems.py
+----------------------------------------
+The following lines contain Deep Nesting (12+ spaces).
+Action Required: Apply 'Guard Clauses' or Extract Methods.
+
+ - Line 101
+ - Line 112
+ - Line 115
+ - Line 117
+ - Line 154
+ - Line 177
+ - Line 214
+ - Line 227
+ - Line 96
+ - Line 101
+ - Line 112
+ - Line 115
+ - Line 181

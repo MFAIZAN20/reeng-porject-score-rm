@@ -1,0 +1,217 @@
+========== ENCAPSULATION LAYER - LEXICAL + STRUCTURAL SCAN ==========
+Scope: httpie/**/*.py only (tests/docs/extras excluded)
+Generated: 2026-05-09
+Method: Deterministic AST-driven static analysis (no source mutation)
+
+## 1) Scope Guard
+- Python modules scanned: 78
+- Total LOC: 9817
+- Callable units (functions + methods): 461
+
+## 2) Lexical Indicators
+- def: 461
+- async def: 0
+- class: 106
+- import: 121
+- from import: 360
+- global: 0
+- nonlocal: 2
+- if: 486
+- for: 84
+- while: 5
+- try: 65
+
+## 3) Module-Level State Candidates
+- httpie/cli/constants.py: 38
+- httpie/output/ui/rich_help.py: 19
+- httpie/cli/definition.py: 17
+- httpie/output/formatters/colors.py: 10
+- httpie/cli/nested_json/tokens.py: 8
+- httpie/config.py: 7
+- httpie/cli/options.py: 6
+- httpie/manager/cli.py: 6
+- httpie/sessions.py: 6
+- httpie/client.py: 5
+- httpie/compat.py: 5
+- httpie/internal/update_warnings.py: 5
+- httpie/output/ui/palette.py: 5
+- httpie/__init__.py: 4
+- httpie/utils.py: 4
+
+## 4) Top-Level Executable Blocks (Loose Code)
+- Total loose executable blocks: 77
+- httpie/cli/definition.py: 58
+  - L57: call -> positional_arguments.add_argument
+  - L74: call -> positional_arguments.add_argument
+  - L89: call -> positional_arguments.add_argument
+  - L153: call -> content_types.add_argument
+  - L167: call -> content_types.add_argument
+  - L183: call -> content_types.add_argument
+- httpie/manager/cli.py: 4
+  - L142: call -> parser.add_argument
+  - L153: call -> parser.add_argument
+  - L163: call -> parser.add_argument
+  - L181: call -> generate_subparsers
+- httpie/compat.py: 2
+  - L20: Try -> control
+  - L73: If -> control
+- httpie/context.py: 2
+  - L11: Try -> control
+  - L23: If -> control
+- httpie/__main__.py: 1
+  - L17: If -> control
+- httpie/client.py: 1
+  - L33: call -> urllib3.disable_warnings
+- httpie/legacy/v3_1_0_session_cookie_format.py: 1
+  - L4: If -> control
+- httpie/legacy/v3_2_0_session_header_format.py: 1
+  - L3: If -> control
+
+## 5) Syntax Boundary Hotspots
+### Largest top-level functions
+- httpie/core.py:32 raw_main (span=112)
+- httpie/output/ui/rich_help.py:128 to_help_message (span=103)
+- httpie/cli/nested_json/parse.py:23 parse (span=102)
+- httpie/client.py:43 collect_messages (span=98)
+- httpie/core.py:170 program (span=98)
+- httpie/cli/nested_json/interpret.py:30 interpret (span=75)
+- httpie/downloads.py:27 parse_content_range (span=56)
+- httpie/output/formatters/colors.py:142 get_lexer (span=53)
+- httpie/cli/argtypes.py:202 parse_format_options (span=52)
+- httpie/cli/nested_json/parse.py:127 tokenize (span=52)
+- httpie/output/ui/rich_help.py:72 to_usage (span=52)
+- httpie/output/writer.py:153 get_stream_type_and_kwargs (span=52)
+
+### Largest methods
+- httpie/cli/requestitems.py:37 RequestItems.from_args (span=84)
+- httpie/cli/argparser.py:282 HTTPieArgumentParser._process_auth (span=74)
+- httpie/downloads.py:202 Downloader.start (span=59)
+- httpie/cli/options.py:113 Argument.serialize (span=53)
+- httpie/cli/argtypes.py:64 KeyValueArgType.__call__ (span=45)
+- httpie/cli/argparser.py:151 HTTPieArgumentParser.parse_args (span=44)
+- httpie/manager/tasks/plugins.py:60 PluginInstaller._install (span=44)
+- httpie/cli/argparser.py:448 HTTPieArgumentParser._parse_items (span=43)
+- httpie/cli/argparser.py:227 HTTPieArgumentParser._setup_standard_streams (span=41)
+- httpie/cli/argparser.py:409 HTTPieArgumentParser._guess_method (span=38)
+- httpie/cli/argparser.py:492 HTTPieArgumentParser._process_output_options (span=38)
+- httpie/manager/tasks/plugins.py:148 PluginInstaller._uninstall (span=35)
+
+## 6) Control Flow Hotspots
+- httpie/core.py:32 raw_main (CC=40, span=112)
+- httpie/core.py:170 program (CC=28, span=98)
+- httpie/cli/argparser.py:282 _process_auth (CC=24, span=74)
+- httpie/client.py:43 collect_messages (CC=21, span=98)
+- httpie/output/formatters/colors.py:142 get_lexer (CC=17, span=53)
+- httpie/cli/nested_json/interpret.py:30 interpret (CC=16, span=75)
+- httpie/cli/nested_json/parse.py:23 parse (CC=15, span=102)
+- httpie/cli/nested_json/parse.py:127 tokenize (CC=12, span=52)
+- httpie/client.py:325 make_request_kwargs (CC=12, span=50)
+- httpie/cli/argparser.py:448 _parse_items (CC=12, span=43)
+- httpie/output/ui/rich_help.py:128 to_help_message (CC=11, span=103)
+- httpie/cli/argtypes.py:202 parse_format_options (CC=11, span=52)
+- httpie/output/ui/rich_help.py:72 to_usage (CC=11, span=52)
+- httpie/cli/argparser.py:151 parse_args (CC=11, span=44)
+- httpie/cli/argparser.py:227 _setup_standard_streams (CC=11, span=41)
+
+## 7) Data-Flow Shared-State Signals
+- Module-global references: 150
+- Module-global writes: 0
+- Highest global-access call sites:
+  - httpie/output/ui/rich_help.py:128 to_help_message (refs=21, writes=0, mutable_refs=3)
+  - httpie/config.py:20 get_default_config_dir (refs=6, writes=0, mutable_refs=2)
+  - httpie/cli/nested_json/tokens.py:68 reconstruct (refs=6, writes=0, mutable_refs=0)
+  - httpie/output/ui/rich_help.py:72 to_usage (refs=6, writes=0, mutable_refs=0)
+  - httpie/utils.py:248 split_iterable (refs=4, writes=0, mutable_refs=4)
+  - httpie/cli/options.py:193 to_argparse (refs=4, writes=0, mutable_refs=3)
+  - httpie/client.py:263 make_default_headers (refs=4, writes=0, mutable_refs=0)
+  - httpie/cli/utils.py:29 __init__ (refs=3, writes=0, mutable_refs=3)
+  - httpie/uploads.py:99 observe_stdin_for_data_thread (refs=3, writes=0, mutable_refs=3)
+  - httpie/cli/nested_json/interpret.py:30 interpret (refs=3, writes=0, mutable_refs=2)
+  - httpie/cli/nested_json/interpret.py:36 type_check (refs=3, writes=0, mutable_refs=2)
+  - httpie/output/ui/man_pages.py:16 is_available (refs=3, writes=0, mutable_refs=1)
+
+### Shared `args` bridge (written in one module, read in others)
+- args.all: written in httpie/cli/argparser.py, read in httpie/client.py
+- args.auth: written in httpie/cli/argparser.py, read in httpie/client.py
+- args.auth_plugin: written in httpie/cli/argparser.py, read in httpie/client.py
+- args.cert_key_pass: written in httpie/cli/argparser.py, read in httpie/client.py
+- args.data: written in httpie/cli/argparser.py, read in httpie/client.py
+- args.download: written in httpie/cli/argparser.py, read in httpie/core.py
+- args.download_resume: written in httpie/cli/argparser.py, read in httpie/core.py
+- args.files: written in httpie/cli/argparser.py, read in httpie/client.py
+- args.form: written in httpie/cli/argparser.py, read in httpie/client.py
+- args.headers: written in httpie/cli/argparser.py, read in httpie/client.py, httpie/core.py
+- args.json: written in httpie/cli/argparser.py, read in httpie/client.py
+- args.method: written in httpie/cli/argparser.py, read in httpie/client.py
+- args.multipart: written in httpie/cli/argparser.py, read in httpie/client.py
+- args.multipart_data: written in httpie/cli/argparser.py, read in httpie/client.py
+- args.output_file: written in httpie/cli/argparser.py, read in httpie/core.py
+- args.output_file_specified: written in httpie/cli/argparser.py, read in httpie/core.py
+- args.output_options: written in httpie/cli/argparser.py, read in httpie/core.py
+- args.params: written in httpie/cli/argparser.py, read in httpie/client.py
+- args.url: written in httpie/cli/argparser.py, read in httpie/client.py
+
+### Shared `env` writes
+- env.args: written in httpie/cli/argparser.py
+- env.program_name: written in httpie/core.py
+- env.quiet: written in httpie/cli/argparser.py
+- env.stderr: written in httpie/cli/argparser.py
+- env.stdout: written in httpie/cli/argparser.py
+- env.stdout_isatty: written in httpie/cli/argparser.py
+
+## 8) Coupling + Slice Boundaries
+- Internal edges: 205
+- Intra-slice edges: 99
+- Cross-slice edges: 106
+- Cohesion proxy: 0.483
+
+### Top fan-out modules
+- httpie.core: 15
+- httpie.client: 13
+- httpie.cli.argparser: 9
+- httpie.cli.definition: 8
+- httpie.manager.tasks.plugins: 8
+- httpie.sessions: 8
+- httpie.output.writer: 7
+- httpie.cli.requestitems: 6
+- httpie.context: 6
+- httpie.manager.__main__: 6
+- httpie.manager.tasks.sessions: 6
+- httpie.output.formatters.colors: 6
+
+### Top fan-in modules
+- httpie.context: 21
+- httpie.utils: 14
+- httpie.compat: 10
+- httpie.status: 9
+- httpie.cli.constants: 9
+- httpie.plugins.registry: 7
+- httpie.cli.dicts: 6
+- httpie.__init__: 6
+- httpie.models: 6
+- httpie.plugins.__init__: 6
+- httpie.cli.argtypes: 5
+- httpie.sessions: 5
+
+### Dominant cross-slice directions
+- manager -> root: 19
+- output -> root: 15
+- root -> cli: 11
+- internal -> root: 8
+- cli -> root: 7
+- root -> output: 6
+- output -> plugins: 6
+- manager -> cli: 5
+- output -> cli: 5
+- plugins -> output: 4
+- cli -> plugins: 3
+- root -> plugins: 3
+
+## 9) Program Slicing Candidates
+- CLI: 17 modules
+- CoreSupport: 11 modules
+- InternalDaemon: 5 modules
+- Output: 23 modules
+- PluginManager: 13 modules
+- RequestExecution: 5 modules
+- SessionAuth: 4 modules

@@ -1,0 +1,30 @@
+REFACTORING PLAN FOR: client.py
+----------------------------------------
+The following lines contain Deep Nesting (12+ spaces).
+Action Required: Apply 'Guard Clauses' or Extract Methods.
+
+ - Line 125
+ - Line 126
+ - Line 128
+ - Line 130
+ - Line 170
+ - Line 201
+ - Line 271
+ - Line 339
+ - Line 347
+ - Line 353
+ - Line 150
+ - Line 77
+ - Line 108
+ - Line 125
+ - Line 126
+ - Line 128
+ - Line 130
+ - Line 137
+ - Line 170
+ - Line 195
+ - Line 201
+ - Line 243
+ - Line 251
+ - Line 271
+ - Line 292

@@ -1,0 +1,25 @@
+REFACTORING PLAN FOR: options.py
+----------------------------------------
+The following lines contain Deep Nesting (12+ spaces).
+Action Required: Apply 'Guard Clauses' or Extract Methods.
+
+ - Line 151
+ - Line 153
+ - Line 160
+ - Line 161
+ - Line 162
+ - Line 34
+ - Line 51
+ - Line 53
+ - Line 80
+ - Line 106
+ - Line 122
+ - Line 132
+ - Line 142
+ - Line 146
+ - Line 150
+ - Line 151
+ - Line 161
+ - Line 162
+ - Line 176
+ - Line 210

@@ -1,0 +1,62 @@
+Regeneration Stage Documentation (SCORE/RM)
+
+Layer chaining:
+- This stage consumes causation artifacts from (N-1).
+- (N-1)-FF input: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/6_causation/causal_specs/ff_code_manifest.json
+- (N-1)-MF input: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/6_causation/metrics.txt
+- (N-1)-DF input: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/6_causation/documentation.txt
+- (N)-FF output: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/7_regeneration/code/httpie-rust
+
+Regeneration objective:
+- Regenerate HTTPie behavior into executable Rust modules.
+- Preserve requirement traceability from causation IDs into concrete code units.
+- Implement P1 requirements first while keeping end-to-end CLI execution working.
+
+Pass-oriented implementation summary:
+- Pass 1 (Core Engine): main.rs, cli.rs, items.rs
+- Pass 2 (HTTP Client + Sessions): request.rs, sessions.rs, config.rs
+- Pass 3 (Auth System): auth/mod.rs, auth/basic.rs, auth/bearer.rs, auth/digest.rs
+- Pass 4 (Output + Formatting): output.rs, download.rs, format/*
+- Pass 5 (Plugin + Final Wiring): plugins/mod.rs, plugins/manager.rs, utils.rs, exceptions.rs, final main orchestration
+
+Generated Rust project structure:
+- code/httpie-rust/Cargo.toml
+- code/httpie-rust/src/main.rs
+- code/httpie-rust/src/cli.rs
+- code/httpie-rust/src/config.rs
+- code/httpie-rust/src/items.rs
+- code/httpie-rust/src/request.rs
+- code/httpie-rust/src/response.rs
+- code/httpie-rust/src/output.rs
+- code/httpie-rust/src/download.rs
+- code/httpie-rust/src/sessions.rs
+- code/httpie-rust/src/utils.rs
+- code/httpie-rust/src/exceptions.rs
+- code/httpie-rust/src/auth/mod.rs
+- code/httpie-rust/src/auth/basic.rs
+- code/httpie-rust/src/auth/bearer.rs
+- code/httpie-rust/src/auth/digest.rs
+- code/httpie-rust/src/format/mod.rs
+- code/httpie-rust/src/format/json.rs
+- code/httpie-rust/src/format/headers.rs
+- code/httpie-rust/src/format/xml.rs
+- code/httpie-rust/src/format/html.rs
+- code/httpie-rust/src/plugins/mod.rs
+- code/httpie-rust/src/plugins/manager.rs
+
+Architecture decisions:
+- Request orchestration uses explicit RequestSpec and RequestTrace contracts.
+- Authentication is trait-based (AuthPlugin) and extensible across basic/bearer/digest.
+- Session persistence is isolated in sessions.rs with explicit load/apply/update/save boundaries.
+- Output concerns are separated from transport concerns through output.rs + format modules.
+- Error propagation uses anyhow::Result with contextual mapping instead of unwrap.
+
+Traceability strategy:
+- Requirement IDs (CAUS-*) are embedded in doc comments on public contracts and key functions.
+- The regeneration map diagram links each causation requirement to concrete Rust modules.
+- Coverage status after verification: 22/22 requirements tagged, including all 5 P1 requirements.
+
+Validation status:
+- Build/test command executed: cargo test
+- Result: PASS (6/6 unit tests)
+- Targeted parser validation: request item operators (:, =, :=, ==, @, @...;type=...) covered in tests

@@ -1,0 +1,615 @@
+httpie/__main__.py
+    F 6:0 main - A
+httpie/adapters.py
+    C 5:0 HTTPieHTTPAdapter - A
+    M 7:4 HTTPieHTTPAdapter.build_response - A
+httpie/client.py
+    F 43:0 collect_messages - D
+    F 325:0 make_request_kwargs - C
+    F 263:0 make_default_headers - B
+    F 192:0 finalize_headers - A
+    F 212:0 transform_headers - A
+    F 233:0 apply_missing_repeated_headers - A
+    F 288:0 make_send_kwargs_mergeable_from_env - A
+    F 156:0 build_requests_session - A
+    F 145:0 max_headers - A
+    F 281:0 make_send_kwargs - A
+    F 314:0 json_dict_to_request_body - A
+    F 187:0 dump_request - A
+    F 377:0 ensure_path_as_is - A
+httpie/compat.py
+    F 86:0 get_dist_name - B
+    F 104:0 ensure_default_certs_loaded - A
+    C 25:4 cached_property - A
+    M 48:8 cached_property.__set_name__ - A
+    F 79:0 find_entry_points - A
+    M 58:8 cached_property.__get__ - A
+    M 38:8 cached_property.func - A
+    M 44:8 cached_property.__init__ - A
+httpie/config.py
+    M 110:4 BaseConfigDict.save - A
+    F 20:0 get_default_config_dir - A
+    F 65:0 read_raw_config - A
+    C 80:0 BaseConfigDict - A
+    M 103:4 BaseConfigDict.load - A
+    C 137:0 Config - A
+    C 61:0 ConfigFileError - A
+    M 85:4 BaseConfigDict.__init__ - A
+    M 89:4 BaseConfigDict.ensure_directory - A
+    M 92:4 BaseConfigDict.is_new - A
+    M 95:4 BaseConfigDict.pre_process_data - A
+    M 99:4 BaseConfigDict.post_process_data - A
+    M 131:4 BaseConfigDict.version - A
+    M 143:4 Config.__init__ - A
+    M 149:4 Config.default_options - A
+    M 152:4 Config._configured_path - A
+    M 158:4 Config.plugins_dir - A
+    M 162:4 Config.version_info_file - A
+    M 166:4 Config.developer_mode - A
+httpie/context.py
+    M 93:4 Environment.__init__ - B
+    C 46:0 Environment - A
+    M 140:4 Environment.config - A
+    M 123:4 Environment.__str__ - A
+    M 170:4 Environment.log_error - A
+    M 152:4 Environment.devnull - A
+    M 184:4 Environment.apply_warnings_filter - A
+    C 27:0 LogLevel - A
+    M 134:4 Environment.__repr__ - A
+    M 158:4 Environment.as_silent - A
+    M 188:4 Environment._make_rich_console - A
+    M 212:4 Environment.rich_console - A
+    M 216:4 Environment.rich_error_console - A
+httpie/cookies.py
+    C 8:0 HTTPieCookiePolicy - A
+    M 9:4 HTTPieCookiePolicy.return_ok_secure - A
+    M 22:4 HTTPieCookiePolicy._is_local_host - A
+httpie/core.py
+    F 32:0 raw_main - D
+    F 170:0 program - D
+    F 285:0 decode_raw_args - A
+    F 146:0 main - A
+    F 270:0 print_debug_info - A
+httpie/downloads.py
+    F 27:0 parse_content_range - B
+    F 106:0 filename_from_url - B
+    M 202:4 Downloader.start - B
+    F 151:0 get_unique_filename - A
+    M 368:4 DownloadStatus.finished - A
+    F 85:0 filename_from_content_disposition - A
+    F 126:0 trim_filename - A
+    F 137:0 get_filename_max_length - A
+    C 162:0 Downloader - A
+    M 186:4 Downloader.pre_request - A
+    M 271:4 Downloader.interrupted - A
+    M 289:4 Downloader._get_output_file_from_response - A
+    C 307:0 DownloadStatus - A
+    M 325:4 DownloadStatus.start_display - A
+    M 359:4 DownloadStatus.time_spent - A
+    F 144:0 trim_filename_if_needed - A
+    M 262:4 Downloader.finish - A
+    M 318:4 DownloadStatus.started - A
+    M 349:4 DownloadStatus.chunk_downloaded - A
+    M 375:4 DownloadStatus.terminate - A
+    C 23:0 ContentRangeError - A
+    M 164:4 Downloader.__init__ - A
+    M 267:4 Downloader.failed - A
+    M 278:4 Downloader.chunk_downloaded - A
+    M 310:4 DownloadStatus.__init__ - A
+    M 355:4 DownloadStatus.has_finished - A
+httpie/encoding.py
+    F 11:0 detect_encoding - A
+    F 32:0 smart_decode - A
+    F 44:0 smart_encode - A
+httpie/models.py
+    M 140:4 HTTPRequest.headers - B
+    M 71:4 HTTPResponse.headers - B
+    C 61:0 HTTPResponse - A
+    M 104:4 HTTPResponse.version - A
+    C 130:0 HTTPRequest - A
+    C 202:0 OutputOptions - A
+    F 180:0 infer_requests_message_kind - A
+    M 164:4 HTTPRequest.body - A
+    M 208:4 OutputOptions.any - A
+    C 23:0 HTTPMessage - A
+    M 53:4 HTTPMessage.content_type - A
+    M 67:4 HTTPResponse.iter_lines - A
+    M 89:4 HTTPResponse.metadata - A
+    M 216:4 OutputOptions.from_message - A
+    M 26:4 HTTPMessage.__init__ - A
+    M 29:4 HTTPMessage.iter_body - A
+    M 33:4 HTTPMessage.iter_lines - A
+    M 38:4 HTTPMessage.headers - A
+    M 43:4 HTTPMessage.metadata - A
+    M 48:4 HTTPMessage.encoding - A
+    M 64:4 HTTPResponse.iter_body - A
+    M 133:4 HTTPRequest.iter_body - A
+    M 136:4 HTTPRequest.iter_lines - A
+    C 175:0 RequestsMessageKind - A
+httpie/sessions.py
+    M 200:4 Session._compute_new_headers - C
+    M 273:4 Session.auth - B
+    F 60:0 materialize_cookie - A
+    F 92:0 get_httpie_session - A
+    C 124:0 Session - A
+    M 158:4 Session._add_cookies - A
+    M 170:4 Session.pre_process_data - A
+    M 230:4 Session.update_headers - A
+    F 75:0 materialize_cookies - A
+    F 82:0 materialize_headers - A
+    M 185:4 Session.post_process_data - A
+    M 263:4 Session.remove_cookies - A
+    M 302:4 Session.auth - A
+    M 310:4 Session.warn_legacy_usage - A
+    F 42:0 is_anonymous_session - A
+    F 46:0 session_hostname_to_dirname - A
+    F 56:0 strip_port - A
+    M 128:4 Session.__init__ - A
+    M 251:4 Session.headers - A
+    M 255:4 Session.cookies - A
+    M 260:4 Session.cookies - A
+    M 307:4 Session.is_anonymous - A
+httpie/ssl_.py
+    F 92:0 _is_key_file_encrypted - A
+    C 29:0 HTTPieCertificate - A
+    C 40:0 HTTPieHTTPSAdapter - A
+    M 63:4 HTTPieHTTPSAdapter.cert_verify - A
+    M 71:4 HTTPieHTTPSAdapter._create_ssl_context - A
+    M 88:4 HTTPieHTTPSAdapter.get_default_ciphers_names - A
+    M 34:4 HTTPieCertificate.to_raw_cert - A
+    M 41:4 HTTPieHTTPSAdapter.__init__ - A
+    M 55:4 HTTPieHTTPSAdapter.init_poolmanager - A
+    M 59:4 HTTPieHTTPSAdapter.proxy_manager_for - A
+httpie/status.py
+    F 23:0 http_status_to_exit_status - A
+    C 5:0 ExitStatus - A
+httpie/uploads.py
+    F 146:0 _prepare_file_for_upload - B
+    F 191:0 prepare_request_body - B
+    F 252:0 compress_request - A
+    F 130:0 _read_file_with_selectors - A
+    C 44:0 ChunkedMultipartUploadStream - A
+    M 55:4 ChunkedMultipartUploadStream.__iter__ - A
+    F 87:0 is_stdin - A
+    F 99:0 observe_stdin_for_data_thread - A
+    F 230:0 get_multipart_data_and_content_type - A
+    C 25:0 ChunkedUploadStream - A
+    M 36:4 ChunkedUploadStream.__iter__ - A
+    F 65:0 as_bytes - A
+    C 20:0 ChunkedStream - A
+    F 75:0 _wrap_function_with_callback - A
+    M 21:4 ChunkedStream.__iter__ - A
+    M 26:4 ChunkedUploadStream.__init__ - A
+    M 47:4 ChunkedMultipartUploadStream.__init__ - A
+httpie/utils.py
+    F 156:0 get_expired_cookies - A
+    F 188:0 _max_age_to_expires - A
+    F 80:0 humanize_bytes - A
+    F 203:0 parse_content_type_header - A
+    F 229:0 get_site_paths - A
+    F 248:0 split_iterable - A
+    F 143:0 split_cookies - A
+    F 258:0 unwrap_context - A
+    F 275:0 open_with_lockfile - A
+    C 27:0 JsonDictPreservingDuplicateKeys - A
+    M 40:4 JsonDictPreservingDuplicateKeys._ensure_items_used - A
+    C 124:0 ExplicitNullAuth - A
+    F 72:0 load_json_preserve_order_and_dupe_keys - A
+    F 76:0 repr_dict - A
+    F 133:0 get_content_type - A
+    F 221:0 as_site - A
+    F 266:0 url_as_host - A
+    F 293:0 is_version_greater - A
+    M 36:4 JsonDictPreservingDuplicateKeys.__init__ - A
+    M 65:4 JsonDictPreservingDuplicateKeys.items - A
+    M 129:4 ExplicitNullAuth.__call__ - A
+    C 270:0 LockFileError - A
+httpie/cli/argparser.py
+    M 282:4 HTTPieArgumentParser._process_auth - D
+    M 151:4 HTTPieArgumentParser.parse_args - C
+    M 409:4 HTTPieArgumentParser._guess_method - C
+    M 448:4 HTTPieArgumentParser._parse_items - C
+    M 227:4 HTTPieArgumentParser._setup_standard_streams - B
+    M 492:4 HTTPieArgumentParser._process_output_options - B
+    C 138:0 HTTPieArgumentParser - B
+    M 357:4 HTTPieArgumentParser._apply_no_options - B
+    M 542:4 HTTPieArgumentParser._process_download_options - B
+    M 51:4 HTTPieHelpFormatter.add_usage - B
+    M 205:4 HTTPieArgumentParser._process_url - B
+    M 531:4 HTTPieArgumentParser._process_pretty_options - B
+    C 81:0 BaseHTTPieArgumentParser - A
+    M 90:4 BaseHTTPieArgumentParser.parse_args - A
+    M 109:4 BaseHTTPieArgumentParser._print_message - A
+    C 128:0 HTTPieManagerArgumentParser - A
+    M 269:4 HTTPieArgumentParser._process_ssl_cert - A
+    M 575:4 HTTPieArgumentParser.print_usage - A
+    C 32:0 HTTPieHelpFormatter - A
+    M 129:4 HTTPieManagerArgumentParser.parse_known_args - A
+    M 554:4 HTTPieArgumentParser._process_format_options - A
+    M 399:4 HTTPieArgumentParser._ensure_one_data_source - A
+    M 561:4 HTTPieArgumentParser.print_manual - A
+    M 42:4 HTTPieHelpFormatter.__init__ - A
+    M 47:4 HTTPieHelpFormatter._split_lines - A
+    M 82:4 BaseHTTPieArgumentParser.__init__ - A
+    M 146:4 HTTPieArgumentParser.__init__ - A
+    M 196:4 HTTPieArgumentParser._process_request_type - A
+    M 382:4 HTTPieArgumentParser._body_from_file - A
+    M 391:4 HTTPieArgumentParser._body_from_input - A
+    M 598:4 HTTPieArgumentParser.error - A
+httpie/cli/argtypes.py
+    F 202:0 parse_format_options - B
+    M 64:4 KeyValueArgType.__call__ - B
+    C 48:0 KeyValueArgType - A
+    M 110:4 KeyValueArgType.tokenize - A
+    C 28:0 SessionNameValidator - A
+    M 33:4 SessionNameValidator.__call__ - A
+    C 133:0 PromptMixin - A
+    C 168:0 AuthCredentialsArgType - A
+    F 194:0 readable_file_arg - A
+    F 262:0 response_charset_type - A
+    F 271:0 response_mime_type - A
+    C 12:0 KeyValueArg - A
+    C 41:0 Escaped - A
+    M 58:4 KeyValueArgType.__init__ - A
+    M 134:4 PromptMixin._prompt_password - A
+    C 148:0 SSLCredentials - A
+    C 158:0 AuthCredentials - A
+    M 173:4 AuthCredentialsArgType.__call__ - A
+    M 15:4 KeyValueArg.__init__ - A
+    M 21:4 KeyValueArg.__eq__ - A
+    M 24:4 KeyValueArg.__repr__ - A
+    M 30:4 SessionNameValidator.__init__ - A
+    M 44:4 Escaped.__repr__ - A
+    M 143:4 PromptMixin._getpass - A
+    M 151:4 SSLCredentials.__init__ - A
+    M 154:4 SSLCredentials.prompt_password - A
+    M 161:4 AuthCredentials.has_password - A
+    M 164:4 AuthCredentials.prompt_password - A
+httpie/cli/constants.py
+    C 96:0 PrettyOptions - A
+    C 131:0 RequestType - A
+httpie/cli/dicts.py
+    C 53:0 MultiValueOrderedDict - A
+    C 12:0 HTTPHeadersDict - A
+    M 18:4 HTTPHeadersDict.add - A
+    M 56:4 MultiValueOrderedDict.__setitem__ - A
+    M 73:4 MultiValueOrderedDict.items - A
+    M 38:4 HTTPHeadersDict.remove_item - A
+    C 6:0 BaseMultiDict - A
+    C 49:0 RequestJSONDataDict - A
+    C 81:0 RequestQueryParamsDict - A
+    C 85:0 RequestDataDict - A
+    C 89:0 MultipartRequestDataDict - A
+    C 93:0 RequestFilesDict - A
+httpie/cli/exceptions.py
+    C 1:0 ParseError - A
+httpie/cli/options.py
+    M 113:4 Argument.serialize - C
+    C 98:0 Argument - A
+    F 193:0 to_argparse - A
+    M 50:4 ParserSpec.finalize - A
+    M 102:4 Argument.post_init - A
+    F 19:0 map_qualifiers - A
+    F 28:0 drop_keys - A
+    C 42:0 ParserSpec - A
+    C 73:0 Group - A
+    M 89:4 Group.serialize - A
+    M 64:4 ParserSpec.serialize - A
+    M 79:4 Group.finalize - A
+    M 175:4 Argument.__getattr__ - A
+    F 238:0 to_data - A
+    F 242:0 parser_to_parser_spec - A
+    C 12:0 Qualifiers - A
+    M 59:4 ParserSpec.add_group - A
+    M 83:4 Group.add_argument - A
+    M 168:4 Argument.is_positional - A
+    M 172:4 Argument.is_hidden - A
+httpie/cli/requestitems.py
+    M 37:4 RequestItems.from_args - B
+    C 24:0 RequestItems - B
+    F 150:0 process_file_upload_arg - A
+    F 212:0 load_text_file - A
+    M 26:4 RequestItems.__init__ - A
+    F 126:0 process_header_arg - A
+    F 134:0 process_empty_header_arg - A
+    F 165:0 convert_json_value_to_form_if_needed - A
+    F 226:0 load_json - A
+    F 130:0 process_embed_header_arg - A
+    F 142:0 process_query_param_arg - A
+    F 146:0 process_embed_query_param_arg - A
+    F 189:0 process_data_item_arg - A
+    F 193:0 process_data_embed_file_contents_arg - A
+    F 197:0 process_data_embed_raw_json_file_arg - A
+    F 203:0 process_data_raw_json_embed_arg - A
+    F 208:0 process_data_nested_json_embed_args - A
+httpie/cli/utils.py
+    M 49:4 LazyChoices.load - A
+    C 28:0 LazyChoices - A
+    M 57:4 LazyChoices.help - A
+    C 7:0 Manual - A
+    M 72:4 LazyChoices.__iter__ - A
+    M 8:4 Manual.__init__ - A
+    M 23:4 Manual.__call__ - A
+    M 29:4 LazyChoices.__init__ - A
+    M 66:4 LazyChoices.help - A
+    M 69:4 LazyChoices.__contains__ - A
+    M 78:4 LazyChoices.__call__ - A
+httpie/cli/definition.py
+    F 626:0 format_auth_help - B
+    F 249:0 format_style_help - A
+httpie/cli/nested_json/errors.py
+    C 6:0 NestedJSONSyntaxError - A
+    M 19:4 NestedJSONSyntaxError.__str__ - A
+    M 7:4 NestedJSONSyntaxError.__init__ - A
+httpie/cli/nested_json/interpret.py
+    F 30:0 interpret - C
+    F 107:0 wrap_with_dict - A
+    F 119:0 unwrap_top_level_list_if_needed - A
+    F 23:0 interpret_nested_json - A
+httpie/cli/nested_json/parse.py
+    F 127:0 tokenize - B
+    F 23:0 parse - A
+    F 181:0 check_escaped_int - A
+    F 192:0 assert_cant_happen - A
+httpie/cli/nested_json/tokens.py
+    C 11:0 TokenKind - A
+    C 55:0 Path - A
+    M 68:4 Path.reconstruct - A
+    M 18:4 TokenKind.to_name - A
+    C 44:0 PathAction - A
+    M 56:4 Path.__init__ - A
+    C 37:0 Token - A
+    M 51:4 PathAction.to_string - A
+    C 79:0 NestedJSONArray - A
+httpie/internal/daemon_runner.py
+    F 41:0 run_daemon_task - A
+    F 12:0 _check_status - A
+    F 30:0 _parse_options - A
+    F 37:0 is_daemon_mode - A
+httpie/internal/daemons.py
+    F 55:0 _spawn_posix - B
+    F 22:0 _start_process - A
+    F 102:0 _spawn - A
+    F 112:0 spawn_daemon - A
+    F 32:0 _spawn_windows - A
+httpie/internal/update_warnings.py
+    F 141:0 check_updates - A
+    F 62:0 maybe_fetch_updates - A
+    F 107:0 _get_update_status - A
+    F 31:0 _read_data_error_free - A
+    F 55:0 fetch_updates - A
+    F 78:0 _get_suppress_context - A
+    F 136:0 get_update_status - A
+    F 40:0 _fetch_updates - A
+    F 91:0 _update_checker - A
+httpie/legacy/v3_1_0_session_cookie_format.py
+    F 36:0 pre_process - B
+    F 84:0 fix_layout - B
+    F 67:0 post_process - A
+httpie/legacy/v3_2_0_session_header_format.py
+    F 26:0 pre_process - A
+    F 49:0 post_process - A
+    F 67:0 fix_layout - A
+httpie/manager/__main__.py
+    F 12:0 is_http_command - A
+    F 32:0 main - A
+    F 51:0 program - A
+httpie/manager/cli.py
+    F 105:0 generate_subparsers - A
+    F 95:0 missing_subcommand - A
+httpie/manager/compat.py
+    F 18:0 _discover_system_pip - A
+    F 45:0 _run_pip_subprocess - A
+    F 62:0 run_pip - A
+    C 10:0 PipError - A
+    M 13:4 PipError.__init__ - A
+httpie/manager/core.py
+    F 33:0 program - A
+    F 26:0 dispatch_cli_task - A
+httpie/manager/tasks/check_updates.py
+    F 7:0 cli_check_updates - A
+httpie/manager/tasks/export_args.py
+    F 16:0 cli_export_args - A
+httpie/manager/tasks/plugins.py
+    M 60:4 PluginInstaller._install - B
+    M 111:4 PluginInstaller._clear_metadata - B
+    M 148:4 PluginInstaller._uninstall - B
+    M 217:4 PluginInstaller.run - B
+    M 196:4 PluginInstaller.list - B
+    C 21:0 PluginInstaller - A
+    M 45:4 PluginInstaller.fail - A
+    M 132:4 PluginInstaller.upgrade - A
+    M 184:4 PluginInstaller.uninstall - A
+    F 240:0 cli_plugins - A
+    M 30:4 PluginInstaller.setup_plugins_dir - A
+    M 23:4 PluginInstaller.__init__ - A
+    M 105:4 PluginInstaller.install - A
+httpie/manager/tasks/sessions.py
+    F 30:0 upgrade_session - B
+    F 17:0 cli_sessions - A
+    F 72:0 cli_upgrade_all_sessions - A
+    F 63:0 cli_upgrade_session - A
+httpie/output/models.py
+    C 10:0 ProcessingOptions - A
+    M 28:4 ProcessingOptions.get_prettify - A
+    M 35:4 ProcessingOptions.from_raw_args - A
+    M 43:4 ProcessingOptions.show_traceback - A
+httpie/output/processing.py
+    C 16:0 Conversion - A
+    M 19:4 Conversion.get_converter - A
+    C 26:0 Formatting - A
+    M 29:4 Formatting.__init__ - A
+    M 49:4 Formatting.format_body - A
+    F 12:0 is_valid_mime - A
+    M 44:4 Formatting.format_headers - A
+    M 55:4 Formatting.format_metadata - A
+httpie/output/streams.py
+    M 63:4 BaseStream.__iter__ - B
+    M 198:4 PrettyStream.iter_body - B
+    C 228:0 BufferedPrettyStream - B
+    M 238:4 BufferedPrettyStream.iter_body - B
+    M 115:4 EncodedStream.__init__ - A
+    C 30:0 BaseStream - A
+    C 105:0 EncodedStream - A
+    M 151:4 EncodedStream.encoding - A
+    M 138:4 EncodedStream.iter_body - A
+    C 170:0 PrettyStream - A
+    M 33:4 BaseStream.__init__ - A
+    C 88:0 RawStream - A
+    M 219:4 PrettyStream.process_body - A
+    C 20:0 DataSuppressedError - A
+    C 24:0 BinarySuppressedError - A
+    M 51:4 BaseStream.get_headers - A
+    M 55:4 BaseStream.get_metadata - A
+    M 60:4 BaseStream.iter_body - A
+    M 94:4 RawStream.__init__ - A
+    M 98:4 RawStream.iter_body - A
+    M 145:4 EncodedStream.decode_chunk - A
+    M 166:4 EncodedStream.encoding - A
+    M 181:4 PrettyStream.__init__ - A
+    M 190:4 PrettyStream.get_headers - A
+    M 194:4 PrettyStream.get_metadata - A
+httpie/output/utils.py
+    F 9:0 load_prefixed_json - A
+    F 27:0 parse_prefixed_json - A
+httpie/output/writer.py
+    F 153:0 get_stream_type_and_kwargs - B
+    F 27:0 write_message - B
+    F 122:0 build_output_stream_for_message - B
+    F 61:0 write_stream - A
+    F 79:0 write_stream_with_colors_win - A
+    F 100:0 write_raw_data - A
+httpie/output/formatters/colors.py
+    F 142:0 get_lexer - C
+    M 51:4 ColorFormatter.__init__ - A
+    F 371:0 make_styles - A
+    C 40:0 ColorFormatter - A
+    F 354:0 make_style - A
+    M 88:4 ColorFormatter.format_body - A
+    M 115:4 ColorFormatter.get_formatters - A
+    M 135:4 ColorFormatter.get_style_class - A
+    F 36:0 get_available_styles - A
+    M 81:4 ColorFormatter.format_headers - A
+    M 98:4 ColorFormatter.format_metadata - A
+    M 105:4 ColorFormatter.get_lexer_for_body - A
+    C 197:0 Solarized256Style - A
+httpie/output/formatters/headers.py
+    C 4:0 HeadersFormatter - A
+    M 6:4 HeadersFormatter.__init__ - A
+    M 10:4 HeadersFormatter.format_headers - A
+httpie/output/formatters/json.py
+    M 12:4 JSONFormatter.format_body - B
+    C 6:0 JSONFormatter - A
+    M 8:4 JSONFormatter.__init__ - A
+httpie/output/formatters/xml.py
+    F 29:0 pretty_xml - B
+    M 59:4 XMLFormatter.format_body - A
+    C 53:0 XMLFormatter - A
+    F 20:0 parse_declaration - A
+    F 14:0 parse_xml - A
+    M 55:4 XMLFormatter.__init__ - A
+httpie/output/lexers/common.py
+    F 1:0 precise - A
+httpie/output/lexers/http.py
+    F 25:0 http_response_type - A
+    F 45:0 request_method - A
+    C 54:0 SimplifiedHTTPLexer - A
+httpie/output/lexers/json.py
+    C 11:0 EnhancedJsonLexer - A
+httpie/output/lexers/metadata.py
+    F 13:0 speed_based_token - A
+    C 33:0 MetadataLexer - A
+httpie/output/ui/man_pages.py
+    F 16:0 is_available - A
+    F 39:0 display_for - A
+httpie/output/ui/palette.py
+    C 32:0 ColorString - A
+    F 260:0 get_color - A
+    M 33:4 ColorString.__or__ - A
+    C 74:0 GenericColor - A
+    M 91:4 GenericColor.apply_style - A
+    F 255:0 boldify - A
+    C 11:0 Styles - A
+    C 16:0 PieStyle - A
+    C 55:0 PieColor - A
+    C 105:0 _StyledGenericColor - A
+httpie/output/ui/rich_help.py
+    F 72:0 to_usage - C
+    F 128:0 to_help_message - C
+    F 54:0 unpack_argument - A
+    C 44:0 OptionsHighlighter - A
+httpie/output/ui/rich_palette.py
+    F 45:0 _make_rich_color_theme - A
+    C 26:0 _GenericColorCaster - A
+    M 32:4 _GenericColorCaster._translate - A
+    M 38:4 _GenericColorCaster.__getitem__ - A
+    M 41:4 _GenericColorCaster.get - A
+httpie/output/ui/rich_progress.py
+    M 30:4 BaseDisplay._print_summary - A
+    C 97:0 ProgressDisplay - A
+    C 11:0 BaseDisplay - A
+    C 62:0 StatusDisplay - A
+    M 86:4 StatusDisplay.stop - A
+    M 98:4 ProgressDisplay.start - A
+    M 132:4 ProgressDisplay.stop - A
+    M 14:4 BaseDisplay.start - A
+    M 19:4 BaseDisplay.update - A
+    M 22:4 BaseDisplay.stop - A
+    M 26:4 BaseDisplay.console - A
+    C 55:0 DummyDisplay - A
+    M 63:4 StatusDisplay.start - A
+    M 74:4 StatusDisplay.update - A
+    M 129:4 ProgressDisplay.update - A
+httpie/output/ui/rich_utils.py
+    F 12:0 render_as_string - A
+    F 23:0 enable_highlighter - A
+httpie/plugins/base.py
+    C 16:0 AuthPlugin - A
+    C 72:0 TransportPlugin - A
+    C 96:0 ConverterPlugin - A
+    C 124:0 FormatterPlugin - A
+    C 4:0 BasePlugin - A
+    M 58:4 AuthPlugin.get_auth - A
+    M 87:4 TransportPlugin.get_adapter - A
+    M 106:4 ConverterPlugin.__init__ - A
+    M 109:4 ConverterPlugin.convert - A
+    M 120:4 ConverterPlugin.supports - A
+    M 131:4 FormatterPlugin.__init__ - A
+    M 142:4 FormatterPlugin.format_headers - A
+    M 150:4 FormatterPlugin.format_body - A
+    M 159:4 FormatterPlugin.format_metadata - A
+httpie/plugins/builtin.py
+    C 13:0 HTTPBasicAuth - A
+    C 37:0 HTTPBearerAuth - A
+    C 47:0 BasicAuthPlugin - A
+    C 57:0 DigestAuthPlugin - A
+    C 71:0 BearerAuthPlugin - A
+    C 9:0 BuiltinAuthPlugin - A
+    M 15:4 HTTPBasicAuth.__call__ - A
+    M 31:4 HTTPBasicAuth.make_header - A
+    M 39:4 HTTPBearerAuth.__init__ - A
+    M 42:4 HTTPBearerAuth.__call__ - A
+    M 53:4 BasicAuthPlugin.get_auth - A
+    M 63:4 DigestAuthPlugin.get_auth - A
+    M 78:4 BearerAuthPlugin.get_auth - A
+httpie/plugins/manager.py
+    F 28:0 _load_directories - A
+    M 56:4 PluginManager.filter - A
+    M 66:4 PluginManager.load_installed_plugins - A
+    F 41:0 enable_plugins - A
+    C 48:0 PluginManager - A
+    M 49:4 PluginManager.register - A
+    M 59:4 PluginManager.iter_entry_points - A
+    M 86:4 PluginManager.get_auth_plugin_mapping - A
+    M 98:4 PluginManager.get_formatters_grouped - A
+    M 53:4 PluginManager.unregister - A
+    M 83:4 PluginManager.get_auth_plugins - A
+    M 91:4 PluginManager.get_auth_plugin - A
+    M 95:4 PluginManager.get_formatters - A
+    M 105:4 PluginManager.get_converters - A
+    M 109:4 PluginManager.get_transport_plugins - A
+    M 112:4 PluginManager.__str__ - A
+    M 120:4 PluginManager.__repr__ - A
+
+548 blocks (classes, functions, methods) analyzed.
+Average complexity: A (2.8886861313868613)

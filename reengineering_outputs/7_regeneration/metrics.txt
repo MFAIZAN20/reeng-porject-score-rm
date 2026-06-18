@@ -1,0 +1,47 @@
+========== REGENERATION METRICATION OUTPUT (SCORE/RM) ==========
+Generated: 2026-05-09
+
+Stage Chaining:
+- Input FF/code artifact: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/6_causation/causal_specs/ff_code_manifest.json
+- Input MF/metrics artifact: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/6_causation/metrics.txt
+- Input DF/docs artifact: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/6_causation/documentation.txt
+- Output FF/code artifact: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/7_regeneration/code/httpie-rust
+
+Before (Baseline from prior layers):
+- Python scope LOC (Step 1 encapsulation): 9817
+- Python files scanned (Step 1 encapsulation): 78
+- Causation units analyzed (Step 6): 51
+- Causation requirements generated (Step 6): 22
+- Causation trace links (Step 6): 155
+
+After (Rust regeneration actuals):
+- Total Rust LOC: 2196
+- Number of structs: 16
+- Number of traits: 1
+- Number of modules (*.rs files): 22
+- Unit tests: 6
+- unwrap() usage in src/: 0
+- Requirements covered by ID tags: 22/22
+- P1 requirements covered first: 5/5
+
+Improvement Quantification:
+- LOC reduction vs Python baseline: 77.63%
+- File/module count reduction vs Python baseline: 71.79%
+- Requirement traceability retained through regeneration: 100.0%
+
+Coverage Validation:
+- P1 IDs covered:
+  - CAUS-CLI-22
+  - CAUS-CORERUNTIM-02
+  - CAUS-OUTPUT-12
+  - CAUS-PLUGINMGMT-33
+  - CAUS-SESSIONAUT-42
+- Additional coverage check:
+  - CAUS-INTERNAL-52 present: YES
+- items.rs parser tests present: YES (6 tests total)
+- output formatting non-TTY color disable present: YES
+
+Verification Commands (executed):
+- cargo test (pass)
+- requirement ID scan against causation manifest (22/22)
+- structural counts via rg/find/wc (LOC/structs/traits/modules/tests)

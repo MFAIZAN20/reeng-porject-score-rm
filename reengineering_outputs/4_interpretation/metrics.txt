@@ -1,0 +1,71 @@
+========== INTERPRETATION METRICATION OUTPUT (SCORE/RM) ==========
+Generated: 2026-05-09
+
+Stage Chaining:
+- Input code artifact: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code
+- Input metrics artifact: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/metrics.txt
+- Input docs artifact: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/documentation.txt
+- Output FF/code manifest: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/4_interpretation/interpreted_code/ff_code_manifest.json
+
+Function Interpretation Summary:
+- Files analyzed: 51
+- Files with parse errors: 0
+- Total functions: 439
+- Pure-function candidates: 273
+- Global-state-dependent functions: 72
+- Object-state-mutating functions: 54
+- IO/side-effecting functions: 40
+
+Per-file non-pure counts:
+file | total_functions | non_pure | pure_candidates
+httpie/downloads.py | 23 | 14 | 9
+httpie/manager/tasks/plugins.py | 12 | 9 | 3
+httpie/sessions.py | 21 | 8 | 13
+httpie/cli/argtypes.py | 20 | 8 | 12
+httpie/cli/requestitems.py | 17 | 8 | 9
+httpie/uploads.py | 16 | 8 | 8
+httpie/output/streams.py | 18 | 6 | 12
+httpie/context.py | 11 | 6 | 5
+httpie/internal/update_warnings.py | 10 | 6 | 4
+httpie/cli/utils.py | 9 | 6 | 3
+httpie/cli/argparser.py | 28 | 5 | 23
+httpie/utils.py | 21 | 5 | 16
+httpie/cli/options.py | 16 | 5 | 11
+httpie/client.py | 13 | 5 | 8
+httpie/output/writer.py | 6 | 5 | 1
+httpie/models.py | 19 | 4 | 15
+httpie/config.py | 16 | 4 | 12
+httpie/output/formatters/colors.py | 12 | 4 | 8
+httpie/internal/daemons.py | 5 | 4 | 1
+httpie/manager/compat.py | 5 | 4 | 1
+httpie/output/ui/rich_progress.py | 11 | 3 | 8
+httpie/cli/nested_json/tokens.py | 4 | 3 | 1
+httpie/output/ui/rich_help.py | 3 | 3 | 0
+httpie/plugins/manager.py | 16 | 2 | 14
+httpie/plugins/base.py | 9 | 2 | 7
+httpie/core.py | 8 | 2 | 6
+httpie/ssl_.py | 8 | 2 | 6
+httpie/compat.py | 7 | 2 | 5
+httpie/cli/nested_json/interpret.py | 6 | 2 | 4
+httpie/output/processing.py | 6 | 2 | 4
+httpie/output/formatters/xml.py | 5 | 2 | 3
+httpie/output/ui/palette.py | 4 | 2 | 2
+httpie/encoding.py | 3 | 2 | 1
+httpie/output/ui/man_pages.py | 2 | 2 | 0
+httpie/manager/tasks/sessions.py | 4 | 1 | 3
+httpie/output/ui/rich_palette.py | 4 | 1 | 3
+httpie/legacy/v3_1_0_session_cookie_format.py | 3 | 1 | 2
+httpie/legacy/v3_2_0_session_header_format.py | 3 | 1 | 2
+httpie/manager/__main__.py | 3 | 1 | 2
+httpie/cli/nested_json/errors.py | 2 | 1 | 1
+httpie/cookies.py | 2 | 1 | 1
+httpie/manager/cli.py | 2 | 1 | 1
+httpie/output/formatters/json.py | 2 | 1 | 1
+httpie/output/ui/rich_utils.py | 2 | 1 | 1
+httpie/output/lexers/metadata.py | 1 | 1 | 0
+httpie/cli/nested_json/parse.py | 9 | 0 | 9
+httpie/cli/dicts.py | 4 | 0 | 4
+httpie/output/models.py | 3 | 0 | 3
+httpie/cli/definition.py | 2 | 0 | 2
+httpie/output/utils.py | 2 | 0 | 2
+httpie/__main__.py | 1 | 0 | 1

@@ -1,0 +1,8 @@
+REFACTORING PLAN FOR: ssl_.py
+----------------------------------------
+The following lines contain Deep Nesting (12+ spaces).
+Action Required: Apply 'Guard Clauses' or Extract Methods.
+
+ - Line 100
+ - Line 64
+ - Line 100

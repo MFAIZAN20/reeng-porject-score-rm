@@ -1,0 +1,37 @@
+========== CERTIFICATION METRICATION OUTPUT (SCORE/RM) ==========
+Generated: 2026-05-09
+
+Stage Chaining:
+- Input FF/code artifact: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/7_regeneration/code/httpie-rust
+- Input MF/metrics artifact: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/7_regeneration/metrics.txt
+- Input DF/docs artifact: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/7_regeneration/documentation.txt
+- Output FF/code artifact: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/8_certification/certified_code
+
+Certification Gate Results:
+- Gate 1 (Formatting): cargo fmt --all -> PASS
+- Gate 2 (Static Quality): cargo clippy -- -D warnings -> PASS (0 warnings)
+- Gate 3 (Compilation): cargo build --release -> PASS
+- Gate 4 (Test Validation): cargo test --all -> PASS
+  - Unit tests: 53/53
+  - Integration tests: 34/34
+  - Total tests: 87/87
+- Gate 5 (Traceability): Causation IDs in source = 22/22 -> PASS
+- Gate 6 (Priority Coverage): P1 IDs present (5/5) -> PASS
+
+Certified Implementation Metrics:
+- Rust LOC (src only): 5004
+- Rust LOC (src + tests): 5739
+- Rust source modules (*.rs under src): 28
+- Rust total modules (*.rs under src + tests): 35
+- Release binary (target/release/http): 10198040 bytes (9.8M)
+- Release binary SHA-256: 3a9a928f325ff6c69843c3128bb90d4b1d8873391aede7a29da68ebcfe993386
+
+Improvement Quantification vs Step 1 Baseline:
+- Python baseline LOC (Step 1): 9817
+- LOC reduction (src only): 49.03%
+- LOC reduction (src + tests): 41.54%
+- File/module reduction (78 Python files -> 28 Rust src modules): 64.10%
+
+Certification Decision:
+- Result: CERTIFIED
+- Rationale: All mandatory quality gates, tests, and traceability checks passed.

@@ -1,0 +1,1742 @@
+{
+  "model": "SCORE/RM",
+  "stage": "5_abstraction",
+  "generated_on": "2026-05-09",
+  "code_representation": "abstraction_model_manifest",
+  "note": "FF handoff is represented as domain abstraction units and operations; source code is referenced, not duplicated.",
+  "input_artifacts": {
+    "code": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/4_interpretation/interpreted_code/ff_code_manifest.json",
+    "metrics": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/4_interpretation/metrics.txt",
+    "documentation": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/4_interpretation/documentation.txt"
+  },
+  "summary": {
+    "files": 51,
+    "abstraction_units": 51,
+    "domains": 6,
+    "stateless_utilities": 6,
+    "stateful_services": 14,
+    "side_effect_adapters": 8,
+    "hybrid_services": 23
+  },
+  "domains": [
+    {
+      "name": "CLI",
+      "unit_count": 11,
+      "function_count": 117,
+      "non_pure_function_count": 38,
+      "top_units": [
+        "CliRequestitems",
+        "CliArgtypes",
+        "CliUtils",
+        "CliArgparser",
+        "CliOptions",
+        "NestedJsonTokens",
+        "NestedJsonInterpret",
+        "NestedJsonErrors"
+      ]
+    },
+    {
+      "name": "CORE_RUNTIME",
+      "unit_count": 11,
+      "function_count": 138,
+      "non_pure_function_count": 52,
+      "top_units": [
+        "HttpieDownloads",
+        "HttpieUploads",
+        "HttpieContext",
+        "HttpieUtils",
+        "HttpieClient",
+        "HttpieConfig",
+        "HttpieModels",
+        "HttpieCore"
+      ]
+    },
+    {
+      "name": "INTERNAL",
+      "unit_count": 2,
+      "function_count": 15,
+      "non_pure_function_count": 10,
+      "top_units": [
+        "InternalUpdateWarnings",
+        "InternalDaemons"
+      ]
+    },
+    {
+      "name": "OUTPUT",
+      "unit_count": 15,
+      "function_count": 81,
+      "non_pure_function_count": 33,
+      "top_units": [
+        "OutputStreams",
+        "OutputWriter",
+        "FormattersColors",
+        "UiRichProgress",
+        "UiRichHelp",
+        "OutputProcessing",
+        "FormattersXml",
+        "UiPalette"
+      ]
+    },
+    {
+      "name": "PLUGIN_MGMT",
+      "unit_count": 7,
+      "function_count": 51,
+      "non_pure_function_count": 20,
+      "top_units": [
+        "TasksPlugins",
+        "ManagerCompat",
+        "PluginsManager",
+        "PluginsBase",
+        "TasksSessions",
+        "ManagerMain",
+        "ManagerCli"
+      ]
+    },
+    {
+      "name": "SESSION_AUTH",
+      "unit_count": 5,
+      "function_count": 37,
+      "non_pure_function_count": 13,
+      "top_units": [
+        "HttpieSessions",
+        "HttpieSsl",
+        "LegacyV310SessionCookieFormat",
+        "LegacyV320SessionHeaderFormat",
+        "HttpieCookies"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_name": "HttpieMain",
+      "source_file": "httpie/__main__.py",
+      "domain": "CORE_RUNTIME",
+      "abstraction_type": "StatelessUtility",
+      "classification_counts": {
+        "global_state_dependent": 0,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 1,
+        "object_state_mutating": 0
+      },
+      "non_pure_functions": 0,
+      "public_operations": [
+        "main"
+      ],
+      "dependency_modules": [
+        "httpie",
+        "sys"
+      ],
+      "ff_input_for_next_stage": "HttpieMain"
+    },
+    {
+      "unit_name": "CliArgparser",
+      "source_file": "httpie/cli/argparser.py",
+      "domain": "CLI",
+      "abstraction_type": "StatefulService",
+      "classification_counts": {
+        "global_state_dependent": 0,
+        "io_or_side_effecting": 2,
+        "pure_candidate": 23,
+        "object_state_mutating": 3
+      },
+      "non_pure_functions": 5,
+      "public_operations": [
+        "__init__",
+        "_apply_no_options",
+        "_body_from_file",
+        "_body_from_input",
+        "_ensure_one_data_source",
+        "_guess_method",
+        "_parse_items",
+        "_print_message",
+        "_process_auth",
+        "_process_download_options",
+        "_process_format_options",
+        "_process_output_options",
+        "_process_pretty_options",
+        "_process_request_type",
+        "_process_ssl_cert",
+        "_process_url",
+        "_setup_standard_streams",
+        "_split_lines",
+        "add_usage",
+        "check_options"
+      ],
+      "dependency_modules": [
+        "argparse",
+        "argtypes",
+        "constants",
+        "context",
+        "errno",
+        "exceptions",
+        "httpie",
+        "os",
+        "plugins",
+        "re",
+        "requestitems",
+        "requests",
+        "rich",
+        "sys",
+        "textwrap",
+        "urllib",
+        "utils"
+      ],
+      "ff_input_for_next_stage": "CliArgparser"
+    },
+    {
+      "unit_name": "CliArgtypes",
+      "source_file": "httpie/cli/argtypes.py",
+      "domain": "CLI",
+      "abstraction_type": "StatefulService",
+      "classification_counts": {
+        "global_state_dependent": 0,
+        "io_or_side_effecting": 2,
+        "pure_candidate": 12,
+        "object_state_mutating": 6
+      },
+      "non_pure_functions": 8,
+      "public_operations": [
+        "__call__",
+        "__eq__",
+        "__init__",
+        "__repr__",
+        "_getpass",
+        "_prompt_password",
+        "has_password",
+        "parse_format_options",
+        "prompt_password",
+        "readable_file_arg",
+        "response_charset_type",
+        "response_mime_type",
+        "tokenize"
+      ],
+      "dependency_modules": [
+        "argparse",
+        "constants",
+        "copy",
+        "getpass",
+        "os",
+        "sessions",
+        "sys",
+        "typing"
+      ],
+      "ff_input_for_next_stage": "CliArgtypes"
+    },
+    {
+      "unit_name": "CliDefinition",
+      "source_file": "httpie/cli/definition.py",
+      "domain": "CLI",
+      "abstraction_type": "StatelessUtility",
+      "classification_counts": {
+        "global_state_dependent": 0,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 2,
+        "object_state_mutating": 0
+      },
+      "non_pure_functions": 0,
+      "public_operations": [
+        "format_auth_help",
+        "format_style_help"
+      ],
+      "dependency_modules": [
+        "__future__",
+        "argparse",
+        "httpie",
+        "os",
+        "textwrap"
+      ],
+      "ff_input_for_next_stage": "CliDefinition"
+    },
+    {
+      "unit_name": "CliDicts",
+      "source_file": "httpie/cli/dicts.py",
+      "domain": "CLI",
+      "abstraction_type": "StatelessUtility",
+      "classification_counts": {
+        "global_state_dependent": 0,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 4,
+        "object_state_mutating": 0
+      },
+      "non_pure_functions": 0,
+      "public_operations": [
+        "__setitem__",
+        "add",
+        "items",
+        "remove_item"
+      ],
+      "dependency_modules": [
+        "collections",
+        "multidict"
+      ],
+      "ff_input_for_next_stage": "CliDicts"
+    },
+    {
+      "unit_name": "NestedJsonErrors",
+      "source_file": "httpie/cli/nested_json/errors.py",
+      "domain": "CLI",
+      "abstraction_type": "StatefulService",
+      "classification_counts": {
+        "global_state_dependent": 0,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 1,
+        "object_state_mutating": 1
+      },
+      "non_pure_functions": 1,
+      "public_operations": [
+        "__init__",
+        "__str__"
+      ],
+      "dependency_modules": [
+        "tokens",
+        "typing"
+      ],
+      "ff_input_for_next_stage": "NestedJsonErrors"
+    },
+    {
+      "unit_name": "NestedJsonInterpret",
+      "source_file": "httpie/cli/nested_json/interpret.py",
+      "domain": "CLI",
+      "abstraction_type": "HybridService",
+      "classification_counts": {
+        "global_state_dependent": 2,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 4,
+        "object_state_mutating": 0
+      },
+      "non_pure_functions": 2,
+      "public_operations": [
+        "interpret",
+        "interpret_nested_json",
+        "object_for",
+        "type_check",
+        "unwrap_top_level_list_if_needed",
+        "wrap_with_dict"
+      ],
+      "dependency_modules": [
+        "errors",
+        "parse",
+        "tokens",
+        "typing"
+      ],
+      "ff_input_for_next_stage": "NestedJsonInterpret"
+    },
+    {
+      "unit_name": "NestedJsonParse",
+      "source_file": "httpie/cli/nested_json/parse.py",
+      "domain": "CLI",
+      "abstraction_type": "StatelessUtility",
+      "classification_counts": {
+        "global_state_dependent": 0,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 9,
+        "object_state_mutating": 0
+      },
+      "non_pure_functions": 0,
+      "public_operations": [
+        "assert_cant_happen",
+        "can_advance",
+        "check_escaped_int",
+        "expect",
+        "parse",
+        "parse_root",
+        "send_buffer",
+        "tokenize"
+      ],
+      "dependency_modules": [
+        "errors",
+        "tokens",
+        "typing"
+      ],
+      "ff_input_for_next_stage": "NestedJsonParse"
+    },
+    {
+      "unit_name": "NestedJsonTokens",
+      "source_file": "httpie/cli/nested_json/tokens.py",
+      "domain": "CLI",
+      "abstraction_type": "HybridService",
+      "classification_counts": {
+        "global_state_dependent": 2,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 1,
+        "object_state_mutating": 1
+      },
+      "non_pure_functions": 3,
+      "public_operations": [
+        "__init__",
+        "reconstruct",
+        "to_name",
+        "to_string"
+      ],
+      "dependency_modules": [
+        "enum",
+        "typing"
+      ],
+      "ff_input_for_next_stage": "NestedJsonTokens"
+    },
+    {
+      "unit_name": "CliOptions",
+      "source_file": "httpie/cli/options.py",
+      "domain": "CLI",
+      "abstraction_type": "HybridService",
+      "classification_counts": {
+        "global_state_dependent": 3,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 11,
+        "object_state_mutating": 2
+      },
+      "non_pure_functions": 5,
+      "public_operations": [
+        "__getattr__",
+        "add_argument",
+        "add_group",
+        "drop_keys",
+        "finalize",
+        "is_hidden",
+        "is_positional",
+        "map_qualifiers",
+        "parser_to_parser_spec",
+        "post_init",
+        "serialize",
+        "to_argparse",
+        "to_data"
+      ],
+      "dependency_modules": [
+        "argparse",
+        "dataclasses",
+        "enum",
+        "httpie",
+        "textwrap",
+        "typing"
+      ],
+      "ff_input_for_next_stage": "CliOptions"
+    },
+    {
+      "unit_name": "CliRequestitems",
+      "source_file": "httpie/cli/requestitems.py",
+      "domain": "CLI",
+      "abstraction_type": "HybridService",
+      "classification_counts": {
+        "global_state_dependent": 5,
+        "io_or_side_effecting": 2,
+        "pure_candidate": 9,
+        "object_state_mutating": 1
+      },
+      "non_pure_functions": 8,
+      "public_operations": [
+        "__init__",
+        "convert_json_value_to_form_if_needed",
+        "from_args",
+        "load_json",
+        "load_text_file",
+        "process_data_embed_file_contents_arg",
+        "process_data_embed_raw_json_file_arg",
+        "process_data_item_arg",
+        "process_data_nested_json_embed_args",
+        "process_data_raw_json_embed_arg",
+        "process_embed_header_arg",
+        "process_embed_query_param_arg",
+        "process_empty_header_arg",
+        "process_file_upload_arg",
+        "process_header_arg",
+        "process_query_param_arg",
+        "wrapper"
+      ],
+      "dependency_modules": [
+        "argtypes",
+        "constants",
+        "dicts",
+        "exceptions",
+        "functools",
+        "nested_json",
+        "os",
+        "typing",
+        "utils"
+      ],
+      "ff_input_for_next_stage": "CliRequestitems"
+    },
+    {
+      "unit_name": "CliUtils",
+      "source_file": "httpie/cli/utils.py",
+      "domain": "CLI",
+      "abstraction_type": "HybridService",
+      "classification_counts": {
+        "global_state_dependent": 3,
+        "io_or_side_effecting": 1,
+        "pure_candidate": 3,
+        "object_state_mutating": 2
+      },
+      "non_pure_functions": 6,
+      "public_operations": [
+        "__call__",
+        "__contains__",
+        "__init__",
+        "__iter__",
+        "help",
+        "load"
+      ],
+      "dependency_modules": [
+        "argparse",
+        "typing"
+      ],
+      "ff_input_for_next_stage": "CliUtils"
+    },
+    {
+      "unit_name": "HttpieClient",
+      "source_file": "httpie/client.py",
+      "domain": "CORE_RUNTIME",
+      "abstraction_type": "SideEffectAdapter",
+      "classification_counts": {
+        "global_state_dependent": 2,
+        "io_or_side_effecting": 3,
+        "pure_candidate": 8,
+        "object_state_mutating": 0
+      },
+      "non_pure_functions": 5,
+      "public_operations": [
+        "apply_missing_repeated_headers",
+        "build_requests_session",
+        "collect_messages",
+        "dump_request",
+        "ensure_path_as_is",
+        "finalize_headers",
+        "json_dict_to_request_body",
+        "make_default_headers",
+        "make_request_kwargs",
+        "make_send_kwargs",
+        "make_send_kwargs_mergeable_from_env",
+        "max_headers",
+        "transform_headers"
+      ],
+      "dependency_modules": [
+        "adapters",
+        "argparse",
+        "cli",
+        "context",
+        "contextlib",
+        "encoding",
+        "http",
+        "json",
+        "models",
+        "plugins",
+        "requests",
+        "sessions",
+        "ssl_",
+        "sys",
+        "time",
+        "typing",
+        "uploads",
+        "urllib",
+        "urllib3",
+        "utils"
+      ],
+      "ff_input_for_next_stage": "HttpieClient"
+    },
+    {
+      "unit_name": "HttpieCompat",
+      "source_file": "httpie/compat.py",
+      "domain": "CORE_RUNTIME",
+      "abstraction_type": "StatefulService",
+      "classification_counts": {
+        "global_state_dependent": 0,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 5,
+        "object_state_mutating": 2
+      },
+      "non_pure_functions": 2,
+      "public_operations": [
+        "__get__",
+        "__init__",
+        "__set_name__",
+        "ensure_default_certs_loaded",
+        "find_entry_points",
+        "func",
+        "get_dist_name"
+      ],
+      "dependency_modules": [
+        "functools",
+        "http",
+        "httpie",
+        "importlib",
+        "importlib_metadata",
+        "ssl",
+        "sys",
+        "typing"
+      ],
+      "ff_input_for_next_stage": "HttpieCompat"
+    },
+    {
+      "unit_name": "HttpieConfig",
+      "source_file": "httpie/config.py",
+      "domain": "CORE_RUNTIME",
+      "abstraction_type": "HybridService",
+      "classification_counts": {
+        "global_state_dependent": 2,
+        "io_or_side_effecting": 1,
+        "pure_candidate": 12,
+        "object_state_mutating": 1
+      },
+      "non_pure_functions": 4,
+      "public_operations": [
+        "__init__",
+        "_configured_path",
+        "default_options",
+        "developer_mode",
+        "ensure_directory",
+        "get_default_config_dir",
+        "is_new",
+        "load",
+        "plugins_dir",
+        "post_process_data",
+        "pre_process_data",
+        "read_raw_config",
+        "save",
+        "version",
+        "version_info_file"
+      ],
+      "dependency_modules": [
+        "compat",
+        "encoding",
+        "json",
+        "os",
+        "pathlib",
+        "typing"
+      ],
+      "ff_input_for_next_stage": "HttpieConfig"
+    },
+    {
+      "unit_name": "HttpieContext",
+      "source_file": "httpie/context.py",
+      "domain": "CORE_RUNTIME",
+      "abstraction_type": "StatefulService",
+      "classification_counts": {
+        "global_state_dependent": 2,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 5,
+        "object_state_mutating": 4
+      },
+      "non_pure_functions": 6,
+      "public_operations": [
+        "__init__",
+        "__repr__",
+        "__str__",
+        "_make_rich_console",
+        "apply_warnings_filter",
+        "as_silent",
+        "config",
+        "devnull",
+        "log_error",
+        "rich_console",
+        "rich_error_console"
+      ],
+      "dependency_modules": [
+        "argparse",
+        "colorama",
+        "compat",
+        "config",
+        "contextlib",
+        "curses",
+        "encoding",
+        "enum",
+        "httpie",
+        "os",
+        "output",
+        "pathlib",
+        "rich",
+        "sys",
+        "typing",
+        "utils",
+        "warnings"
+      ],
+      "ff_input_for_next_stage": "HttpieContext"
+    },
+    {
+      "unit_name": "HttpieCookies",
+      "source_file": "httpie/cookies.py",
+      "domain": "SESSION_AUTH",
+      "abstraction_type": "HybridService",
+      "classification_counts": {
+        "global_state_dependent": 1,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 1,
+        "object_state_mutating": 0
+      },
+      "non_pure_functions": 1,
+      "public_operations": [
+        "_is_local_host",
+        "return_ok_secure"
+      ],
+      "dependency_modules": [
+        "http"
+      ],
+      "ff_input_for_next_stage": "HttpieCookies"
+    },
+    {
+      "unit_name": "HttpieCore",
+      "source_file": "httpie/core.py",
+      "domain": "CORE_RUNTIME",
+      "abstraction_type": "SideEffectAdapter",
+      "classification_counts": {
+        "global_state_dependent": 0,
+        "io_or_side_effecting": 2,
+        "pure_candidate": 6,
+        "object_state_mutating": 0
+      },
+      "non_pure_functions": 2,
+      "public_operations": [
+        "decode_raw_args",
+        "handle_generic_error",
+        "main",
+        "print_debug_info",
+        "program",
+        "raw_main",
+        "request_body_read_callback",
+        "separate"
+      ],
+      "dependency_modules": [
+        "argparse",
+        "cli",
+        "client",
+        "context",
+        "downloads",
+        "internal",
+        "models",
+        "os",
+        "output",
+        "platform",
+        "plugins",
+        "pygments",
+        "requests",
+        "socket",
+        "status",
+        "sys",
+        "typing",
+        "utils"
+      ],
+      "ff_input_for_next_stage": "HttpieCore"
+    },
+    {
+      "unit_name": "HttpieDownloads",
+      "source_file": "httpie/downloads.py",
+      "domain": "CORE_RUNTIME",
+      "abstraction_type": "StatefulService",
+      "classification_counts": {
+        "global_state_dependent": 1,
+        "io_or_side_effecting": 5,
+        "pure_candidate": 9,
+        "object_state_mutating": 8
+      },
+      "non_pure_functions": 14,
+      "public_operations": [
+        "__init__",
+        "_get_output_file_from_response",
+        "chunk_downloaded",
+        "failed",
+        "filename_from_content_disposition",
+        "filename_from_url",
+        "finish",
+        "finished",
+        "get_filename_max_length",
+        "get_unique_filename",
+        "has_finished",
+        "interrupted",
+        "parse_content_range",
+        "pre_request",
+        "start",
+        "start_display",
+        "started",
+        "terminate",
+        "time_spent",
+        "trim_filename"
+      ],
+      "dependency_modules": [
+        "context",
+        "httpie",
+        "mailbox",
+        "mimetypes",
+        "models",
+        "os",
+        "output",
+        "re",
+        "requests",
+        "time",
+        "typing",
+        "urllib"
+      ],
+      "ff_input_for_next_stage": "HttpieDownloads"
+    },
+    {
+      "unit_name": "HttpieEncoding",
+      "source_file": "httpie/encoding.py",
+      "domain": "CORE_RUNTIME",
+      "abstraction_type": "HybridService",
+      "classification_counts": {
+        "global_state_dependent": 2,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 1,
+        "object_state_mutating": 0
+      },
+      "non_pure_functions": 2,
+      "public_operations": [
+        "detect_encoding",
+        "smart_decode",
+        "smart_encode"
+      ],
+      "dependency_modules": [
+        "charset_normalizer",
+        "typing"
+      ],
+      "ff_input_for_next_stage": "HttpieEncoding"
+    },
+    {
+      "unit_name": "InternalDaemons",
+      "source_file": "httpie/internal/daemons.py",
+      "domain": "INTERNAL",
+      "abstraction_type": "HybridService",
+      "classification_counts": {
+        "global_state_dependent": 3,
+        "io_or_side_effecting": 1,
+        "pure_candidate": 1,
+        "object_state_mutating": 0
+      },
+      "non_pure_functions": 4,
+      "public_operations": [
+        "_spawn",
+        "_spawn_posix",
+        "_spawn_windows",
+        "_start_process",
+        "spawn_daemon"
+      ],
+      "dependency_modules": [
+        "contextlib",
+        "httpie",
+        "inspect",
+        "os",
+        "platform",
+        "subprocess",
+        "sys",
+        "typing"
+      ],
+      "ff_input_for_next_stage": "InternalDaemons"
+    },
+    {
+      "unit_name": "InternalUpdateWarnings",
+      "source_file": "httpie/internal/update_warnings.py",
+      "domain": "INTERNAL",
+      "abstraction_type": "HybridService",
+      "classification_counts": {
+        "global_state_dependent": 5,
+        "io_or_side_effecting": 1,
+        "pure_candidate": 4,
+        "object_state_mutating": 0
+      },
+      "non_pure_functions": 6,
+      "public_operations": [
+        "_fetch_updates",
+        "_get_suppress_context",
+        "_get_update_status",
+        "_read_data_error_free",
+        "_update_checker",
+        "check_updates",
+        "fetch_updates",
+        "get_update_status",
+        "maybe_fetch_updates",
+        "wrapper"
+      ],
+      "dependency_modules": [
+        "contextlib",
+        "datetime",
+        "httpie",
+        "json",
+        "pathlib",
+        "requests",
+        "typing"
+      ],
+      "ff_input_for_next_stage": "InternalUpdateWarnings"
+    },
+    {
+      "unit_name": "LegacyV310SessionCookieFormat",
+      "source_file": "httpie/legacy/v3_1_0_session_cookie_format.py",
+      "domain": "SESSION_AUTH",
+      "abstraction_type": "HybridService",
+      "classification_counts": {
+        "global_state_dependent": 1,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 2,
+        "object_state_mutating": 0
+      },
+      "non_pure_functions": 1,
+      "public_operations": [
+        "fix_layout",
+        "post_process",
+        "pre_process"
+      ],
+      "dependency_modules": [
+        "argparse",
+        "httpie",
+        "typing"
+      ],
+      "ff_input_for_next_stage": "LegacyV310SessionCookieFormat"
+    },
+    {
+      "unit_name": "LegacyV320SessionHeaderFormat",
+      "source_file": "httpie/legacy/v3_2_0_session_header_format.py",
+      "domain": "SESSION_AUTH",
+      "abstraction_type": "HybridService",
+      "classification_counts": {
+        "global_state_dependent": 1,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 2,
+        "object_state_mutating": 0
+      },
+      "non_pure_functions": 1,
+      "public_operations": [
+        "fix_layout",
+        "post_process",
+        "pre_process"
+      ],
+      "dependency_modules": [
+        "httpie",
+        "typing"
+      ],
+      "ff_input_for_next_stage": "LegacyV320SessionHeaderFormat"
+    },
+    {
+      "unit_name": "ManagerMain",
+      "source_file": "httpie/manager/__main__.py",
+      "domain": "PLUGIN_MGMT",
+      "abstraction_type": "SideEffectAdapter",
+      "classification_counts": {
+        "global_state_dependent": 0,
+        "io_or_side_effecting": 1,
+        "pure_candidate": 2,
+        "object_state_mutating": 0
+      },
+      "non_pure_functions": 1,
+      "public_operations": [
+        "is_http_command",
+        "main",
+        "program"
+      ],
+      "dependency_modules": [
+        "argparse",
+        "httpie",
+        "sys",
+        "typing"
+      ],
+      "ff_input_for_next_stage": "ManagerMain"
+    },
+    {
+      "unit_name": "ManagerCli",
+      "source_file": "httpie/manager/cli.py",
+      "domain": "PLUGIN_MGMT",
+      "abstraction_type": "HybridService",
+      "classification_counts": {
+        "global_state_dependent": 1,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 1,
+        "object_state_mutating": 0
+      },
+      "non_pure_functions": 1,
+      "public_operations": [
+        "generate_subparsers",
+        "missing_subcommand"
+      ],
+      "dependency_modules": [
+        "httpie",
+        "textwrap"
+      ],
+      "ff_input_for_next_stage": "ManagerCli"
+    },
+    {
+      "unit_name": "ManagerCompat",
+      "source_file": "httpie/manager/compat.py",
+      "domain": "PLUGIN_MGMT",
+      "abstraction_type": "SideEffectAdapter",
+      "classification_counts": {
+        "global_state_dependent": 0,
+        "io_or_side_effecting": 3,
+        "pure_candidate": 1,
+        "object_state_mutating": 1
+      },
+      "non_pure_functions": 4,
+      "public_operations": [
+        "__init__",
+        "_check_pip_version",
+        "_discover_system_pip",
+        "_run_pip_subprocess",
+        "run_pip"
+      ],
+      "dependency_modules": [
+        "contextlib",
+        "httpie",
+        "shutil",
+        "subprocess",
+        "sys",
+        "typing"
+      ],
+      "ff_input_for_next_stage": "ManagerCompat"
+    },
+    {
+      "unit_name": "TasksPlugins",
+      "source_file": "httpie/manager/tasks/plugins.py",
+      "domain": "PLUGIN_MGMT",
+      "abstraction_type": "SideEffectAdapter",
+      "classification_counts": {
+        "global_state_dependent": 1,
+        "io_or_side_effecting": 7,
+        "pure_candidate": 3,
+        "object_state_mutating": 1
+      },
+      "non_pure_functions": 9,
+      "public_operations": [
+        "__init__",
+        "_clear_metadata",
+        "_install",
+        "_uninstall",
+        "cli_plugins",
+        "fail",
+        "install",
+        "list",
+        "run",
+        "setup_plugins_dir",
+        "uninstall",
+        "upgrade"
+      ],
+      "dependency_modules": [
+        "argparse",
+        "collections",
+        "contextlib",
+        "httpie",
+        "os",
+        "pathlib",
+        "re",
+        "shutil",
+        "textwrap",
+        "typing"
+      ],
+      "ff_input_for_next_stage": "TasksPlugins"
+    },
+    {
+      "unit_name": "TasksSessions",
+      "source_file": "httpie/manager/tasks/sessions.py",
+      "domain": "PLUGIN_MGMT",
+      "abstraction_type": "HybridService",
+      "classification_counts": {
+        "global_state_dependent": 1,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 3,
+        "object_state_mutating": 0
+      },
+      "non_pure_functions": 1,
+      "public_operations": [
+        "cli_sessions",
+        "cli_upgrade_all_sessions",
+        "cli_upgrade_session",
+        "upgrade_session"
+      ],
+      "dependency_modules": [
+        "argparse",
+        "httpie"
+      ],
+      "ff_input_for_next_stage": "TasksSessions"
+    },
+    {
+      "unit_name": "HttpieModels",
+      "source_file": "httpie/models.py",
+      "domain": "CORE_RUNTIME",
+      "abstraction_type": "HybridService",
+      "classification_counts": {
+        "global_state_dependent": 3,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 15,
+        "object_state_mutating": 1
+      },
+      "non_pure_functions": 4,
+      "public_operations": [
+        "__init__",
+        "any",
+        "body",
+        "content_type",
+        "encoding",
+        "from_message",
+        "headers",
+        "infer_requests_message_kind",
+        "iter_body",
+        "iter_lines",
+        "metadata",
+        "version"
+      ],
+      "dependency_modules": [
+        "cli",
+        "compat",
+        "enum",
+        "requests",
+        "time",
+        "typing",
+        "urllib",
+        "urllib3",
+        "utils"
+      ],
+      "ff_input_for_next_stage": "HttpieModels"
+    },
+    {
+      "unit_name": "FormattersColors",
+      "source_file": "httpie/output/formatters/colors.py",
+      "domain": "OUTPUT",
+      "abstraction_type": "HybridService",
+      "classification_counts": {
+        "global_state_dependent": 4,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 8,
+        "object_state_mutating": 0
+      },
+      "non_pure_functions": 4,
+      "public_operations": [
+        "__init__",
+        "format_body",
+        "format_headers",
+        "format_metadata",
+        "format_value",
+        "get_available_styles",
+        "get_formatters",
+        "get_lexer",
+        "get_lexer_for_body",
+        "get_style_class",
+        "make_style",
+        "make_styles"
+      ],
+      "dependency_modules": [
+        "context",
+        "json",
+        "lexers",
+        "plugins",
+        "pygments",
+        "typing",
+        "ui"
+      ],
+      "ff_input_for_next_stage": "FormattersColors"
+    },
+    {
+      "unit_name": "FormattersJson",
+      "source_file": "httpie/output/formatters/json.py",
+      "domain": "OUTPUT",
+      "abstraction_type": "StatefulService",
+      "classification_counts": {
+        "global_state_dependent": 0,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 1,
+        "object_state_mutating": 1
+      },
+      "non_pure_functions": 1,
+      "public_operations": [
+        "__init__",
+        "format_body"
+      ],
+      "dependency_modules": [
+        "json",
+        "plugins",
+        "utils"
+      ],
+      "ff_input_for_next_stage": "FormattersJson"
+    },
+    {
+      "unit_name": "FormattersXml",
+      "source_file": "httpie/output/formatters/xml.py",
+      "domain": "OUTPUT",
+      "abstraction_type": "StatefulService",
+      "classification_counts": {
+        "global_state_dependent": 1,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 3,
+        "object_state_mutating": 1
+      },
+      "non_pure_functions": 2,
+      "public_operations": [
+        "__init__",
+        "format_body",
+        "parse_declaration",
+        "parse_xml",
+        "pretty_xml"
+      ],
+      "dependency_modules": [
+        "defusedxml",
+        "encoding",
+        "plugins",
+        "typing",
+        "xml"
+      ],
+      "ff_input_for_next_stage": "FormattersXml"
+    },
+    {
+      "unit_name": "LexersMetadata",
+      "source_file": "httpie/output/lexers/metadata.py",
+      "domain": "OUTPUT",
+      "abstraction_type": "HybridService",
+      "classification_counts": {
+        "global_state_dependent": 1,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 0,
+        "object_state_mutating": 0
+      },
+      "non_pure_functions": 1,
+      "public_operations": [
+        "speed_based_token"
+      ],
+      "dependency_modules": [
+        "httpie",
+        "pygments"
+      ],
+      "ff_input_for_next_stage": "LexersMetadata"
+    },
+    {
+      "unit_name": "OutputModels",
+      "source_file": "httpie/output/models.py",
+      "domain": "OUTPUT",
+      "abstraction_type": "StatelessUtility",
+      "classification_counts": {
+        "global_state_dependent": 0,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 3,
+        "object_state_mutating": 0
+      },
+      "non_pure_functions": 0,
+      "public_operations": [
+        "from_raw_args",
+        "get_prettify",
+        "show_traceback"
+      ],
+      "dependency_modules": [
+        "argparse",
+        "httpie",
+        "typing"
+      ],
+      "ff_input_for_next_stage": "OutputModels"
+    },
+    {
+      "unit_name": "OutputProcessing",
+      "source_file": "httpie/output/processing.py",
+      "domain": "OUTPUT",
+      "abstraction_type": "StatefulService",
+      "classification_counts": {
+        "global_state_dependent": 1,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 4,
+        "object_state_mutating": 1
+      },
+      "non_pure_functions": 2,
+      "public_operations": [
+        "__init__",
+        "format_body",
+        "format_headers",
+        "format_metadata",
+        "get_converter",
+        "is_valid_mime"
+      ],
+      "dependency_modules": [
+        "context",
+        "plugins",
+        "re",
+        "typing"
+      ],
+      "ff_input_for_next_stage": "OutputProcessing"
+    },
+    {
+      "unit_name": "OutputStreams",
+      "source_file": "httpie/output/streams.py",
+      "domain": "OUTPUT",
+      "abstraction_type": "StatefulService",
+      "classification_counts": {
+        "global_state_dependent": 1,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 12,
+        "object_state_mutating": 5
+      },
+      "non_pure_functions": 6,
+      "public_operations": [
+        "__init__",
+        "__iter__",
+        "decode_chunk",
+        "encoding",
+        "get_headers",
+        "get_metadata",
+        "iter_body",
+        "process_body"
+      ],
+      "dependency_modules": [
+        "abc",
+        "context",
+        "encoding",
+        "itertools",
+        "models",
+        "processing",
+        "typing",
+        "utils"
+      ],
+      "ff_input_for_next_stage": "OutputStreams"
+    },
+    {
+      "unit_name": "UiManPages",
+      "source_file": "httpie/output/ui/man_pages.py",
+      "domain": "OUTPUT",
+      "abstraction_type": "HybridService",
+      "classification_counts": {
+        "global_state_dependent": 2,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 0,
+        "object_state_mutating": 0
+      },
+      "non_pure_functions": 2,
+      "public_operations": [
+        "display_for",
+        "is_available"
+      ],
+      "dependency_modules": [
+        "httpie",
+        "os",
+        "subprocess"
+      ],
+      "ff_input_for_next_stage": "UiManPages"
+    },
+    {
+      "unit_name": "UiPalette",
+      "source_file": "httpie/output/ui/palette.py",
+      "domain": "OUTPUT",
+      "abstraction_type": "HybridService",
+      "classification_counts": {
+        "global_state_dependent": 2,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 2,
+        "object_state_mutating": 0
+      },
+      "non_pure_functions": 2,
+      "public_operations": [
+        "__or__",
+        "apply_style",
+        "boldify",
+        "get_color"
+      ],
+      "dependency_modules": [
+        "dataclasses",
+        "enum",
+        "typing"
+      ],
+      "ff_input_for_next_stage": "UiPalette"
+    },
+    {
+      "unit_name": "UiRichHelp",
+      "source_file": "httpie/output/ui/rich_help.py",
+      "domain": "OUTPUT",
+      "abstraction_type": "HybridService",
+      "classification_counts": {
+        "global_state_dependent": 3,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 0,
+        "object_state_mutating": 0
+      },
+      "non_pure_functions": 3,
+      "public_operations": [
+        "to_help_message",
+        "to_usage",
+        "unpack_argument"
+      ],
+      "dependency_modules": [
+        "httpie",
+        "re",
+        "rich",
+        "textwrap",
+        "typing"
+      ],
+      "ff_input_for_next_stage": "UiRichHelp"
+    },
+    {
+      "unit_name": "UiRichPalette",
+      "source_file": "httpie/output/ui/rich_palette.py",
+      "domain": "OUTPUT",
+      "abstraction_type": "HybridService",
+      "classification_counts": {
+        "global_state_dependent": 1,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 3,
+        "object_state_mutating": 0
+      },
+      "non_pure_functions": 1,
+      "public_operations": [
+        "__getitem__",
+        "_make_rich_color_theme",
+        "_translate",
+        "get"
+      ],
+      "dependency_modules": [
+        "collections",
+        "httpie",
+        "rich",
+        "typing"
+      ],
+      "ff_input_for_next_stage": "UiRichPalette"
+    },
+    {
+      "unit_name": "UiRichProgress",
+      "source_file": "httpie/output/ui/rich_progress.py",
+      "domain": "OUTPUT",
+      "abstraction_type": "StatefulService",
+      "classification_counts": {
+        "global_state_dependent": 0,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 8,
+        "object_state_mutating": 3
+      },
+      "non_pure_functions": 3,
+      "public_operations": [
+        "_print_summary",
+        "console",
+        "start",
+        "stop",
+        "update"
+      ],
+      "dependency_modules": [
+        "dataclasses",
+        "httpie",
+        "rich",
+        "typing"
+      ],
+      "ff_input_for_next_stage": "UiRichProgress"
+    },
+    {
+      "unit_name": "UiRichUtils",
+      "source_file": "httpie/output/ui/rich_utils.py",
+      "domain": "OUTPUT",
+      "abstraction_type": "SideEffectAdapter",
+      "classification_counts": {
+        "global_state_dependent": 0,
+        "io_or_side_effecting": 1,
+        "pure_candidate": 1,
+        "object_state_mutating": 0
+      },
+      "non_pure_functions": 1,
+      "public_operations": [
+        "enable_highlighter",
+        "render_as_string"
+      ],
+      "dependency_modules": [
+        "contextlib",
+        "httpie",
+        "os",
+        "rich",
+        "typing"
+      ],
+      "ff_input_for_next_stage": "UiRichUtils"
+    },
+    {
+      "unit_name": "OutputUtils",
+      "source_file": "httpie/output/utils.py",
+      "domain": "OUTPUT",
+      "abstraction_type": "StatelessUtility",
+      "classification_counts": {
+        "global_state_dependent": 0,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 2,
+        "object_state_mutating": 0
+      },
+      "non_pure_functions": 0,
+      "public_operations": [
+        "load_prefixed_json",
+        "parse_prefixed_json"
+      ],
+      "dependency_modules": [
+        "json",
+        "lexers",
+        "re",
+        "typing",
+        "utils"
+      ],
+      "ff_input_for_next_stage": "OutputUtils"
+    },
+    {
+      "unit_name": "OutputWriter",
+      "source_file": "httpie/output/writer.py",
+      "domain": "OUTPUT",
+      "abstraction_type": "SideEffectAdapter",
+      "classification_counts": {
+        "global_state_dependent": 1,
+        "io_or_side_effecting": 4,
+        "pure_candidate": 1,
+        "object_state_mutating": 0
+      },
+      "non_pure_functions": 5,
+      "public_operations": [
+        "build_output_stream_for_message",
+        "get_stream_type_and_kwargs",
+        "write_message",
+        "write_raw_data",
+        "write_stream",
+        "write_stream_with_colors_win"
+      ],
+      "dependency_modules": [
+        "cli",
+        "context",
+        "errno",
+        "models",
+        "processing",
+        "requests",
+        "streams",
+        "typing",
+        "utils"
+      ],
+      "ff_input_for_next_stage": "OutputWriter"
+    },
+    {
+      "unit_name": "PluginsBase",
+      "source_file": "httpie/plugins/base.py",
+      "domain": "PLUGIN_MGMT",
+      "abstraction_type": "StatefulService",
+      "classification_counts": {
+        "global_state_dependent": 0,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 7,
+        "object_state_mutating": 2
+      },
+      "non_pure_functions": 2,
+      "public_operations": [
+        "__init__",
+        "convert",
+        "format_body",
+        "format_headers",
+        "format_metadata",
+        "get_adapter",
+        "get_auth",
+        "supports"
+      ],
+      "dependency_modules": [
+        "typing"
+      ],
+      "ff_input_for_next_stage": "PluginsBase"
+    },
+    {
+      "unit_name": "PluginsManager",
+      "source_file": "httpie/plugins/manager.py",
+      "domain": "PLUGIN_MGMT",
+      "abstraction_type": "SideEffectAdapter",
+      "classification_counts": {
+        "global_state_dependent": 1,
+        "io_or_side_effecting": 1,
+        "pure_candidate": 14,
+        "object_state_mutating": 0
+      },
+      "non_pure_functions": 2,
+      "public_operations": [
+        "__repr__",
+        "__str__",
+        "_load_directories",
+        "enable_plugins",
+        "filter",
+        "get_auth_plugin",
+        "get_auth_plugin_mapping",
+        "get_auth_plugins",
+        "get_converters",
+        "get_formatters",
+        "get_formatters_grouped",
+        "get_transport_plugins",
+        "iter_entry_points",
+        "load_installed_plugins",
+        "register",
+        "unregister"
+      ],
+      "dependency_modules": [
+        "base",
+        "compat",
+        "contextlib",
+        "itertools",
+        "operator",
+        "os",
+        "pathlib",
+        "sys",
+        "typing",
+        "utils",
+        "warnings"
+      ],
+      "ff_input_for_next_stage": "PluginsManager"
+    },
+    {
+      "unit_name": "HttpieSessions",
+      "source_file": "httpie/sessions.py",
+      "domain": "SESSION_AUTH",
+      "abstraction_type": "StatefulService",
+      "classification_counts": {
+        "global_state_dependent": 3,
+        "io_or_side_effecting": 1,
+        "pure_candidate": 13,
+        "object_state_mutating": 4
+      },
+      "non_pure_functions": 8,
+      "public_operations": [
+        "__init__",
+        "_add_cookies",
+        "_compute_new_headers",
+        "auth",
+        "cookies",
+        "get_httpie_session",
+        "headers",
+        "is_anonymous",
+        "is_anonymous_session",
+        "materialize_cookie",
+        "materialize_cookies",
+        "materialize_headers",
+        "post_process_data",
+        "pre_process_data",
+        "remove_cookies",
+        "session_hostname_to_dirname",
+        "strip_port",
+        "update_headers",
+        "warn_legacy_usage"
+      ],
+      "dependency_modules": [
+        "cli",
+        "config",
+        "context",
+        "cookies",
+        "http",
+        "legacy",
+        "os",
+        "pathlib",
+        "plugins",
+        "re",
+        "requests",
+        "typing",
+        "utils"
+      ],
+      "ff_input_for_next_stage": "HttpieSessions"
+    },
+    {
+      "unit_name": "HttpieSsl",
+      "source_file": "httpie/ssl_.py",
+      "domain": "SESSION_AUTH",
+      "abstraction_type": "StatefulService",
+      "classification_counts": {
+        "global_state_dependent": 0,
+        "io_or_side_effecting": 1,
+        "pure_candidate": 6,
+        "object_state_mutating": 1
+      },
+      "non_pure_functions": 2,
+      "public_operations": [
+        "__init__",
+        "_create_ssl_context",
+        "_is_key_file_encrypted",
+        "cert_verify",
+        "get_default_ciphers_names",
+        "init_poolmanager",
+        "proxy_manager_for",
+        "to_raw_cert"
+      ],
+      "dependency_modules": [
+        "adapters",
+        "compat",
+        "ssl",
+        "typing",
+        "urllib3"
+      ],
+      "ff_input_for_next_stage": "HttpieSsl"
+    },
+    {
+      "unit_name": "HttpieUploads",
+      "source_file": "httpie/uploads.py",
+      "domain": "CORE_RUNTIME",
+      "abstraction_type": "HybridService",
+      "classification_counts": {
+        "global_state_dependent": 6,
+        "io_or_side_effecting": 0,
+        "pure_candidate": 8,
+        "object_state_mutating": 2
+      },
+      "non_pure_functions": 8,
+      "public_operations": [
+        "__init__",
+        "__iter__",
+        "_prepare_file_for_upload",
+        "_read_file_with_selectors",
+        "_wrap_function_with_callback",
+        "as_bytes",
+        "compress_request",
+        "get_multipart_data_and_content_type",
+        "is_stdin",
+        "observe_stdin_for_data_thread",
+        "prepare_request_body",
+        "worker",
+        "wrapped"
+      ],
+      "dependency_modules": [
+        "cli",
+        "compat",
+        "context",
+        "functools",
+        "os",
+        "requests",
+        "requests_toolbelt",
+        "select",
+        "sys",
+        "threading",
+        "typing",
+        "urllib",
+        "zlib"
+      ],
+      "ff_input_for_next_stage": "HttpieUploads"
+    },
+    {
+      "unit_name": "HttpieUtils",
+      "source_file": "httpie/utils.py",
+      "domain": "CORE_RUNTIME",
+      "abstraction_type": "HybridService",
+      "classification_counts": {
+        "global_state_dependent": 4,
+        "io_or_side_effecting": 1,
+        "pure_candidate": 16,
+        "object_state_mutating": 0
+      },
+      "non_pure_functions": 5,
+      "public_operations": [
+        "__call__",
+        "__init__",
+        "_ensure_items_used",
+        "_max_age_to_expires",
+        "as_site",
+        "get_content_type",
+        "get_expired_cookies",
+        "get_site_paths",
+        "humanize_bytes",
+        "is_expired",
+        "is_version_greater",
+        "items",
+        "load_json_preserve_order_and_dupe_keys",
+        "open_with_lockfile",
+        "parse_content_type_header",
+        "repr_dict",
+        "split_cookies",
+        "split_iterable",
+        "split_version",
+        "unwrap_context"
+      ],
+      "dependency_modules": [
+        "base64",
+        "collections",
+        "contextlib",
+        "http",
+        "httpie",
+        "json",
+        "mimetypes",
+        "os",
+        "pathlib",
+        "pprint",
+        "re",
+        "requests",
+        "sys",
+        "sysconfig",
+        "tempfile",
+        "time",
+        "typing",
+        "urllib"
+      ],
+      "ff_input_for_next_stage": "HttpieUtils"
+    }
+  ]
+}

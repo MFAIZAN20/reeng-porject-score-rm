@@ -1,0 +1,19 @@
+flowchart TD
+  START[Step 8 Certification Input] --> FF[(N-1)-FF: 7_regeneration/code/httpie-rust]
+  START --> MF[(N-1)-MF: 7_regeneration/metrics.txt]
+  START --> DF[(N-1)-DF: 7_regeneration/documentation.txt]
+
+  FF --> G1[Gate 1: cargo fmt --all]
+  G1 --> G2[Gate 2: cargo clippy -- -D warnings]
+  G2 --> G3[Gate 3: cargo build --release]
+  G3 --> G4[Gate 4: cargo test --all]
+  G4 --> G5[Gate 5: Requirement Traceability 22/22]
+  G5 --> G6[Gate 6: P1 Coverage 5/5]
+
+  G6 --> PASS{All Gates PASS?}
+  PASS -->|Yes| CERT[Certification Decision: CERTIFIED]
+  PASS -->|No| FAIL[Certification Decision: REWORK REQUIRED]
+
+  CERT --> OUT[(N)-FF: 8_certification/certified_code]
+  CERT --> MET[metrics.txt]
+  CERT --> DOC[documentation.txt]

@@ -1,0 +1,8 @@
+REFACTORING PLAN FOR: compat.py
+----------------------------------------
+The following lines contain Deep Nesting (12+ spaces).
+Action Required: Apply 'Guard Clauses' or Extract Methods.
+
+ - Line 48
+ - Line 26
+ - Line 39

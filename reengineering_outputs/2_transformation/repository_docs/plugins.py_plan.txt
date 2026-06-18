@@ -1,0 +1,41 @@
+REFACTORING PLAN FOR: plugins.py
+----------------------------------------
+The following lines contain Deep Nesting (12+ spaces).
+Action Required: Apply 'Guard Clauses' or Extract Methods.
+
+ - Line 85
+ - Line 88
+ - Line 95
+ - Line 117
+ - Line 118
+ - Line 125
+ - Line 128
+ - Line 129
+ - Line 210
+ - Line 214
+ - Line 228
+ - Line 230
+ - Line 232
+ - Line 234
+ - Line 31
+ - Line 73
+ - Line 149
+ - Line 243
+ - Line 52
+ - Line 54
+ - Line 69
+ - Line 83
+ - Line 85
+ - Line 88
+ - Line 95
+ - Line 118
+ - Line 125
+ - Line 129
+ - Line 140
+ - Line 145
+ - Line 155
+ - Line 164
+ - Line 175
+ - Line 210
+ - Line 224
+ - Line 228

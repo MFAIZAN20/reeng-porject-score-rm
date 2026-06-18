@@ -1,0 +1,24 @@
+========== CAUSATION METRICATION OUTPUT (SCORE/RM) ==========
+Generated: 2026-05-09
+
+Stage Chaining:
+- Input FF/code artifact: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/5_abstraction/abstracted_code/ff_code_manifest.json
+- Input MF/metrics artifact: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/5_abstraction/metrics.txt
+- Input DF/docs artifact: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/5_abstraction/documentation.txt
+- Output FF/code artifact: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/6_causation/causal_specs/ff_code_manifest.json
+
+Causation Summary:
+- Domains analyzed: 6
+- Units analyzed: 51
+- Requirements generated: 22
+- Trace links: 155
+- Unit coverage: 100.0%
+- Priority counts: P1=5, P2=17, P3=0
+
+Domain Risk Ranking (high -> low):
+- CORE_RUNTIME: score=59, units=11
+- OUTPUT: score=42, units=15
+- CLI: score=41, units=11
+- PLUGIN_MGMT: score=29, units=7
+- SESSION_AUTH: score=15, units=5
+- INTERNAL: score=10, units=2

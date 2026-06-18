@@ -1,0 +1,9 @@
+REFACTORING PLAN FOR: xml.py
+----------------------------------------
+The following lines contain Deep Nesting (12+ spaces).
+Action Required: Apply 'Guard Clauses' or Extract Methods.
+
+ - Line 67
+ - Line 25
+ - Line 47
+ - Line 60

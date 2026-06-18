@@ -1,0 +1,38 @@
+REFACTORING PLAN FOR: streams.py
+----------------------------------------
+The following lines contain Deep Nesting (12+ spaces).
+Action Required: Apply 'Guard Clauses' or Extract Methods.
+
+ - Line 70
+ - Line 71
+ - Line 73
+ - Line 75
+ - Line 76
+ - Line 81
+ - Line 140
+ - Line 202
+ - Line 203
+ - Line 205
+ - Line 208
+ - Line 245
+ - Line 247
+ - Line 70
+ - Line 65
+ - Line 69
+ - Line 73
+ - Line 76
+ - Line 80
+ - Line 81
+ - Line 123
+ - Line 129
+ - Line 140
+ - Line 152
+ - Line 157
+ - Line 161
+ - Line 202
+ - Line 203
+ - Line 205
+ - Line 220
+ - Line 245
+ - Line 247
+ - Line 251

@@ -1,0 +1,111 @@
+Interpretation Stage Documentation (SCORE/RM)
+
+Layer chaining:
+- This stage consumes code + metrics + docs from Normalization (N-1).
+- (N-1)-FF code input: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/normalized_code
+- (N-1)-MF metrics input: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/metrics.txt
+- (N-1)-DF docs input: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization/documentation.txt
+- (N)-FF output manifest: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/4_interpretation/interpreted_code/ff_code_manifest.json
+
+Interpretation objective:
+- Convert normalized code into function-level behavioral meaning.
+- Mark functions as pure candidates vs state/side-effect dependent.
+- Prepare function-level units for Abstraction stage.
+
+Classification rules:
+- `global_state_dependent`: reads/writes module/global state.
+- `object_state_mutating`: writes `self`/`cls` attributes.
+- `io_or_side_effecting`: calls IO/OS/network side-effect APIs.
+- `pure_candidate`: no detected global dependency or side effect.
+
+Top non-pure files:
+- httpie/downloads.py: 14 non-pure functions
+  - filename_from_content_disposition (line 85): side-effects
+  - filename_from_url (line 106): side-effects
+  - trim_filename (line 126): side-effects
+  - get_filename_max_length (line 137): side-effects
+  - __init__ (line 164): self-mutation
+- httpie/manager/tasks/plugins.py: 9 non-pure functions
+  - __init__ (line 23): self-mutation
+  - setup_plugins_dir (line 30): side-effects
+  - fail (line 45): side-effects
+  - _install (line 60): side-effects
+  - install (line 105): side-effects
+- httpie/cli/argtypes.py: 8 non-pure functions
+  - __init__ (line 15): self-mutation
+  - __init__ (line 30): self-mutation
+  - __init__ (line 58): self-mutation
+  - _prompt_password (line 134): side-effects
+  - __init__ (line 151): self-mutation
+- httpie/cli/requestitems.py: 8 non-pure functions
+  - __init__ (line 26): self-mutation
+  - process_file_upload_arg (line 150): side-effects
+  - convert_json_value_to_form_if_needed (line 165): global-state
+  - process_data_embed_raw_json_file_arg (line 197): global-state
+  - process_data_raw_json_embed_arg (line 203): global-state
+- httpie/sessions.py: 8 non-pure functions
+  - session_hostname_to_dirname (line 46): global-state, side-effects
+  - materialize_cookie (line 60): global-state
+  - get_httpie_session (line 92): side-effects
+  - __init__ (line 128): self-mutation
+  - _compute_new_headers (line 200): global-state
+- httpie/uploads.py: 8 non-pure functions
+  - __init__ (line 26): self-mutation
+  - __init__ (line 47): self-mutation
+  - _wrap_function_with_callback (line 75): global-state
+  - observe_stdin_for_data_thread (line 99): global-state, side-effects
+  - worker (line 111): global-state, side-effects
+- httpie/cli/utils.py: 6 non-pure functions
+  - __init__ (line 29): global-state, self-mutation
+  - load (line 49): global-state, self-mutation
+  - help (line 57): self-mutation
+  - help (line 66): self-mutation
+  - __iter__ (line 72): global-state
+- httpie/context.py: 6 non-pure functions
+  - __init__ (line 93): self-mutation
+  - config (line 140): self-mutation
+  - devnull (line 152): self-mutation, side-effects
+  - as_silent (line 158): self-mutation
+  - log_error (line 170): global-state
+- httpie/internal/update_warnings.py: 6 non-pure functions
+  - _read_data_error_free (line 31): side-effects
+  - _fetch_updates (line 40): global-state, side-effects
+  - maybe_fetch_updates (line 62): global-state
+  - _get_update_status (line 107): global-state
+  - get_update_status (line 136): global-state
+- httpie/output/streams.py: 6 non-pure functions
+  - __init__ (line 33): self-mutation
+  - __init__ (line 94): self-mutation
+  - __init__ (line 115): self-mutation
+  - encoding (line 151): global-state, self-mutation
+  - encoding (line 166): self-mutation
+- httpie/cli/argparser.py: 5 non-pure functions
+  - __init__ (line 82): self-mutation
+  - parse_args (line 90): self-mutation
+  - parse_args (line 151): self-mutation
+  - _process_url (line 205): side-effects
+  - _apply_no_options (line 357): side-effects
+- httpie/cli/options.py: 5 non-pure functions
+  - finalize (line 50): self-mutation
+  - finalize (line 79): self-mutation
+  - serialize (line 113): global-state
+  - to_argparse (line 193): global-state
+  - to_data (line 238): global-state
+- httpie/client.py: 5 non-pure functions
+  - collect_messages (line 43): side-effects
+  - build_requests_session (line 156): side-effects
+  - dump_request (line 187): side-effects
+  - transform_headers (line 212): global-state
+  - make_default_headers (line 263): global-state
+- httpie/output/writer.py: 5 non-pure functions
+  - write_message (line 27): side-effects
+  - write_stream (line 61): side-effects
+  - write_stream_with_colors_win (line 79): side-effects
+  - write_raw_data (line 100): side-effects
+  - build_output_stream_for_message (line 122): global-state
+- httpie/utils.py: 5 non-pure functions
+  - __init__ (line 36): global-state, self-mutation
+  - items (line 65): global-state
+  - split_cookies (line 143): global-state
+  - split_iterable (line 248): global-state
+  - open_with_lockfile (line 275): side-effects

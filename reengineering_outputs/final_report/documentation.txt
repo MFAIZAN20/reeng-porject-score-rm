@@ -1,0 +1,66 @@
+SCORE/RM Final Report Documentation
+
+Project:
+- Re-engineering target: HTTPie Python CLI
+- Regenerated target: ferrite (Rust CLI binary name: http)
+
+Objective:
+- Execute the full SCORE/RM chain from reverse engineering (Encapsulation->Causation)
+  through forward engineering (Regeneration->Certification), preserving measurable
+  traceability from legacy code to certified production artifact.
+
+Pipeline Completion Status:
+- Step 1 Encapsulation: complete
+- Step 2 Transformation: complete
+- Step 3 Normalization: complete
+- Step 4 Interpretation: complete
+- Step 5 Abstraction: complete
+- Step 6 Causation: complete
+- Step 7 Regeneration: complete
+- Step 8 Certification: complete
+
+Artifact Continuity (FF/MF/DF):
+- Each stage consumed three artifacts from prior stage:
+  - FF: code/manifest handoff
+  - MF: metrics handoff
+  - DF: documentation handoff
+- This continuity is explicitly recorded in each stage's documentation/metrics files.
+
+Important Clarification (Step 7 folder layout):
+- `7_regeneration/code/httpie-rust` is the canonical regenerated implementation.
+- `7_regeneration/improved_code` is intentionally a placeholder to avoid duplicate source trees.
+- A pointer note exists at: 7_regeneration/improved_code/README.txt
+
+Major Technical Outcomes:
+1. Legacy understanding:
+- 78 Python files and 9817 LOC were analyzed.
+- High-risk orchestration and state-heavy hotspots were isolated early.
+
+2. Behavioral decomposition:
+- 439 callable units interpreted, with purity/state/side-effect classification.
+- 51 abstraction units established across 6 domains.
+
+3. Requirement causation model:
+- 22 causation requirements generated with 155 trace links.
+- P1/P2 priorities separated for regeneration order.
+
+4. Regenerated implementation:
+- Production Rust CLI implemented and hardened.
+- Current certified code size: 5004 LOC (src), 5739 LOC (src+tests).
+
+5. Verification and quality:
+- 87/87 tests passing (53 unit + 34 integration).
+- clippy with warnings as errors: 0 warnings.
+- Release build succeeds and artifact integrity hash captured.
+
+6. Traceability preservation:
+- 22/22 causation IDs are present in regenerated source comments.
+- 5/5 P1 requirements explicitly present.
+
+Certification Result:
+- Status: CERTIFIED
+- Basis: all quality gates passed (format, static analysis, tests, build, traceability, P1 coverage).
+
+Release-Readiness Statement:
+- The re-engineered Rust implementation is auditable, traceable, and technically ready
+  for community release and package publishing workflows.

@@ -1,0 +1,7 @@
+REFACTORING PLAN FOR: utils.py
+----------------------------------------
+The following lines contain Deep Nesting (12+ spaces).
+Action Required: Apply 'Guard Clauses' or Extract Methods.
+
+ - Line 14
+ - Line 21

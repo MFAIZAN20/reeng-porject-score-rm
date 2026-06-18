@@ -1,0 +1,18 @@
+REFACTORING PLAN FOR: uploads.py
+----------------------------------------
+The following lines contain Deep Nesting (12+ spaces).
+Action Required: Apply 'Guard Clauses' or Extract Methods.
+
+ - Line 38
+ - Line 58
+ - Line 60
+ - Line 88
+ - Line 38
+ - Line 58
+ - Line 60
+ - Line 112
+ - Line 155
+ - Line 159
+ - Line 176
+ - Line 208
+ - Line 243

@@ -1,0 +1,59 @@
+============================================================
+METRICATION: Refactoring Candidates (Deep Nesting)
+============================================================
+Filename                                 | Violation Count
+------------------------------------------------------------
+argparser.py                             | 123            
+core.py                                  | 54             
+plugins.py                               | 36             
+streams.py                               | 33             
+argtypes.py                              | 29             
+downloads.py                             | 27             
+sessions.py                              | 27             
+client.py                                | 25             
+context.py                               | 25             
+parse.py                                 | 23             
+options.py                               | 20             
+interpret.py                             | 19             
+models.py                                | 19             
+rich_help.py                             | 19             
+colors.py                                | 18             
+writer.py                                | 15             
+utils.py                                 | 14             
+requestitems.py                          | 13             
+uploads.py                               | 13             
+processing.py                            | 9              
+dicts.py                                 | 8              
+definition.py                            | 8              
+compat.py                                | 8              
+config.py                                | 8              
+v3_1_0_session_cookie_format.py          | 7              
+manager.py                               | 6              
+tokens.py                                | 5              
+json.py                                  | 5              
+update_warnings.py                       | 5              
+palette.py                               | 4              
+utils.py                                 | 4              
+rich_palette.py                          | 4              
+daemons.py                               | 4              
+__main__.py                              | 4              
+xml.py                                   | 4              
+rich_progress.py                         | 4              
+v3_2_0_session_header_format.py          | 3              
+ssl_.py                                  | 3              
+compat.py                                | 3              
+models.py                                | 2              
+metadata.py                              | 2              
+utils.py                                 | 2              
+base.py                                  | 1              
+__main__.py                              | 1              
+man_pages.py                             | 1              
+rich_utils.py                            | 1              
+errors.py                                | 1              
+cookies.py                               | 1              
+encoding.py                              | 1              
+cli.py                                   | 1              
+sessions.py                              | 1              
+------------------------------------------------------------
+TOTAL VIOLATIONS: 673
+============================================================

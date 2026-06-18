@@ -1,0 +1,272 @@
+Normalization Stage Documentation (SCORE/RM)
+
+Layer chaining (fixed):
+- This stage starts from Transformation output, not from a fresh scan.
+- Consumed artifact: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/2_transformation/transformed_code/ff_code_manifest.json
+- Carried interface values:
+  - (N-1)-FF: file-level transformation findings
+  - (N-1)-MF: hotspot counts from previous stage
+  - (N-1)-DF: refactoring-plan context for each file
+
+Normalization rules applied:
+- Expand leading tabs to 4 spaces.
+- Remove trailing whitespace.
+- Limit consecutive blank lines to 2.
+- Keep semantics intact; output written as normalized copies.
+
+Files processed:
+- ./httpie/__main__.py
+  - hotspot lines from transformation: 7
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/cli/argparser.py
+  - hotspot lines from transformation: 55, 56, 60, 98, 111, 116, 123, 130, 133, 160, 182, 187, ...
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/cli/argtypes.py
+  - hotspot lines from transformation: 35, 82, 86, 88, 91, 122, 124, 126, 128, 136, 179, 195, ...
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/cli/definition.py
+  - hotspot lines from transformation: 257, 637, 638, 650, 655
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/cli/dicts.py
+  - hotspot lines from transformation: 26, 33, 66, 69, 75, 77
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/cli/nested_json/errors.py
+  - hotspot lines from transformation: 21
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/cli/nested_json/interpret.py
+  - hotspot lines from transformation: 37, 38, 45, 61, 70, 72, 74, 80, 88, 91, 96, 126
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/cli/nested_json/parse.py
+  - hotspot lines from transformation: 49, 52, 61, 72, 81, 87, 91, 94, 113, 134, 139, 140, ...
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/cli/nested_json/tokens.py
+  - hotspot lines from transformation: 20, 69, 70
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/cli/options.py
+  - hotspot lines from transformation: 34, 51, 53, 80, 106, 122, 132, 142, 146, 150, 151, 153, ...
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/cli/requestitems.py
+  - hotspot lines from transformation: 96, 101, 112, 115, 117, 154, 177, 181, 214, 227
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/cli/utils.py
+  - hotspot lines from transformation: 50, 58, 73
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/client.py
+  - hotspot lines from transformation: 77, 108, 125, 126, 128, 130, 137, 150, 170, 195, 201, 243, ...
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/compat.py
+  - hotspot lines from transformation: 20, 49, 52, 64, 96, 112
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/config.py
+  - hotspot lines from transformation: 66, 68, 70, 106, 112, 114, 117
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/context.py
+  - hotspot lines from transformation: 11, 74, 75, 78, 107, 110, 112, 115, 130, 131, 142, 144, ...
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/cookies.py
+  - hotspot lines from transformation: 13
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/core.py
+  - hotspot lines from transformation: 56, 58, 63, 66, 71, 76, 83, 88, 92, 94, 99, 106, ...
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/downloads.py
+  - hotspot lines from transformation: 57, 102, 111, 117, 120, 130, 157, 194, 196, 221, 226, 233, ...
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/encoding.py
+  - hotspot lines from transformation: 27
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/internal/daemons.py
+  - hotspot lines from transformation: 66, 68, 75, 77
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/internal/update_warnings.py
+  - hotspot lines from transformation: 33, 72, 121, 126, 164
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/legacy/v3_1_0_session_cookie_format.py
+  - hotspot lines from transformation: 47, 59, 78, 96, 97, 99
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/legacy/v3_2_0_session_header_format.py
+  - hotspot lines from transformation: 36, 41, 61
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/manager/__main__.py
+  - hotspot lines from transformation: 24, 35, 45, 52
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/manager/cli.py
+  - hotspot lines from transformation: 117
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/manager/compat.py
+  - hotspot lines from transformation: 26, 39, 48
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/manager/tasks/plugins.py
+  - hotspot lines from transformation: 31, 52, 54, 69, 73, 83, 85, 88, 95, 117, 118, 125, ...
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/manager/tasks/sessions.py
+  - hotspot lines from transformation: 48
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/models.py
+  - hotspot lines from transformation: 56, 77, 78, 82, 83, 84, 100, 119, 121, 123, 150, 155, ...
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/output/formatters/colors.py
+  - hotspot lines from transformation: 60, 66, 85, 90, 94, 102, 120, 136, 168, 175, 177, 180, ...
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/output/formatters/json.py
+  - hotspot lines from transformation: 18, 21, 23, 25
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/output/formatters/xml.py
+  - hotspot lines from transformation: 25, 47, 60, 67
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/output/lexers/metadata.py
+  - hotspot lines from transformation: 14, 20
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/output/models.py
+  - hotspot lines from transformation: 29, 38
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/output/processing.py
+  - hotspot lines from transformation: 20, 21, 22, 39, 41, 50, 51
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/output/streams.py
+  - hotspot lines from transformation: 65, 69, 70, 71, 73, 75, 76, 80, 81, 123, 129, 140, ...
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/output/ui/man_pages.py
+  - hotspot lines from transformation: 23
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/output/ui/palette.py
+  - hotspot lines from transformation: 38, 96, 239, 266
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/output/ui/rich_help.py
+  - hotspot lines from transformation: 38, 61, 82, 94, 100, 111, 116, 147, 151, 159, 164, 182, ...
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/output/ui/rich_palette.py
+  - hotspot lines from transformation: 33, 49, 60
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/output/ui/rich_progress.py
+  - hotspot lines from transformation: 35, 45, 89, 135
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/output/ui/rich_utils.py
+  - hotspot lines from transformation: 30
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/output/utils.py
+  - hotspot lines from transformation: 14, 21
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/output/writer.py
+  - hotspot lines from transformation: 48, 49, 54, 67, 75, 92, 96, 146, 168, 177, 186, 191, ...
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/plugins/base.py
+  - hotspot lines from transformation: 135
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/plugins/manager.py
+  - hotspot lines from transformation: 34, 63, 69, 71, 101
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/sessions.py
+  - hotspot lines from transformation: 161, 176, 178, 203, 207, 210, 213, 214, 215, 222, 223, 225, ...
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/ssl_.py
+  - hotspot lines from transformation: 64, 100
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/uploads.py
+  - hotspot lines from transformation: 38, 58, 60, 88, 112, 155, 159, 176, 208, 243
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0
+- ./httpie/utils.py
+  - hotspot lines from transformation: 62, 117, 184, 196, 199, 211, 214, 251, 281, 286, 303, 305
+  - before: tabs=0, trailing_ws=0, extra_blank=0
+  - after:  tabs=0, trailing_ws=0, extra_blank=0
+  - changed lines in normalized copy: 0

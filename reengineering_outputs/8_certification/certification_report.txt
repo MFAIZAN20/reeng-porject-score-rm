@@ -1,0 +1,21 @@
+SCORE/RM Step 8 Certification Report
+Date: 2026-05-09
+Project: ferrite (Rust HTTP CLI)
+
+Certification checklist:
+1. Formatting compliance (cargo fmt --all): PASS
+2. Static analysis (cargo clippy -- -D warnings): PASS
+3. Release build (cargo build --release): PASS
+4. Automated tests (cargo test --all): PASS (87/87)
+5. Requirement traceability (22/22 causation IDs): PASS
+6. P1 requirement coverage (5/5): PASS
+
+Outcome:
+- Certification decision: CERTIFIED
+- Release readiness: APPROVED FOR PUBLISH
+
+Auditable evidence:
+- Metrics: 8_certification/metrics.txt
+- Documentation: 8_certification/documentation.txt
+- Diagram: 8_certification/diagrams/certification_gate_map.mmd
+- Binary digest: 3a9a928f325ff6c69843c3128bb90d4b1d8873391aede7a29da68ebcfe993386

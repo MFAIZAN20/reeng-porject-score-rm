@@ -1,0 +1,7 @@
+REFACTORING PLAN FOR: models.py
+----------------------------------------
+The following lines contain Deep Nesting (12+ spaces).
+Action Required: Apply 'Guard Clauses' or Extract Methods.
+
+ - Line 38
+ - Line 29

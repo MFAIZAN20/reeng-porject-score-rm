@@ -1,0 +1,23 @@
+REFACTORING PLAN FOR: colors.py
+----------------------------------------
+The following lines contain Deep Nesting (12+ spaces).
+Action Required: Apply 'Guard Clauses' or Extract Methods.
+
+ - Line 85
+ - Line 94
+ - Line 102
+ - Line 175
+ - Line 177
+ - Line 358
+ - Line 365
+ - Line 377
+ - Line 66
+ - Line 180
+ - Line 136
+ - Line 168
+ - Line 175
+ - Line 182
+ - Line 60
+ - Line 66
+ - Line 90
+ - Line 120

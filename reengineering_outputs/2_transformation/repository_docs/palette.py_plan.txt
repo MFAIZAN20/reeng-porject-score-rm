@@ -1,0 +1,9 @@
+REFACTORING PLAN FOR: palette.py
+----------------------------------------
+The following lines contain Deep Nesting (12+ spaces).
+Action Required: Apply 'Guard Clauses' or Extract Methods.
+
+ - Line 239
+ - Line 266
+ - Line 38
+ - Line 96

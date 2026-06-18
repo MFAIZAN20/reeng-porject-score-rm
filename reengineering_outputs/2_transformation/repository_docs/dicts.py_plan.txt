@@ -1,0 +1,13 @@
+REFACTORING PLAN FOR: dicts.py
+----------------------------------------
+The following lines contain Deep Nesting (12+ spaces).
+Action Required: Apply 'Guard Clauses' or Extract Methods.
+
+ - Line 69
+ - Line 75
+ - Line 77
+ - Line 26
+ - Line 33
+ - Line 66
+ - Line 69
+ - Line 75

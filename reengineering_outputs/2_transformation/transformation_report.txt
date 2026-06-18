@@ -1,0 +1,706 @@
+========== TRANSFORMATION ANALYSIS REPORT ==========
+Target: Spaghetti Code & Complex Control Flow
+Generated: Tue Apr  7 13:00:24 PKT 2026
+=====================================================
+
+### 1. DEEPLY NESTED CONTROL FLOW (12+ spaces indent) ###
+(These are candidates for 'early returns' or extracting functions)
+./httpie/cli/argparser.py:55:            for action in actions
+./httpie/cli/argparser.py:56:            if not action.option_strings
+./httpie/cli/argparser.py:133:            if not hasattr(self, 'root') and exc.code == 2:  # Argument Parser Error
+./httpie/cli/argparser.py:189:            if self.args.chunked:
+./httpie/cli/argparser.py:191:            if self.args.multipart:
+./httpie/cli/argparser.py:210:            if os.path.basename(self.env.program_name) == 'https':
+./httpie/cli/argparser.py:212:            else:
+./httpie/cli/argparser.py:217:            if shorthand:
+./httpie/cli/argparser.py:221:                if port:
+./httpie/cli/argparser.py:224:            else:
+./httpie/cli/argparser.py:236:            if not self.args.output_file and not self.env.stdout_isatty:
+./httpie/cli/argparser.py:251:            try:
+./httpie/cli/argparser.py:253:            except OSError as e:
+./httpie/cli/argparser.py:254:                if e.errno == errno.EINVAL:
+./httpie/cli/argparser.py:257:                else:
+./httpie/cli/argparser.py:265:            if not (self.args.output_file_specified and not self.args.download):
+./httpie/cli/argparser.py:290:            if url.username is not None:
+./httpie/cli/argparser.py:302:            if not self.args.auth_type:
+./httpie/cli/argparser.py:306:            if (not self.args.ignore_netrc
+./httpie/cli/argparser.py:311:                if netrc_credentials:
+./httpie/cli/argparser.py:319:            if plugin.auth_require and self.args.auth is None:
+./httpie/cli/argparser.py:326:            if self.args.auth is None or not plugin.auth_parse:
+./httpie/cli/argparser.py:328:            else:
+./httpie/cli/argparser.py:329:                if already_parsed:
+./httpie/cli/argparser.py:332:                else:
+./httpie/cli/argparser.py:335:                if (not credentials.has_password()
+./httpie/cli/argparser.py:337:                    if self.args.ignore_stdin:
+./httpie/cli/argparser.py:345:                if (credentials.key and credentials.value):
+./httpie/cli/argparser.py:366:            if not option.startswith('--no-'):
+./httpie/cli/argparser.py:372:            for action in self._actions:
+./httpie/cli/argparser.py:373:                if inverted in action.option_strings:
+./httpie/cli/argparser.py:376:            else:
+./httpie/cli/argparser.py:417:            if self.has_input_data:
+./httpie/cli/argparser.py:419:            else:
+./httpie/cli/argparser.py:426:            try:
+./httpie/cli/argparser.py:431:            except argparse.ArgumentTypeError as e:
+./httpie/cli/argparser.py:432:                if self.args.traceback:
+./httpie/cli/argparser.py:436:            else:
+./httpie/cli/argparser.py:444:                        for item in self.args.request_items)
+./httpie/cli/argparser.py:460:            if self.args.traceback:
+./httpie/cli/argparser.py:473:            for key, file in self.args.files.items():
+./httpie/cli/argparser.py:474:                if key != '':
+./httpie/cli/argparser.py:478:                if request_file is not None:
+./httpie/cli/argparser.py:487:            if 'Content-Type' not in self.args.headers:
+./httpie/cli/argparser.py:489:                if content_type:
+./httpie/cli/argparser.py:501:            if unknown:
+./httpie/cli/argparser.py:508:            if self.args.verbose >= 2:
+./httpie/cli/argparser.py:510:            elif self.args.verbose == 1:
+./httpie/cli/argparser.py:512:            elif self.args.offline:
+./httpie/cli/argparser.py:514:            elif not self.env.stdout_isatty:
+./httpie/cli/argparser.py:516:            else:
+./httpie/cli/argparser.py:548:            if self.args.download_resume:
+./httpie/cli/argtypes.py:82:            if isinstance(token, Escaped):
+./httpie/cli/argtypes.py:86:            for sep in separators:
+./httpie/cli/argtypes.py:88:                if pos != -1:
+./httpie/cli/argtypes.py:91:            if found:
+./httpie/cli/argtypes.py:122:            if char == '\\':
+./httpie/cli/argtypes.py:124:                if char not in self.special_characters:
+./httpie/cli/argtypes.py:126:                else:
+./httpie/cli/argtypes.py:128:            else:
+./httpie/cli/argtypes.py:228:            if value.isnumeric():
+./httpie/cli/argtypes.py:230:            else:
+./httpie/cli/argtypes.py:236:            try:
+./httpie/cli/argtypes.py:238:            except KeyError:
+./httpie/cli/argtypes.py:243:            if parsed_type is not default_type:
+./httpie/cli/dicts.py:69:            if not isinstance(self[key], list):
+./httpie/cli/dicts.py:75:            if not isinstance(values, list):
+./httpie/cli/dicts.py:77:            for value in values:
+./httpie/cli/nested_json/interpret.py:38:            if path.tokens:
+./httpie/cli/nested_json/interpret.py:45:            else:
+./httpie/cli/nested_json/interpret.py:74:            if next_path.kind is PathAction.SET:
+./httpie/cli/nested_json/interpret.py:80:            if path.accessor < 0:
+./httpie/cli/nested_json/interpret.py:88:            if next_path.kind is PathAction.SET:
+./httpie/cli/nested_json/interpret.py:91:            if cursor[path.accessor] is None:
+./httpie/cli/nested_json/interpret.py:96:            if next_path.kind is PathAction.SET:
+./httpie/cli/nested_json/parse.py:52:            if token.kind in kinds:
+./httpie/cli/nested_json/parse.py:87:            if token.kind is TokenKind.NUMBER:
+./httpie/cli/nested_json/parse.py:91:            elif token.kind is TokenKind.RIGHT_BRACKET:
+./httpie/cli/nested_json/parse.py:94:            else:
+./httpie/cli/nested_json/parse.py:140:            for variation, kind in [
+./httpie/cli/nested_json/parse.py:144:                try:
+./httpie/cli/nested_json/parse.py:146:                except ValueError:
+./httpie/cli/nested_json/parse.py:148:                else:
+./httpie/cli/nested_json/parse.py:168:            if source[cursor + 1] in SPECIAL_CHARS:
+./httpie/cli/nested_json/parse.py:170:            else:
+./httpie/cli/nested_json/tokens.py:20:            if value is self:
+./httpie/cli/nested_json/tokens.py:70:            if self.is_root:
+./httpie/cli/options.py:151:            if hasattr(python_type, '__name__'):
+./httpie/cli/options.py:153:            else:
+./httpie/cli/options.py:160:            for key, value in configuration.items()
+./httpie/cli/options.py:161:            if key in JSON_DIRECT_MIRROR_OPTIONS
+./httpie/cli/options.py:162:            if value is not Qualifiers.SUPPRESS
+./httpie/cli/requestitems.py:101:            if json_item_args:
+./httpie/cli/requestitems.py:112:            if arg.sep in SEPARATORS_GROUP_MULTIPART:
+./httpie/cli/requestitems.py:115:            if isinstance(target_dict, BaseMultiDict):
+./httpie/cli/requestitems.py:117:            else:
+./httpie/cli/definition.py:637:            for auth_plugin in auth_plugins
+./httpie/cli/definition.py:638:            if issubclass(auth_plugin, BuiltinAuthPlugin)
+./httpie/cli/definition.py:650:                if issubclass(plugin, BuiltinAuthPlugin)
+./httpie/cli/definition.py:655:                if not plugin.description
+./httpie/client.py:125:            if response.next:
+./httpie/client.py:126:                if args.max_redirects and response_count == args.max_redirects:
+./httpie/client.py:128:                if args.follow:
+./httpie/client.py:130:                    if args.all:
+./httpie/client.py:170:            if ssl_version else None
+./httpie/client.py:201:            if isinstance(value, str):
+./httpie/compat.py:49:            if self.name is None:
+./httpie/compat.py:52:            elif name != self.name:
+./httpie/compat.py:64:            if instance is None:
+./httpie/config.py:68:            try:
+./httpie/config.py:70:            except ValueError as e:
+./httpie/context.py:75:            try:
+./httpie/context.py:78:            except curses.error:
+./httpie/context.py:112:            if is_windows:
+./httpie/context.py:115:                if isinstance(self.stdout, AnsiToWin32):
+./httpie/context.py:130:            for key, value in actual.items()
+./httpie/context.py:131:            if not key.startswith('_')
+./httpie/context.py:144:            if not config.is_new():
+./httpie/context.py:145:                try:
+./httpie/context.py:147:                except ConfigFileError as e:
+./httpie/context.py:202:            force_terminal=force_terminal,
+./httpie/core.py:58:            if hasattr(request, 'url'):
+./httpie/core.py:94:            if include_traceback:
+./httpie/core.py:106:            if include_traceback:
+./httpie/core.py:110:            if e.code != ExitStatus.SUCCESS:
+./httpie/core.py:112:                if include_traceback:
+./httpie/core.py:127:            if isinstance(original_exc, socket.gaierror):
+./httpie/core.py:128:                if original_exc.errno == socket.EAI_AGAIN:
+./httpie/core.py:130:                elif original_exc.errno == socket.EAI_NONAME:
+./httpie/core.py:133:            else:
+./httpie/core.py:217:            if prev_with_body and output_options.any() and (force_separator or not env.stdout_isatty):
+./httpie/core.py:220:            force_separator = False
+./httpie/core.py:221:            if output_options.kind is RequestsMessageKind.REQUEST:
+./httpie/core.py:222:                if not initial_request:
+./httpie/core.py:224:                if output_options.body:
+./httpie/core.py:227:                    force_separator = is_streamed_upload and env.stdout_isatty
+./httpie/core.py:228:            else:
+./httpie/core.py:230:                if args.check_status or downloader:
+./httpie/core.py:232:                    if exit_status != ExitStatus.SUCCESS and (not env.stdout_isatty or args.quiet == 1):
+./httpie/core.py:255:            if downloader.interrupted:
+./httpie/downloads.py:196:            if bytes_have:
+./httpie/downloads.py:233:            if self._resume and final_response.status_code == PARTIAL_CONTENT:
+./httpie/downloads.py:239:            else:
+./httpie/downloads.py:241:                try:
+./httpie/downloads.py:244:                except OSError:
+./httpie/downloads.py:334:            if self.total_size is None:
+./httpie/downloads.py:338:            else:
+./httpie/legacy/v3_1_0_session_cookie_format.py:47:            for key, value in cookies.items()
+./httpie/legacy/v3_1_0_session_cookie_format.py:78:            for cookie in normalized_cookies
+./httpie/legacy/v3_1_0_session_cookie_format.py:97:            if args.bind_cookies:
+./httpie/legacy/v3_1_0_session_cookie_format.py:99:            else:
+./httpie/legacy/v3_2_0_session_header_format.py:36:            for item in headers
+./httpie/legacy/v3_2_0_session_header_format.py:61:            for item in normalized_headers
+./httpie/manager/tasks/plugins.py:85:            if error.stderr:
+./httpie/manager/tasks/plugins.py:88:                if self.debug:
+./httpie/manager/tasks/plugins.py:95:                if severity == 'ERROR':
+./httpie/manager/tasks/plugins.py:117:            for child in site_dir.iterdir():
+./httpie/manager/tasks/plugins.py:118:                if child.suffix in {'.dist-info', '.egg-info'}:
+./httpie/manager/tasks/plugins.py:125:            if name not in result_deps:
+./httpie/manager/tasks/plugins.py:128:            for result_version, meta_path in result_deps[name]:
+./httpie/manager/tasks/plugins.py:129:                if version != result_version:
+./httpie/manager/tasks/plugins.py:210:            if version is not None:
+./httpie/manager/tasks/plugins.py:214:            for group, entry_point in sorted(entry_points):
+./httpie/manager/tasks/plugins.py:228:            if action == 'install':
+./httpie/manager/tasks/plugins.py:230:            elif action == 'upgrade':
+./httpie/manager/tasks/plugins.py:232:            elif action == 'uninstall':
+./httpie/manager/tasks/plugins.py:234:            elif action == 'list':
+./httpie/models.py:77:            for header in original.headers.items()
+./httpie/models.py:78:            if header[0] != 'Set-Cookie'
+./httpie/models.py:82:            for header, value in original.headers.items()
+./httpie/models.py:83:            for cookie in split_cookies(value)
+./httpie/models.py:84:            if header == 'Set-Cookie'
+./httpie/models.py:100:            for key, value in data.items()
+./httpie/models.py:121:            if getattr(raw, '_original_response', None):
+./httpie/models.py:123:            else:
+./httpie/models.py:155:            for name, value in headers.items()
+./httpie/models.py:156:            if not (name.lower() in SKIPPABLE_HEADERS and value == SKIP_HEADER)
+./httpie/models.py:226:            for option, param in OPTION_TO_PARAM[kind].items()
+./httpie/output/formatters/colors.py:85:            formatter=self.header_formatter,
+./httpie/output/formatters/colors.py:94:                formatter=self.body_formatter,
+./httpie/output/formatters/colors.py:102:            formatter=self.header_formatter,
+./httpie/output/formatters/colors.py:175:            try:
+./httpie/output/formatters/colors.py:177:            except ClassNotFound:
+./httpie/output/formatters/colors.py:358:            for part in value.split()
+./httpie/output/formatters/colors.py:365:            for key, value in raw_styles.items()
+./httpie/output/formatters/colors.py:377:            for style_name, style_map in [
+./httpie/output/formatters/json.py:21:            try:
+./httpie/output/formatters/json.py:23:            except ValueError:
+./httpie/output/formatters/json.py:25:            else:
+./httpie/output/models.py:38:            for option in cls._fields
+./httpie/output/processing.py:21:            for converter_class in plugin_manager.get_converters():
+./httpie/output/processing.py:22:                if converter_class.supports(mime):
+./httpie/output/processing.py:39:            for cls in available_plugins[group]:
+./httpie/output/processing.py:41:                if p.enabled:
+./httpie/output/processing.py:51:            for p in self.enabled_plugins:
+./httpie/output/streams.py:70:            try:
+./httpie/output/streams.py:71:                for chunk in self.iter_body():
+./httpie/output/streams.py:73:                    if self.on_body_chunk_downloaded:
+./httpie/output/streams.py:75:            except DataSuppressedError as e:
+./httpie/output/streams.py:76:                if self.output_options.headers:
+./httpie/output/streams.py:81:            if self.output_options.body:
+./httpie/output/streams.py:140:            if b'\0' in line:
+./httpie/output/streams.py:202:            if b'\0' in line:
+./httpie/output/streams.py:203:                if first_chunk:
+./httpie/output/streams.py:205:                    if converter:
+./httpie/output/streams.py:208:                        for line, lf in chain([(line, lf)], iter_lines):
+./httpie/output/streams.py:245:            if not converter and b'\0' in chunk:
+./httpie/output/streams.py:247:                if not converter:
+./httpie/output/ui/palette.py:239:            for shade in COLOR_PALETTE[PieColor.GREY].keys()
+./httpie/output/ui/rich_help.py:111:                if is_whitelisted
+./httpie/output/ui/rich_help.py:147:            if argument.is_hidden:
+./httpie/output/ui/rich_help.py:151:            if opt2:
+./httpie/output/ui/rich_help.py:159:            if opt1 == metavar:
+./httpie/output/ui/rich_help.py:164:            if raw_form.get('choices'):
+./httpie/output/ui/rich_help.py:182:            if argument.configuration.get('nested_options'):
+./httpie/output/ui/rich_help.py:196:                        for key, value, dec in argument.nested_options
+./httpie/output/writer.py:177:                if is_stream
+./httpie/output/writer.py:200:                    format_options=processing_options.format_options,
+./httpie/plugins/base.py:135:                       formatters might require.
+./httpie/plugins/manager.py:63:            for entry_point_name in ENTRY_POINT_NAMES:
+./httpie/plugins/manager.py:69:            try:
+./httpie/plugins/manager.py:71:            except BaseException as exc:
+./httpie/plugins/manager.py:101:            for group_name, group
+./httpie/sessions.py:161:            if domain is None:
+./httpie/sessions.py:176:            if values:
+./httpie/sessions.py:178:            else:
+./httpie/sessions.py:203:            if value is None:
+./httpie/sessions.py:207:            if type(value) is not str:
+./httpie/sessions.py:210:            if name.lower() == 'user-agent' and value.startswith('HTTPie/'):
+./httpie/sessions.py:213:            if name.lower() == 'cookie':
+./httpie/sessions.py:214:                for cookie_name, morsel in SimpleCookie(value).items():
+./httpie/sessions.py:215:                    if not morsel['path']:
+./httpie/sessions.py:222:            for prefix in SESSION_IGNORED_HEADER_PREFIXES:
+./httpie/sessions.py:223:                if name.lower().startswith(prefix.lower()):
+./httpie/sessions.py:225:            else:
+./httpie/sessions.py:243:            if key in new_keys:
+./httpie/sessions.py:291:            if plugin.auth_parse:
+./httpie/ssl_.py:100:            if "ENCRYPTED" in line:
+./httpie/uploads.py:38:            if self.event:
+./httpie/uploads.py:58:            if self.event:
+./httpie/uploads.py:60:            if not chunk:
+./httpie/utils.py:214:            if index_of_equals != -1:
+./httpie/utils.py:303:            try:
+./httpie/utils.py:305:            except ValueError:
+
+### 2. COMPLEX BOOLEAN LOGIC (Multiple and/or on one line) ###
+./httpie/cli/argparser.py:133:            if not hasattr(self, 'root') and exc.code == 2:  # Argument Parser Error
+./httpie/cli/argparser.py:217:            if shorthand:
+./httpie/cli/argparser.py:352:        if not self.args.auth and self.args.ignore_netrc:
+./httpie/cli/argparser.py:470:        if self.args.files and not self.args.form:
+./httpie/cli/nested_json/interpret.py:91:            if cursor[path.accessor] is None:
+./httpie/cli/utils.py:58:        if self._help is None and self.help_formatter is not None:
+./httpie/client.py:271:        if args.json or (auto_json and args.data):
+./httpie/client.py:339:    if (args.json or auto_json) and isinstance(data, dict):
+./httpie/client.py:347:    if args.offline and args.chunked and 'Transfer-Encoding' not in headers:
+./httpie/client.py:353:    if (args.form and files) or args.multipart:
+./httpie/core.py:127:            if isinstance(original_exc, socket.gaierror):
+./httpie/core.py:217:            if prev_with_body and output_options.any() and (force_separator or not env.stdout_isatty):
+./httpie/core.py:232:                    if exit_status != ExitStatus.SUCCESS and (not env.stdout_isatty or args.quiet == 1):
+./httpie/core.py:245:        if force_separator:
+./httpie/output/formatters/colors.py:66:        if use_auto_style or not has_256_colors:
+./httpie/output/formatters/colors.py:180:    if explicit_json and body and (not lexer or isinstance(lexer, TextLexer)):
+./httpie/output/ui/palette.py:266:    if isinstance(color_code, dict) and shade in color_code:
+./httpie/output/ui/rich_palette.py:60:        if isinstance(color_set, _StyledGenericColor):
+./httpie/output/writer.py:49:        if env.is_windows and 'colors' in processing_options.get_prettify(env):
+./httpie/output/writer.py:146:    if (env.stdout_isatty and output_options.body and not output_options.meta
+
+### 3. FUNCTIONS WITH HIGH RETURN COUNT (Complex Paths) ###
+
+### 4. HEAVY ELIF CHAINS (By File) ###
+(High elif count = candidate for Dictionary Dispatch transformation)
+      7 ./httpie/cli/argparser.py
+      6 ./httpie/cli/nested_json/parse.py
+      4 ./httpie/cli/nested_json/interpret.py
+      3 ./httpie/uploads.py
+      3 ./httpie/manager/tasks/plugins.py
+      3 ./httpie/client.py
+      2 ./httpie/status.py
+      2 ./httpie/output/ui/palette.py
+      2 ./httpie/cli/nested_json/tokens.py
+      1 ./httpie/output/ui/rich_help.py
+      1 ./httpie/models.py
+      1 ./httpie/manager/tasks/sessions.py
+      1 ./httpie/manager/core.py
+      1 ./httpie/core.py
+      1 ./httpie/compat.py
+
+### 5. TRY/EXCEPT BLOCK START LOCATIONS ###
+./httpie/__main__.py:7:    try:
+./httpie/cli/argparser.py:130:        try:
+./httpie/cli/argparser.py:251:            try:
+./httpie/cli/argparser.py:426:            try:
+./httpie/cli/argparser.py:454:        try:
+./httpie/cli/argtypes.py:136:        try:
+./httpie/cli/argtypes.py:179:        try:
+./httpie/cli/argtypes.py:195:    try:
+./httpie/cli/argtypes.py:219:        try:
+./httpie/cli/argtypes.py:236:            try:
+./httpie/cli/argtypes.py:263:    try:
+./httpie/cli/nested_json/parse.py:144:                try:
+./httpie/cli/nested_json/parse.py:184:    try:
+./httpie/cli/requestitems.py:154:    try:
+./httpie/cli/requestitems.py:177:        try:
+./httpie/cli/requestitems.py:214:    try:
+./httpie/cli/requestitems.py:227:    try:
+./httpie/cli/definition.py:257:        text += 'For finding out all available styles in your system, try:\n\n'
+./httpie/client.py:150:    try:
+./httpie/compat.py:20:try:
+./httpie/compat.py:96:    try:
+./httpie/config.py:66:    try:
+./httpie/config.py:68:            try:
+./httpie/context.py:11:try:
+./httpie/context.py:75:            try:
+./httpie/context.py:145:                try:
+./httpie/context.py:162:        try:
+./httpie/core.py:76:    try:
+./httpie/core.py:99:        try:
+./httpie/core.py:202:    try:
+./httpie/downloads.py:221:        try:
+./httpie/downloads.py:241:                try:
+./httpie/internal/daemons.py:66:    try:
+./httpie/internal/daemons.py:75:    try:
+./httpie/internal/update_warnings.py:33:    try:
+./httpie/manager/__main__.py:24:        try:
+./httpie/manager/__main__.py:35:    try:
+./httpie/manager/__main__.py:52:    try:
+./httpie/manager/compat.py:48:    try:
+./httpie/manager/tasks/plugins.py:31:        try:
+./httpie/manager/tasks/plugins.py:73:        try:
+./httpie/manager/tasks/plugins.py:149:        try:
+./httpie/manager/tasks/plugins.py:243:    try:
+./httpie/models.py:119:        try:
+./httpie/output/formatters/colors.py:136:        try:
+./httpie/output/formatters/colors.py:168:        try:
+./httpie/output/formatters/colors.py:175:            try:
+./httpie/output/formatters/colors.py:182:        try:
+./httpie/output/formatters/json.py:21:            try:
+./httpie/output/formatters/xml.py:67:        try:
+./httpie/output/lexers/metadata.py:14:    try:
+./httpie/output/streams.py:70:            try:
+./httpie/output/ui/man_pages.py:23:    try:
+./httpie/output/ui/rich_help.py:38:To learn more, you can try:
+./httpie/output/ui/rich_palette.py:49:    try:
+./httpie/output/ui/rich_utils.py:30:    try:
+./httpie/output/utils.py:14:    try:
+./httpie/output/utils.py:21:    try:
+./httpie/output/writer.py:48:    try:
+./httpie/output/writer.py:67:    try:
+./httpie/plugins/manager.py:34:    try:
+./httpie/plugins/manager.py:69:            try:
+./httpie/sessions.py:281:        try:
+./httpie/uploads.py:88:    try:
+./httpie/utils.py:281:    try:
+./httpie/utils.py:286:    try:
+./httpie/utils.py:303:            try:
+
+### 6. ARROW CODE PATTERNS (Nested if-statements) ###
+./httpie/cli/argparser.py:56:            if not action.option_strings
+./httpie/cli/argparser.py:60:        if (
+./httpie/cli/argparser.py:98:        if self.args.debug:
+./httpie/cli/argparser.py:111:        if hasattr(self, 'root'):
+./httpie/cli/argparser.py:116:        if env is not None:
+./httpie/cli/argparser.py:123:        if not hasattr(file, 'buffer') and isinstance(message, str):
+./httpie/cli/argparser.py:133:            if not hasattr(self, 'root') and exc.code == 2:  # Argument Parser Error
+./httpie/cli/argparser.py:160:        if self.args.debug:
+./httpie/cli/argparser.py:182:        if self.args.raw is not None:
+./httpie/cli/argparser.py:187:        if self.args.compress:
+./httpie/cli/argparser.py:189:            if self.args.chunked:
+./httpie/cli/argparser.py:191:            if self.args.multipart:
+./httpie/cli/argparser.py:206:        if self.args.url.startswith('://'):
+./httpie/cli/argparser.py:209:        if not URL_SCHEME_RE.match(self.args.url):
+./httpie/cli/argparser.py:210:            if os.path.basename(self.env.program_name) == 'https':
+./httpie/cli/argparser.py:217:            if shorthand:
+./httpie/cli/argparser.py:221:                if port:
+./httpie/cli/argparser.py:234:        if self.args.download:
+./httpie/cli/argparser.py:236:            if not self.args.output_file and not self.env.stdout_isatty:
+./httpie/cli/argparser.py:254:                if e.errno == errno.EINVAL:
+./httpie/cli/argparser.py:262:        if self.args.quiet:
+./httpie/cli/argparser.py:265:            if not (self.args.output_file_specified and not self.args.download):
+./httpie/cli/argparser.py:272:        if self.args.cert_key_pass is None:
+./httpie/cli/argparser.py:275:        if (
+./httpie/cli/argparser.py:289:        if self.args.auth is None and not auth_type_set:
+./httpie/cli/argparser.py:290:            if url.username is not None:
+./httpie/cli/argparser.py:301:        if self.args.auth is not None or auth_type_set:
+./httpie/cli/argparser.py:302:            if not self.args.auth_type:
+./httpie/cli/argparser.py:306:            if (not self.args.ignore_netrc
+./httpie/cli/argparser.py:311:                if netrc_credentials:
+./httpie/cli/argparser.py:319:            if plugin.auth_require and self.args.auth is None:
+./httpie/cli/argparser.py:326:            if self.args.auth is None or not plugin.auth_parse:
+./httpie/cli/argparser.py:329:                if already_parsed:
+./httpie/cli/argparser.py:335:                if (not credentials.has_password()
+./httpie/cli/argparser.py:337:                    if self.args.ignore_stdin:
+./httpie/cli/argparser.py:345:                if (credentials.key and credentials.value):
+./httpie/cli/argparser.py:352:        if not self.args.auth and self.args.ignore_netrc:
+./httpie/cli/argparser.py:366:            if not option.startswith('--no-'):
+./httpie/cli/argparser.py:373:                if inverted in action.option_strings:
+./httpie/cli/argparser.py:379:        if invalid:
+./httpie/cli/argparser.py:403:        if any(other_sources):
+./httpie/cli/argparser.py:414:        if self.args.method is None:
+./httpie/cli/argparser.py:417:            if self.has_input_data:
+./httpie/cli/argparser.py:432:                if self.args.traceback:
+./httpie/cli/argparser.py:460:            if self.args.traceback:
+./httpie/cli/argparser.py:470:        if self.args.files and not self.args.form:
+./httpie/cli/argparser.py:474:                if key != '':
+./httpie/cli/argparser.py:478:                if request_file is not None:
+./httpie/cli/argparser.py:487:            if 'Content-Type' not in self.args.headers:
+./httpie/cli/argparser.py:489:                if content_type:
+./httpie/cli/argparser.py:501:            if unknown:
+./httpie/cli/argparser.py:504:        if self.args.verbose:
+./httpie/cli/argparser.py:507:        if self.args.output_options is None:
+./httpie/cli/argparser.py:508:            if self.args.verbose >= 2:
+./httpie/cli/argparser.py:519:        if self.args.output_options_history is None:
+./httpie/cli/argparser.py:525:        if self.args.download and OUT_RESP_BODY in self.args.output_options:
+./httpie/cli/argparser.py:532:        if self.args.prettify == PRETTY_STDOUT_TTY_ONLY:
+./httpie/cli/argparser.py:543:        if self.args.offline:
+./httpie/cli/argparser.py:547:        if not self.args.download:
+./httpie/cli/argparser.py:548:            if self.args.download_resume:
+./httpie/cli/argparser.py:550:        if self.args.download_resume and not (
+./httpie/cli/argparser.py:564:        if man_pages.is_available(self.env.program_name):
+./httpie/cli/argparser.py:581:        if (
+./httpie/cli/argtypes.py:35:        if (os.path.sep not in value
+./httpie/cli/argtypes.py:82:            if isinstance(token, Escaped):
+./httpie/cli/argtypes.py:88:                if pos != -1:
+./httpie/cli/argtypes.py:91:            if found:
+./httpie/cli/argtypes.py:122:            if char == '\\':
+./httpie/cli/argtypes.py:124:                if char not in self.special_characters:
+./httpie/cli/argtypes.py:225:        if value in value_map:
+./httpie/cli/argtypes.py:228:            if value.isnumeric():
+./httpie/cli/argtypes.py:233:        if defaults is None:
+./httpie/cli/argtypes.py:243:            if parsed_type is not default_type:
+./httpie/cli/dicts.py:26:        if value is None:
+./httpie/cli/dicts.py:33:        if key in self and self.getone(key) is None:
+./httpie/cli/dicts.py:66:        if key not in self:
+./httpie/cli/dicts.py:69:            if not isinstance(self[key], list):
+./httpie/cli/dicts.py:75:            if not isinstance(values, list):
+./httpie/cli/nested_json/errors.py:21:        if self.token is not None:
+./httpie/cli/nested_json/interpret.py:37:        if not isinstance(cursor, expected_type):
+./httpie/cli/nested_json/interpret.py:38:            if path.tokens:
+./httpie/cli/nested_json/interpret.py:61:        if kind is PathAction.KEY:
+./httpie/cli/nested_json/interpret.py:70:        if cursor is None:
+./httpie/cli/nested_json/interpret.py:72:        if path.kind is PathAction.KEY:
+./httpie/cli/nested_json/interpret.py:74:            if next_path.kind is PathAction.SET:
+./httpie/cli/nested_json/interpret.py:80:            if path.accessor < 0:
+./httpie/cli/nested_json/interpret.py:88:            if next_path.kind is PathAction.SET:
+./httpie/cli/nested_json/interpret.py:91:            if cursor[path.accessor] is None:
+./httpie/cli/nested_json/interpret.py:96:            if next_path.kind is PathAction.SET:
+./httpie/cli/nested_json/interpret.py:126:        if isinstance(value, NestedJSONArray):
+./httpie/cli/nested_json/parse.py:49:        if can_advance():
+./httpie/cli/nested_json/parse.py:52:            if token.kind in kinds:
+./httpie/cli/nested_json/parse.py:61:        if len(kinds) == 1:
+./httpie/cli/nested_json/parse.py:72:        if not can_advance():
+./httpie/cli/nested_json/parse.py:81:        if token.kind in LITERAL_TOKENS:
+./httpie/cli/nested_json/parse.py:87:            if token.kind is TokenKind.NUMBER:
+./httpie/cli/nested_json/parse.py:113:        if token.kind is TokenKind.RIGHT_BRACKET:
+./httpie/cli/nested_json/parse.py:134:        if not buffer:
+./httpie/cli/nested_json/parse.py:139:        if not backslashes:
+./httpie/cli/nested_json/parse.py:164:        if index in OPERATORS:
+./httpie/cli/nested_json/parse.py:168:            if source[cursor + 1] in SPECIAL_CHARS:
+./httpie/cli/nested_json/tokens.py:20:            if value is self:
+./httpie/cli/nested_json/tokens.py:69:        if self.kind is PathAction.KEY:
+./httpie/cli/nested_json/tokens.py:70:            if self.is_root:
+./httpie/cli/options.py:34:        if key not in key_blacklist
+./httpie/cli/options.py:51:        if self.description:
+./httpie/cli/options.py:53:        if self.epilog:
+./httpie/cli/options.py:80:        if self.description:
+./httpie/cli/options.py:106:        if (
+./httpie/cli/options.py:122:        if action == 'lazy_choices':
+./httpie/cli/options.py:132:        if self.aliases:
+./httpie/cli/options.py:142:        if description and description is not Qualifiers.SUPPRESS:
+./httpie/cli/options.py:146:        if nested_options:
+./httpie/cli/options.py:150:        if python_type is not None:
+./httpie/cli/options.py:151:            if hasattr(python_type, '__name__'):
+./httpie/cli/options.py:161:            if key in JSON_DIRECT_MIRROR_OPTIONS
+./httpie/cli/options.py:162:            if value is not Qualifiers.SUPPRESS
+./httpie/cli/options.py:176:        if attribute_name in self.configuration:
+./httpie/cli/options.py:210:        if abstract_group.is_mutually_exclusive:
+./httpie/cli/requestitems.py:96:        if instance.is_json:
+./httpie/cli/requestitems.py:101:            if json_item_args:
+./httpie/cli/requestitems.py:112:            if arg.sep in SEPARATORS_GROUP_MULTIPART:
+./httpie/cli/requestitems.py:115:            if isinstance(target_dict, BaseMultiDict):
+./httpie/cli/requestitems.py:181:        if isinstance(output, (str, int, float)):
+./httpie/cli/utils.py:50:        if self._obj is None or not self.cache:
+./httpie/cli/utils.py:58:        if self._help is None and self.help_formatter is not None:
+./httpie/cli/utils.py:73:        if self.sort:
+./httpie/cli/definition.py:638:            if issubclass(auth_plugin, BuiltinAuthPlugin)
+./httpie/cli/definition.py:650:                if issubclass(plugin, BuiltinAuthPlugin)
+./httpie/cli/definition.py:655:                if not plugin.description
+./httpie/client.py:77:        if args.auth_plugin:
+./httpie/client.py:108:        if not args.offline:
+./httpie/client.py:125:            if response.next:
+./httpie/client.py:126:                if args.max_redirects and response_count == args.max_redirects:
+./httpie/client.py:128:                if args.follow:
+./httpie/client.py:130:                    if args.all:
+./httpie/client.py:137:        if httpie_session.is_new() or not args.session_read_only:
+./httpie/client.py:170:            if ssl_version else None
+./httpie/client.py:195:        if value is not None:
+./httpie/client.py:201:            if isinstance(value, str):
+./httpie/client.py:243:        if prepared_name not in original_headers:
+./httpie/client.py:251:        if prepared_value not in original_values:
+./httpie/client.py:271:        if args.json or (auto_json and args.data):
+./httpie/client.py:292:        if args.cert_key:
+./httpie/compat.py:49:            if self.name is None:
+./httpie/compat.py:64:            if instance is None:
+./httpie/compat.py:112:        if not ssl_context.get_ca_certs():
+./httpie/config.py:106:        if data is not None:
+./httpie/config.py:112:        if bump_version or 'httpie' not in self['__meta__']:
+./httpie/config.py:114:        if self.helpurl:
+./httpie/config.py:117:        if self.about:
+./httpie/context.py:74:        if curses:
+./httpie/context.py:107:        if self.stdin and self.stdin_encoding is None:
+./httpie/context.py:110:        if self.stdout_encoding is None:
+./httpie/context.py:112:            if is_windows:
+./httpie/context.py:115:                if isinstance(self.stdout, AnsiToWin32):
+./httpie/context.py:131:            if not key.startswith('_')
+./httpie/context.py:142:        if not config:
+./httpie/context.py:144:            if not config.is_new():
+./httpie/context.py:153:        if self._devnull is None:
+./httpie/context.py:171:        if self.stdout_isatty and self.quiet >= LOG_LEVEL_DISPLAY_THRESHOLDS[level]:
+./httpie/context.py:185:        if self.quiet >= LOG_LEVEL_DISPLAY_THRESHOLDS[LogLevel.WARNING]:
+./httpie/cookies.py:13:        if is_secure_protocol:
+./httpie/core.py:56:        if hasattr(e, 'request'):
+./httpie/core.py:58:            if hasattr(request, 'url'):
+./httpie/core.py:63:        if annotation:
+./httpie/core.py:66:        if include_traceback:
+./httpie/core.py:71:        if args == ['--debug']:
+./httpie/core.py:83:        if include_traceback:
+./httpie/core.py:88:        if include_traceback:
+./httpie/core.py:92:        if e.code != ExitStatus.SUCCESS:
+./httpie/core.py:94:            if include_traceback:
+./httpie/core.py:106:            if include_traceback:
+./httpie/core.py:110:            if e.code != ExitStatus.SUCCESS:
+./httpie/core.py:112:                if include_traceback:
+./httpie/core.py:127:            if isinstance(original_exc, socket.gaierror):
+./httpie/core.py:128:                if original_exc.errno == socket.EAI_AGAIN:
+./httpie/core.py:194:        if should_pipe_to_stdout:
+./httpie/core.py:203:        if args.download:
+./httpie/core.py:217:            if prev_with_body and output_options.any() and (force_separator or not env.stdout_isatty):
+./httpie/core.py:221:            if output_options.kind is RequestsMessageKind.REQUEST:
+./httpie/core.py:222:                if not initial_request:
+./httpie/core.py:224:                if output_options.body:
+./httpie/core.py:230:                if args.check_status or downloader:
+./httpie/core.py:232:                    if exit_status != ExitStatus.SUCCESS and (not env.stdout_isatty or args.quiet == 1):
+./httpie/core.py:245:        if force_separator:
+./httpie/core.py:247:        if downloader and exit_status == ExitStatus.SUCCESS:
+./httpie/core.py:255:            if downloader.interrupted:
+./httpie/core.py:264:        if downloader and not downloader.finished:
+./httpie/core.py:266:        if args.output_file and args.output_file_specified:
+./httpie/core.py:296:        if type(arg) is bytes else arg
+./httpie/downloads.py:57:        if content_range_dict['instance_length']
+./httpie/downloads.py:102:        if filename:
+./httpie/downloads.py:111:        if content_type == 'text/plain':
+./httpie/downloads.py:117:        if ext == '.htm':
+./httpie/downloads.py:120:        if ext:
+./httpie/downloads.py:130:        if trim_by >= len(name):
+./httpie/downloads.py:157:        if not exists(try_filename):
+./httpie/downloads.py:194:        if self._resume:
+./httpie/downloads.py:196:            if bytes_have:
+./httpie/downloads.py:226:        if not self._output_file:
+./httpie/downloads.py:233:            if self._resume and final_response.status_code == PARTIAL_CONTENT:
+./httpie/downloads.py:295:        if 'Content-Disposition' in final_response.headers:
+./httpie/downloads.py:298:        if not filename:
+./httpie/downloads.py:333:        if self.env.show_displays:
+./httpie/downloads.py:334:            if self.total_size is None:
+./httpie/downloads.py:360:        if (
+./httpie/downloads.py:372:        if hasattr(self, 'display'):
+./httpie/downloads.py:376:        if hasattr(self, 'display'):
+./httpie/encoding.py:27:        if match:
+./httpie/internal/daemons.py:68:        if pid > 0:
+./httpie/internal/daemons.py:77:        if pid > 0:
+./httpie/internal/update_warnings.py:72:        if current_date < earliest_fetch_date:
+./httpie/internal/update_warnings.py:121:        if BUILD_CHANNEL not in available_channels:
+./httpie/internal/update_warnings.py:126:        if not is_version_greater(last_released_version, current_version):
+./httpie/internal/update_warnings.py:164:        if current_date < earliest_warn_date:
+./httpie/legacy/v3_1_0_session_cookie_format.py:59:        if not session.is_anonymous:
+./httpie/legacy/v3_1_0_session_cookie_format.py:96:        if cookie.domain == '':
+./httpie/legacy/v3_1_0_session_cookie_format.py:97:            if args.bind_cookies:
+./httpie/legacy/v3_2_0_session_header_format.py:41:        if not session.is_anonymous:
+./httpie/manager/__main__.py:45:        if is_http_command(program_args, env):
+./httpie/manager/cli.py:117:        if is_subparser:
+./httpie/manager/compat.py:26:        if not pip_location:
+./httpie/manager/compat.py:39:        if _check_pip_version(pip_location):
+./httpie/manager/tasks/plugins.py:52:        if target:
+./httpie/manager/tasks/plugins.py:54:        if reason:
+./httpie/manager/tasks/plugins.py:69:        if mode == 'upgrade':
+./httpie/manager/tasks/plugins.py:83:        if error:
+./httpie/manager/tasks/plugins.py:85:            if error.stderr:
+./httpie/manager/tasks/plugins.py:88:                if self.debug:
+./httpie/manager/tasks/plugins.py:95:                if severity == 'ERROR':
+./httpie/manager/tasks/plugins.py:118:                if child.suffix in {'.dist-info', '.egg-info'}:
+./httpie/manager/tasks/plugins.py:125:            if name not in result_deps:
+./httpie/manager/tasks/plugins.py:129:                if version != result_version:
+./httpie/manager/tasks/plugins.py:140:        if not raw_stdout:
+./httpie/manager/tasks/plugins.py:145:        if installation_line.startswith('Successfully installed'):
+./httpie/manager/tasks/plugins.py:155:        if self.dir not in base_dir.parents:
+./httpie/manager/tasks/plugins.py:164:        if files is None:
+./httpie/manager/tasks/plugins.py:175:        if (
+./httpie/manager/tasks/plugins.py:210:            if version is not None:
+./httpie/manager/tasks/plugins.py:224:        if action is None:
+./httpie/manager/tasks/plugins.py:228:            if action == 'install':
+./httpie/manager/tasks/sessions.py:48:        if is_version_greater(version, session.version)
+./httpie/models.py:56:        if not isinstance(ct, str):
+./httpie/models.py:78:            if header[0] != 'Set-Cookie'
+./httpie/models.py:84:            if header == 'Set-Cookie'
+./httpie/models.py:121:            if getattr(raw, '_original_response', None):
+./httpie/models.py:150:        if 'Host' not in self._orig.headers:
+./httpie/models.py:156:            if not (name.lower() in SKIPPABLE_HEADERS and value == SKIP_HEADER)
+./httpie/models.py:166:        if isinstance(body, str):
+./httpie/output/formatters/colors.py:60:        if not env.colors:
+./httpie/output/formatters/colors.py:66:        if use_auto_style or not has_256_colors:
+./httpie/output/formatters/colors.py:90:        if lexer:
+./httpie/output/formatters/colors.py:120:        if color_scheme in PIE_STYLES:
+./httpie/output/formatters/json.py:18:        if (self.kwargs['explicit_json']
+./httpie/output/formatters/xml.py:25:        if end != -1:
+./httpie/output/formatters/xml.py:47:        if declaration:
+./httpie/output/formatters/xml.py:60:        if 'xml' not in mime:
+./httpie/output/lexers/metadata.py:20:        if value <= limit:
+./httpie/output/models.py:29:        if self.prettify is PRETTY_STDOUT_TTY_ONLY:
+./httpie/output/processing.py:20:        if is_valid_mime(mime):
+./httpie/output/processing.py:22:                if converter_class.supports(mime):
+./httpie/output/processing.py:41:                if p.enabled:
+./httpie/output/processing.py:50:        if is_valid_mime(mime):
+./httpie/output/streams.py:65:        if self.output_options.headers:
+./httpie/output/streams.py:69:        if self.output_options.body:
+./httpie/output/streams.py:73:                    if self.on_body_chunk_downloaded:
+./httpie/output/streams.py:76:                if self.output_options.headers:
+./httpie/output/streams.py:80:        if self.output_options.meta:
+./httpie/output/streams.py:81:            if self.output_options.body:
+./httpie/output/streams.py:123:        if mime_overwrite:
+./httpie/output/streams.py:129:        if env.stdout_isatty:
+./httpie/output/streams.py:140:            if b'\0' in line:
+./httpie/output/streams.py:152:        if self._encoding:
+./httpie/output/streams.py:157:        if len(self._encoding_guesses) < ENCODING_GUESS_THRESHOLD:
+./httpie/output/streams.py:161:        if guess_1 == guess_2:
+./httpie/output/streams.py:202:            if b'\0' in line:
+./httpie/output/streams.py:203:                if first_chunk:
+./httpie/output/streams.py:205:                    if converter:
+./httpie/output/streams.py:220:        if not isinstance(chunk, str):
+./httpie/output/streams.py:245:            if not converter and b'\0' in chunk:
+./httpie/output/streams.py:247:                if not converter:
+./httpie/output/streams.py:251:        if converter:
+./httpie/output/ui/palette.py:38:        if isinstance(other, str):
+./httpie/output/ui/palette.py:96:        if style is Styles.PIE:
+./httpie/output/ui/rich_help.py:61:        if len(argument.aliases) >= 2:
+./httpie/output/ui/rich_help.py:82:        if (not argument.aliases or whitelist.intersection(argument.aliases))
+./httpie/output/ui/rich_help.py:94:        if argument.aliases:
+./httpie/output/ui/rich_help.py:100:        if nargs is Qualifiers.OPTIONAL:
+./httpie/output/ui/rich_help.py:111:                if is_whitelisted
+./httpie/output/ui/rich_help.py:116:        if raw_form.get('choices'):
+./httpie/output/ui/rich_help.py:147:            if argument.is_hidden:
+./httpie/output/ui/rich_help.py:151:            if opt2:
+./httpie/output/ui/rich_help.py:159:            if opt1 == metavar:
+./httpie/output/ui/rich_help.py:164:            if raw_form.get('choices'):
+./httpie/output/ui/rich_help.py:182:            if argument.configuration.get('nested_options'):
+./httpie/output/ui/rich_palette.py:33:        if isinstance(key, GenericColor):
+./httpie/output/ui/rich_palette.py:60:        if isinstance(color_set, _StyledGenericColor):
+./httpie/output/ui/rich_progress.py:35:        if is_finished:
+./httpie/output/ui/rich_progress.py:45:        if hours:
+./httpie/output/ui/rich_progress.py:89:        if time_spent:
+./httpie/output/ui/rich_progress.py:135:        if time_spent:
+./httpie/output/writer.py:49:        if env.is_windows and 'colors' in processing_options.get_prettify(env):
+./httpie/output/writer.py:54:        if processing_options.show_traceback and e.errno == errno.EPIPE:
+./httpie/output/writer.py:75:        if flush:
+./httpie/output/writer.py:92:        if color in chunk:
+./httpie/output/writer.py:96:        if flush:
+./httpie/output/writer.py:168:        if raw_content_type_header:
+./httpie/output/writer.py:177:                if is_stream
+./httpie/output/writer.py:186:        if message_type is HTTPResponse:
+./httpie/output/writer.py:191:        if prettify_groups:
+./httpie/sessions.py:161:            if domain is None:
+./httpie/sessions.py:176:            if values:
+./httpie/sessions.py:203:            if value is None:
+./httpie/sessions.py:207:            if type(value) is not str:
+./httpie/sessions.py:210:            if name.lower() == 'user-agent' and value.startswith('HTTPie/'):
+./httpie/sessions.py:213:            if name.lower() == 'cookie':
+./httpie/sessions.py:215:                    if not morsel['path']:
+./httpie/sessions.py:223:                if name.lower().startswith(prefix.lower()):
+./httpie/sessions.py:243:            if key in new_keys:
+./httpie/sessions.py:275:        if not auth or not auth['type']:
+./httpie/sessions.py:291:            if plugin.auth_parse:
+./httpie/sessions.py:311:        if self.suppress_legacy_warnings:
+./httpie/ssl_.py:64:        if isinstance(cert, HTTPieCertificate):
+./httpie/ssl_.py:100:            if "ENCRYPTED" in line:
+./httpie/uploads.py:38:            if self.event:
+./httpie/uploads.py:58:            if self.event:
+./httpie/uploads.py:60:            if not chunk:
+./httpie/uploads.py:112:        if not event.wait(timeout=READ_THRESHOLD):
+./httpie/uploads.py:155:        if is_stdin(file):
+./httpie/uploads.py:159:        if content_length_header_value is None and not chunked:
+./httpie/uploads.py:176:        if isinstance(file, MultipartEncoder):
+./httpie/uploads.py:208:        if is_file_like:
+./httpie/uploads.py:243:        if 'boundary=' not in content_type:
+./httpie/utils.py:62:        if self._items:
+./httpie/utils.py:117:        if n >= factor:
+./httpie/utils.py:184:        if is_expired(expires=cookie.get('expires'))
+./httpie/utils.py:196:        if 'expires' in cookie:
+./httpie/utils.py:199:        if max_age and max_age.isdigit():
+./httpie/utils.py:211:        if param:
+./httpie/utils.py:214:            if index_of_equals != -1:
+./httpie/utils.py:251:        if key(item):

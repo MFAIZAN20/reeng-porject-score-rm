@@ -1,0 +1,29 @@
+SCORE/RM Final Artifacts Manifest
+Generated: 2026-05-09
+
+Final report artifacts:
+- final_report/metrics.txt
+- final_report/documentation.txt
+- final_report/final_report.md
+- final_report/before_after_quantification.txt
+- final_report/traceability_matrix.txt
+- final_report/artifacts_manifest.txt
+- final_report/diagrams/final_pipeline_traceability.mmd
+
+Referenced stage artifacts:
+- 1_encapsulation/{metrics.txt, documentation.txt, transformed_code/ff_code_manifest.json}
+- 2_transformation/{metrics.txt, metrics_report.txt, transformation_report.txt, transformed_code/ff_code_manifest.json}
+- 3_normalization/{metrics.txt, documentation.txt, normalized_code/ff_code_manifest.json}
+- 4_interpretation/{metrics.txt, documentation.txt, interpreted_code/ff_code_manifest.json}
+- 5_abstraction/{metrics.txt, documentation.txt, abstracted_code/ff_code_manifest.json}
+- 6_causation/{metrics.txt, documentation.txt, causal_specs/ff_code_manifest.json}
+- 7_regeneration/{metrics.txt, documentation.txt, code/httpie-rust}
+- 8_certification/{metrics.txt, documentation.txt, certification_report.txt, certified_code/README.txt}
+
+Canonical code and release evidence:
+- Canonical regenerated source: 7_regeneration/code/httpie-rust
+- Release binary: 7_regeneration/code/httpie-rust/target/release/http
+- Release SHA-256: 3a9a928f325ff6c69843c3128bb90d4b1d8873391aede7a29da68ebcfe993386
+
+Note:
+- 7_regeneration/improved_code is intentionally a placeholder and not a second code copy.

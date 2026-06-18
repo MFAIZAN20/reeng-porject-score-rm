@@ -1,0 +1,12 @@
+REFACTORING PLAN FOR: v3_1_0_session_cookie_format.py
+----------------------------------------
+The following lines contain Deep Nesting (12+ spaces).
+Action Required: Apply 'Guard Clauses' or Extract Methods.
+
+ - Line 47
+ - Line 78
+ - Line 97
+ - Line 99
+ - Line 59
+ - Line 96
+ - Line 97

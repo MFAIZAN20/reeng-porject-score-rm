@@ -1,0 +1,9 @@
+REFACTORING PLAN FOR: rich_progress.py
+----------------------------------------
+The following lines contain Deep Nesting (12+ spaces).
+Action Required: Apply 'Guard Clauses' or Extract Methods.
+
+ - Line 35
+ - Line 45
+ - Line 89
+ - Line 135

@@ -1,0 +1,24 @@
+REFACTORING PLAN FOR: interpret.py
+----------------------------------------
+The following lines contain Deep Nesting (12+ spaces).
+Action Required: Apply 'Guard Clauses' or Extract Methods.
+
+ - Line 38
+ - Line 45
+ - Line 74
+ - Line 80
+ - Line 88
+ - Line 91
+ - Line 96
+ - Line 91
+ - Line 37
+ - Line 38
+ - Line 61
+ - Line 70
+ - Line 72
+ - Line 74
+ - Line 80
+ - Line 88
+ - Line 91
+ - Line 96
+ - Line 126

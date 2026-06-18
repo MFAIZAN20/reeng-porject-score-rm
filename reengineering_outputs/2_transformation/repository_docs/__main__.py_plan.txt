@@ -1,0 +1,9 @@
+REFACTORING PLAN FOR: __main__.py
+----------------------------------------
+The following lines contain Deep Nesting (12+ spaces).
+Action Required: Apply 'Guard Clauses' or Extract Methods.
+
+ - Line 24
+ - Line 35
+ - Line 52
+ - Line 45

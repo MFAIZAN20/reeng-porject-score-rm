@@ -1,0 +1,57 @@
+Abstraction Stage Documentation (SCORE/RM)
+
+Layer chaining:
+- This stage consumes interpretation code/metrics/docs artifacts from (N-1).
+- (N-1)-FF input: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/4_interpretation/interpreted_code/ff_code_manifest.json
+- (N-1)-MF input: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/4_interpretation/metrics.txt
+- (N-1)-DF input: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/4_interpretation/documentation.txt
+- (N)-FF output: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/5_abstraction/abstracted_code/ff_code_manifest.json
+
+Abstraction strategy:
+- Group file-level interpreted functions into domain units.
+- Promote mostly pure modules to `StatelessUtility`.
+- Promote state-heavy modules to `StatefulService`.
+- Promote IO-heavy modules to `SideEffectAdapter`.
+- Keep mixed behavior as `HybridService` for later causation modeling.
+
+Domain highlights:
+- CLI: 11 units, 117 functions, 38 non-pure
+  - CliRequestitems (HybridService), ops=17, non_pure=8
+  - CliArgtypes (StatefulService), ops=13, non_pure=8
+  - CliUtils (HybridService), ops=6, non_pure=6
+  - CliArgparser (StatefulService), ops=20, non_pure=5
+  - CliOptions (HybridService), ops=13, non_pure=5
+  - NestedJsonTokens (HybridService), ops=4, non_pure=3
+- CORE_RUNTIME: 11 units, 138 functions, 52 non-pure
+  - HttpieDownloads (StatefulService), ops=20, non_pure=14
+  - HttpieUploads (HybridService), ops=13, non_pure=8
+  - HttpieContext (StatefulService), ops=11, non_pure=6
+  - HttpieUtils (HybridService), ops=20, non_pure=5
+  - HttpieClient (SideEffectAdapter), ops=13, non_pure=5
+  - HttpieConfig (HybridService), ops=15, non_pure=4
+- INTERNAL: 2 units, 15 functions, 10 non-pure
+  - InternalUpdateWarnings (HybridService), ops=10, non_pure=6
+  - InternalDaemons (HybridService), ops=5, non_pure=4
+- OUTPUT: 15 units, 81 functions, 33 non-pure
+  - OutputStreams (StatefulService), ops=8, non_pure=6
+  - OutputWriter (SideEffectAdapter), ops=6, non_pure=5
+  - FormattersColors (HybridService), ops=12, non_pure=4
+  - UiRichProgress (StatefulService), ops=5, non_pure=3
+  - UiRichHelp (HybridService), ops=3, non_pure=3
+  - OutputProcessing (StatefulService), ops=6, non_pure=2
+- PLUGIN_MGMT: 7 units, 51 functions, 20 non-pure
+  - TasksPlugins (SideEffectAdapter), ops=12, non_pure=9
+  - ManagerCompat (SideEffectAdapter), ops=5, non_pure=4
+  - PluginsManager (SideEffectAdapter), ops=16, non_pure=2
+  - PluginsBase (StatefulService), ops=8, non_pure=2
+  - TasksSessions (HybridService), ops=4, non_pure=1
+  - ManagerMain (SideEffectAdapter), ops=3, non_pure=1
+- SESSION_AUTH: 5 units, 37 functions, 13 non-pure
+  - HttpieSessions (StatefulService), ops=19, non_pure=8
+  - HttpieSsl (StatefulService), ops=8, non_pure=2
+  - LegacyV310SessionCookieFormat (HybridService), ops=3, non_pure=1
+  - LegacyV320SessionHeaderFormat (HybridService), ops=3, non_pure=1
+  - HttpieCookies (HybridService), ops=2, non_pure=1
+
+Diagram artifact:
+- /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/5_abstraction/diagrams/domain_abstraction.mmd

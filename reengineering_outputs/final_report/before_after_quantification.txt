@@ -1,0 +1,18 @@
+Measure Twice: Before and After Quantification
+Generated: 2026-05-09
+
+Metric | Before (Legacy Python) | After (Certified Rust) | Delta
+---|---:|---:|---:
+Primary LOC | 9817 | 5004 | -49.03%
+LOC incl. tests | 9817 | 5739 | -41.54%
+Primary module/file count | 78 | 28 | -64.10%
+Traceable requirement IDs | 0 (pre-causation) | 22/22 | +100% coverage
+P1 requirement coverage | N/A | 5/5 | complete
+Quality gates passed | N/A | 6/6 | complete
+Test pass count | N/A | 87/87 | complete
+clippy warnings (-D warnings) | N/A | 0 | complete
+
+Notes:
+- "Before" values are from Step 1 baseline metrics.
+- "After" values are from Step 8 certified build/test outputs.
+- Final binary size (release): 10198040 bytes (9.8M).

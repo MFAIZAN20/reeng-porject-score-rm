@@ -1,0 +1,28 @@
+REFACTORING PLAN FOR: parse.py
+----------------------------------------
+The following lines contain Deep Nesting (12+ spaces).
+Action Required: Apply 'Guard Clauses' or Extract Methods.
+
+ - Line 52
+ - Line 87
+ - Line 91
+ - Line 94
+ - Line 140
+ - Line 144
+ - Line 146
+ - Line 148
+ - Line 168
+ - Line 170
+ - Line 144
+ - Line 184
+ - Line 49
+ - Line 52
+ - Line 61
+ - Line 72
+ - Line 81
+ - Line 87
+ - Line 113
+ - Line 134
+ - Line 139
+ - Line 164
+ - Line 168

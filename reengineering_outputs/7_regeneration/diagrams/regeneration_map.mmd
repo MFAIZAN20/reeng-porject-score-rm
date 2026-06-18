@@ -1,0 +1,69 @@
+flowchart LR
+  ROOT[SCORE/RM Step 7 Regeneration]
+
+  ROOT --> CORE[CORE_RUNTIME]
+  CORE --> CR01[CAUS-CORERUNTIM-01]
+  CORE --> CR02[CAUS-CORERUNTIM-02 P1]
+  CORE --> CR03[CAUS-CORERUNTIM-03]
+  CORE --> CR04[CAUS-CORERUNTIM-04]
+  CORE --> CR05[CAUS-CORERUNTIM-05]
+  CR01 --> M_MAIN[src/main.rs]
+  CR01 --> M_REQ[src/request.rs]
+  CR02 --> M_MAIN
+  CR03 --> M_REQ
+  CR04 --> M_CFG[src/config.rs]
+  CR04 --> M_UTIL[src/utils.rs]
+  CR05 --> M_RESP[src/response.rs]
+
+  ROOT --> OUT[OUTPUT]
+  OUT --> O11[CAUS-OUTPUT-11]
+  OUT --> O12[CAUS-OUTPUT-12 P1]
+  OUT --> O13[CAUS-OUTPUT-13]
+  OUT --> O15[CAUS-OUTPUT-15]
+  O11 --> M_OUT[src/output.rs]
+  O11 --> M_FMT[src/format/mod.rs]
+  O12 --> M_JSON[src/format/json.rs]
+  O12 --> M_HDR[src/format/headers.rs]
+  O13 --> M_DWN[src/download.rs]
+  O15 --> M_XML[src/format/xml.rs]
+  O15 --> M_HTML[src/format/html.rs]
+
+  ROOT --> CLI[CLI]
+  CLI --> C21[CAUS-CLI-21]
+  CLI --> C22[CAUS-CLI-22 P1]
+  CLI --> C25[CAUS-CLI-25]
+  C21 --> M_CLI[src/cli.rs]
+  C21 --> M_ITEMS[src/items.rs]
+  C22 --> M_CLI
+  C25 --> M_ITEMS
+
+  ROOT --> PM[PLUGIN_MGMT]
+  PM --> P31[CAUS-PLUGINMGMT-31]
+  PM --> P32[CAUS-PLUGINMGMT-32]
+  PM --> P33[CAUS-PLUGINMGMT-33 P1]
+  PM --> P35[CAUS-PLUGINMGMT-35]
+  P31 --> M_AUTHMOD[src/auth/mod.rs]
+  P31 --> M_PMOD[src/plugins/mod.rs]
+  P32 --> M_PMOD
+  P33 --> M_PMAN[src/plugins/manager.rs]
+  P33 --> M_AUTHD[src/auth/digest.rs]
+  P35 --> M_PMAN
+
+  ROOT --> SA[SESSION_AUTH]
+  SA --> S41[CAUS-SESSIONAUT-41]
+  SA --> S42[CAUS-SESSIONAUT-42 P1]
+  SA --> S45[CAUS-SESSIONAUT-45]
+  S41 --> M_SES[src/sessions.rs]
+  S41 --> M_AB[src/auth/basic.rs]
+  S41 --> M_BE[src/auth/bearer.rs]
+  S42 --> M_AD[src/auth/digest.rs]
+  S42 --> M_SES
+  S45 --> M_SES
+
+  ROOT --> INT[INTERNAL]
+  INT --> I51[CAUS-INTERNAL-51]
+  INT --> I52[CAUS-INTERNAL-52]
+  INT --> I55[CAUS-INTERNAL-55]
+  I51 --> M_EX[src/exceptions.rs]
+  I52 --> M_MAIN
+  I55 --> M_EX

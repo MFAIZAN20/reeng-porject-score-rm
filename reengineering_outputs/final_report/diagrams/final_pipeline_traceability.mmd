@@ -1,0 +1,28 @@
+flowchart LR
+  S1[Step 1 Encapsulation]
+  S2[Step 2 Transformation]
+  S3[Step 3 Normalization]
+  S4[Step 4 Interpretation]
+  S5[Step 5 Abstraction]
+  S6[Step 6 Causation]
+  S7[Step 7 Regeneration]
+  S8[Step 8 Certification]
+  FR[Final Report]
+
+  S1 --> S2 --> S3 --> S4 --> S5 --> S6 --> S7 --> S8 --> FR
+
+  S6 --> RQ[22 Requirements\n155 Trace Links]
+  RQ --> S7
+
+  S7 --> C1[Regenerated Rust Code]
+  C1 --> G1[cargo fmt]
+  G1 --> G2[cargo clippy -D warnings]
+  G2 --> G3[cargo test --all\n87/87]
+  G3 --> G4[cargo build --release]
+  G4 --> CERT[CERTIFIED]
+  CERT --> FR
+
+  FR --> OUT1[metrics.txt]
+  FR --> OUT2[documentation.txt]
+  FR --> OUT3[final_report.md]
+  FR --> OUT4[traceability_matrix.txt]

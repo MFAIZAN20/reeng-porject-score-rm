@@ -1,0 +1,30 @@
+REFACTORING PLAN FOR: context.py
+----------------------------------------
+The following lines contain Deep Nesting (12+ spaces).
+Action Required: Apply 'Guard Clauses' or Extract Methods.
+
+ - Line 75
+ - Line 78
+ - Line 112
+ - Line 115
+ - Line 130
+ - Line 131
+ - Line 144
+ - Line 145
+ - Line 147
+ - Line 202
+ - Line 11
+ - Line 75
+ - Line 145
+ - Line 162
+ - Line 74
+ - Line 107
+ - Line 110
+ - Line 112
+ - Line 115
+ - Line 131
+ - Line 142
+ - Line 144
+ - Line 153
+ - Line 171
+ - Line 185

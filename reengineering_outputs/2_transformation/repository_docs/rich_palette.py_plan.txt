@@ -1,0 +1,9 @@
+REFACTORING PLAN FOR: rich_palette.py
+----------------------------------------
+The following lines contain Deep Nesting (12+ spaces).
+Action Required: Apply 'Guard Clauses' or Extract Methods.
+
+ - Line 60
+ - Line 49
+ - Line 33
+ - Line 60

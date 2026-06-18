@@ -1,0 +1,10 @@
+REFACTORING PLAN FOR: update_warnings.py
+----------------------------------------
+The following lines contain Deep Nesting (12+ spaces).
+Action Required: Apply 'Guard Clauses' or Extract Methods.
+
+ - Line 33
+ - Line 72
+ - Line 121
+ - Line 126
+ - Line 164

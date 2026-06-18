@@ -1,0 +1,32 @@
+REFACTORING PLAN FOR: downloads.py
+----------------------------------------
+The following lines contain Deep Nesting (12+ spaces).
+Action Required: Apply 'Guard Clauses' or Extract Methods.
+
+ - Line 196
+ - Line 233
+ - Line 239
+ - Line 241
+ - Line 244
+ - Line 334
+ - Line 338
+ - Line 221
+ - Line 241
+ - Line 57
+ - Line 102
+ - Line 111
+ - Line 117
+ - Line 120
+ - Line 130
+ - Line 157
+ - Line 194
+ - Line 196
+ - Line 226
+ - Line 233
+ - Line 295
+ - Line 298
+ - Line 333
+ - Line 334
+ - Line 360
+ - Line 372
+ - Line 376

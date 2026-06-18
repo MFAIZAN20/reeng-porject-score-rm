@@ -1,0 +1,74 @@
+========== FINAL REPORT METRICATION OUTPUT (SCORE/RM) ==========
+Generated: 2026-05-09
+
+End-to-End Scope:
+- Baseline codebase analyzed (Step 1): httpie/**/*.py
+- Baseline size: 78 Python files, 9817 LOC
+- Final certified implementation: 7_regeneration/code/httpie-rust
+
+Stage Timeline Metrics:
+1) Encapsulation
+- Coupling: 106 (baseline)
+- Cohesion: 0.483 (baseline)
+- Global state access: 150 (baseline)
+- Lack of encapsulation score: 46.41 (baseline)
+- Estimated post-encapsulation score: 15.38
+
+2) Transformation
+- Control-flow sample LOC analyzed: 700
+- Cyclomatic complexity (sample): 541
+- IF statements (sample): 499
+- Loops (sample): 41
+- GOTO statements: 0
+
+3) Normalization
+- Hotspot files normalized: 51
+- LOC in normalization scope: 7494
+- Changed lines from normalization formatting rules: 0
+
+4) Interpretation
+- Functions analyzed: 439
+- Pure candidates: 273
+- Global-state dependent: 72
+- Object-state mutating: 54
+- IO/side-effecting: 40
+
+5) Abstraction
+- Abstraction units: 51
+- Domains: 6
+- Stateless utilities: 6
+- Stateful services: 14
+- Side-effect adapters: 8
+- Hybrid services: 23
+
+6) Causation
+- Requirements generated: 22
+- Trace links: 155
+- Priority split: P1=5, P2=17, P3=0
+- Unit coverage: 100%
+
+7) Regeneration
+- Canonical regenerated code: 7_regeneration/code/httpie-rust
+- Note: initial Step-7 metrics snapshot was superseded by final release hardening before certification.
+
+8) Certification (authoritative final metrics)
+- Formatting gate: PASS
+- Static analysis gate: PASS (clippy -D warnings = 0)
+- Build gate: PASS (release)
+- Test gate: PASS (87/87)
+- Traceability gate: PASS (22/22 IDs)
+- P1 coverage gate: PASS (5/5)
+- Rust LOC (src): 5004
+- Rust LOC (src + tests): 5739
+- Rust modules (src): 28
+- Rust modules (src + tests): 35
+- Release binary size: 10198040 bytes (9.8M)
+
+Before/After Quantification:
+- LOC reduction (9817 Python -> 5004 Rust src): 49.03%
+- LOC reduction (9817 Python -> 5739 Rust src+tests): 41.54%
+- File/module reduction (78 Python files -> 28 Rust src modules): 64.10%
+- Requirement traceability retained: 100% (22/22)
+
+Final Decision:
+- SCORE/RM pipeline result: CERTIFIED

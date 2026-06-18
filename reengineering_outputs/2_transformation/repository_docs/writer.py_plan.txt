@@ -1,0 +1,20 @@
+REFACTORING PLAN FOR: writer.py
+----------------------------------------
+The following lines contain Deep Nesting (12+ spaces).
+Action Required: Apply 'Guard Clauses' or Extract Methods.
+
+ - Line 177
+ - Line 200
+ - Line 49
+ - Line 146
+ - Line 48
+ - Line 67
+ - Line 49
+ - Line 54
+ - Line 75
+ - Line 92
+ - Line 96
+ - Line 168
+ - Line 177
+ - Line 186
+ - Line 191

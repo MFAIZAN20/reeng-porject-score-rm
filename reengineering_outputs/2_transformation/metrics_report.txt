@@ -1,0 +1,11 @@
+========================================
+METRICATION REPORT (Before Transformation)
+========================================
+Total Lines of Code (LOC): 700
+GOTO Statements: 0
+IF Statements: 499
+Loops (For/While): 41
+----------------------------------------
+Cyclomatic Complexity: 541
+Spaghetti Score (GOTO density): 0.0000
+========================================

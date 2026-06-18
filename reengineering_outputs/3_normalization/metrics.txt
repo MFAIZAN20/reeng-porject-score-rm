@@ -1,0 +1,73 @@
+========== NORMALIZATION METRICATION OUTPUT (SCORE/RM) ==========
+Generated: 2026-05-09
+
+Stage Chaining:
+- Input stage artifact: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/2_transformation/transformed_code/ff_code_manifest.json
+- Output stage directory: /home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/3_normalization
+
+Scope:
+- Files selected from transformation hotspots: 51
+- Total hotspot references carried into normalization: 510
+- Files changed by normalization: 0
+- Missing files referenced by stage-2 report: 0
+
+Before/After:
+- LOC: 7494 -> 7494
+- Leading-tab lines: 0 -> 0
+- Trailing-whitespace lines: 0 -> 0
+- Extra blank lines (>2-run): 0 -> 0
+- Total changed lines in normalized copies: 0
+
+Per-file snapshot:
+file | hotspots | loc_before | loc_after | tabs_before | tabs_after | trail_before | trail_after | blank_before | blank_after | changed_lines
+./httpie/cli/argparser.py | 85 | 520 | 520 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/core.py | 36 | 262 | 262 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/manager/tasks/plugins.py | 28 | 202 | 202 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/downloads.py | 23 | 303 | 303 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/output/streams.py | 23 | 200 | 200 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/cli/argtypes.py | 21 | 202 | 202 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/cli/nested_json/parse.py | 19 | 169 | 169 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/context.py | 19 | 182 | 182 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/client.py | 18 | 340 | 340 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/cli/options.py | 17 | 197 | 197 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/sessions.py | 17 | 257 | 257 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/output/formatters/colors.py | 16 | 335 | 335 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/models.py | 15 | 187 | 187 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/output/ui/rich_help.py | 13 | 192 | 192 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/output/writer.py | 13 | 184 | 184 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/cli/nested_json/interpret.py | 12 | 112 | 112 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/utils.py | 12 | 239 | 239 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/cli/requestitems.py | 10 | 186 | 186 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/uploads.py | 10 | 223 | 223 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/config.py | 7 | 130 | 130 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/output/processing.py | 7 | 43 | 43 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/cli/dicts.py | 6 | 67 | 67 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/compat.py | 6 | 90 | 90 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/legacy/v3_1_0_session_cookie_format.py | 6 | 76 | 76 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/cli/definition.py | 5 | 807 | 807 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/internal/update_warnings.py | 5 | 127 | 127 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/plugins/manager.py | 5 | 96 | 96 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/internal/daemons.py | 4 | 96 | 96 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/manager/__main__.py | 4 | 45 | 45 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/output/formatters/json.py | 4 | 29 | 29 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/output/formatters/xml.py | 4 | 59 | 59 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/output/ui/palette.py | 4 | 240 | 240 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/output/ui/rich_progress.py | 4 | 113 | 113 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/cli/nested_json/tokens.py | 3 | 64 | 64 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/cli/utils.py | 3 | 66 | 66 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/legacy/v3_2_0_session_header_format.py | 3 | 52 | 52 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/manager/compat.py | 3 | 53 | 53 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/output/ui/rich_palette.py | 3 | 58 | 58 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/output/lexers/metadata.py | 2 | 50 | 50 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/output/models.py | 2 | 34 | 34 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/output/utils.py | 2 | 28 | 28 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/ssl_.py | 2 | 87 | 87 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/__main__.py | 1 | 13 | 13 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/cli/nested_json/errors.py | 1 | 23 | 23 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/cookies.py | 1 | 18 | 18 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/encoding.py | 1 | 36 | 36 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/manager/cli.py | 1 | 158 | 158 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/manager/tasks/sessions.py | 1 | 68 | 68 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/output/ui/man_pages.py | 1 | 38 | 38 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/output/ui/rich_utils.py | 1 | 25 | 25 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+./httpie/plugins/base.py | 1 | 113 | 113 | 0 | 0 | 0 | 0 | 0 | 0 | 0

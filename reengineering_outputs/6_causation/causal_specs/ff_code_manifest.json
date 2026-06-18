@@ -1,0 +1,585 @@
+{
+  "model": "SCORE/RM",
+  "stage": "6_causation",
+  "generated_on": "2026-05-09",
+  "code_representation": "causal_requirements_manifest",
+  "note": "FF handoff is represented as requirement/spec causation units with traceability to abstraction units; this is the regeneration-ready input.",
+  "input_artifacts": {
+    "code": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/5_abstraction/abstracted_code/ff_code_manifest.json",
+    "metrics": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/5_abstraction/metrics.txt",
+    "documentation": "/home/faizan/Documents/Semester_8/Software_reengineering/Project/reengineering-project/reengineering_outputs/5_abstraction/documentation.txt"
+  },
+  "summary": {
+    "domains": 6,
+    "units": 51,
+    "requirements": 22,
+    "trace_links": 155,
+    "unit_coverage_percent": 100.0,
+    "priority_counts": {
+      "P1": 5,
+      "P2": 17,
+      "P3": 0
+    }
+  },
+  "domain_order_by_risk": [
+    "CORE_RUNTIME",
+    "OUTPUT",
+    "CLI",
+    "PLUGIN_MGMT",
+    "SESSION_AUTH",
+    "INTERNAL"
+  ],
+  "requirements": [
+    {
+      "id": "CAUS-CORERUNTIM-01",
+      "domain": "CORE_RUNTIME",
+      "title": "CORE_RUNTIME Boundary Contract",
+      "cause": "Behavioral coupling across domain operations",
+      "intent": "Stabilize unit interactions with explicit interface contracts",
+      "specification": "All CORE_RUNTIME units must expose explicit request/response contracts for public operations and avoid implicit data mutation across unit boundaries.",
+      "acceptance_criteria": [
+        "Every unit lists public operations and their input/output schema.",
+        "Cross-unit calls reference contract names rather than internal symbols.",
+        "No undocumented mutable data passed across domain unit boundaries."
+      ],
+      "source_units": [
+        "HttpieClient",
+        "HttpieCompat",
+        "HttpieConfig",
+        "HttpieContext",
+        "HttpieCore",
+        "HttpieDownloads",
+        "HttpieEncoding",
+        "HttpieMain",
+        "HttpieModels",
+        "HttpieUploads",
+        "HttpieUtils"
+      ],
+      "priority": "P2",
+      "severity": 7,
+      "ff_input_for_next_stage": "CAUS-CORERUNTIM-01"
+    },
+    {
+      "id": "CAUS-CORERUNTIM-02",
+      "domain": "CORE_RUNTIME",
+      "title": "CORE_RUNTIME State Isolation",
+      "cause": "State mutation pressure observed in interpreted functions",
+      "intent": "Reduce causal defects from hidden shared state",
+      "specification": "Stateful behaviors must be isolated behind dedicated services with controlled lifecycle; state reads/writes should be explicit and testable.",
+      "acceptance_criteria": [
+        "Each stateful unit declares owned state and mutation points.",
+        "State mutation paths are covered by deterministic tests.",
+        "No state access through global variables without wrappers."
+      ],
+      "source_units": [
+        "HttpieCompat",
+        "HttpieConfig",
+        "HttpieContext",
+        "HttpieDownloads",
+        "HttpieEncoding",
+        "HttpieModels",
+        "HttpieUploads",
+        "HttpieUtils"
+      ],
+      "priority": "P1",
+      "severity": 8,
+      "ff_input_for_next_stage": "CAUS-CORERUNTIM-02"
+    },
+    {
+      "id": "CAUS-CORERUNTIM-03",
+      "domain": "CORE_RUNTIME",
+      "title": "CORE_RUNTIME Side-Effect Containment",
+      "cause": "IO and integration effects are entangled with domain logic",
+      "intent": "Separate deterministic logic from external side effects",
+      "specification": "Side-effect adapters must be isolated from core computation; domain logic should call adapter interfaces instead of direct IO/network APIs.",
+      "acceptance_criteria": [
+        "Adapter interfaces are defined and documented.",
+        "Core logic can execute with mocked adapters.",
+        "External calls include error mapping to domain error model."
+      ],
+      "source_units": [
+        "HttpieClient",
+        "HttpieCore"
+      ],
+      "priority": "P2",
+      "severity": 7,
+      "ff_input_for_next_stage": "CAUS-CORERUNTIM-03"
+    },
+    {
+      "id": "CAUS-CORERUNTIM-04",
+      "domain": "CORE_RUNTIME",
+      "title": "CORE_RUNTIME Dependency Rationalization",
+      "cause": "High dependency density increases causal fragility",
+      "intent": "Minimize unnecessary coupling and improve replaceability",
+      "specification": "Reduce direct dependency fan-out by introducing composition boundaries and shared provider modules where appropriate.",
+      "acceptance_criteria": [
+        "Dependency inventory exists for each heavy unit.",
+        "At least one intermediate composition boundary is introduced per heavy unit.",
+        "Removed dependencies are documented with replacement path."
+      ],
+      "source_units": [
+        "HttpieClient",
+        "HttpieCompat",
+        "HttpieContext",
+        "HttpieCore",
+        "HttpieDownloads",
+        "HttpieModels",
+        "HttpieUploads",
+        "HttpieUtils"
+      ],
+      "priority": "P2",
+      "severity": 6,
+      "ff_input_for_next_stage": "CAUS-CORERUNTIM-04"
+    },
+    {
+      "id": "CAUS-CORERUNTIM-05",
+      "domain": "CORE_RUNTIME",
+      "title": "CORE_RUNTIME Verification Readiness",
+      "cause": "Need forward traceability to regeneration/certification",
+      "intent": "Ensure each domain can be regenerated and certified deterministically",
+      "specification": "Each domain unit shall provide requirement-to-operation trace links and objective test criteria to support regeneration outputs and certification evidence.",
+      "acceptance_criteria": [
+        "Every unit has mapped requirements and measurable assertions.",
+        "Trace links from requirement IDs to operations are complete.",
+        "Certification evidence bundle format is defined per domain."
+      ],
+      "source_units": [
+        "HttpieClient",
+        "HttpieCompat",
+        "HttpieConfig",
+        "HttpieContext",
+        "HttpieCore",
+        "HttpieDownloads",
+        "HttpieEncoding",
+        "HttpieMain",
+        "HttpieModels",
+        "HttpieUploads",
+        "HttpieUtils"
+      ],
+      "priority": "P2",
+      "severity": 7,
+      "ff_input_for_next_stage": "CAUS-CORERUNTIM-05"
+    },
+    {
+      "id": "CAUS-OUTPUT-11",
+      "domain": "OUTPUT",
+      "title": "OUTPUT Boundary Contract",
+      "cause": "Behavioral coupling across domain operations",
+      "intent": "Stabilize unit interactions with explicit interface contracts",
+      "specification": "All OUTPUT units must expose explicit request/response contracts for public operations and avoid implicit data mutation across unit boundaries.",
+      "acceptance_criteria": [
+        "Every unit lists public operations and their input/output schema.",
+        "Cross-unit calls reference contract names rather than internal symbols.",
+        "No undocumented mutable data passed across domain unit boundaries."
+      ],
+      "source_units": [
+        "FormattersColors",
+        "FormattersJson",
+        "FormattersXml",
+        "LexersMetadata",
+        "OutputModels",
+        "OutputProcessing",
+        "OutputStreams",
+        "OutputUtils",
+        "OutputWriter",
+        "UiManPages",
+        "UiPalette",
+        "UiRichHelp",
+        "UiRichPalette",
+        "UiRichProgress",
+        "UiRichUtils"
+      ],
+      "priority": "P2",
+      "severity": 7,
+      "ff_input_for_next_stage": "CAUS-OUTPUT-11"
+    },
+    {
+      "id": "CAUS-OUTPUT-12",
+      "domain": "OUTPUT",
+      "title": "OUTPUT State Isolation",
+      "cause": "State mutation pressure observed in interpreted functions",
+      "intent": "Reduce causal defects from hidden shared state",
+      "specification": "Stateful behaviors must be isolated behind dedicated services with controlled lifecycle; state reads/writes should be explicit and testable.",
+      "acceptance_criteria": [
+        "Each stateful unit declares owned state and mutation points.",
+        "State mutation paths are covered by deterministic tests.",
+        "No state access through global variables without wrappers."
+      ],
+      "source_units": [
+        "FormattersColors",
+        "FormattersJson",
+        "FormattersXml",
+        "LexersMetadata",
+        "OutputProcessing",
+        "OutputStreams",
+        "UiManPages",
+        "UiPalette",
+        "UiRichHelp",
+        "UiRichPalette",
+        "UiRichProgress"
+      ],
+      "priority": "P1",
+      "severity": 8,
+      "ff_input_for_next_stage": "CAUS-OUTPUT-12"
+    },
+    {
+      "id": "CAUS-OUTPUT-13",
+      "domain": "OUTPUT",
+      "title": "OUTPUT Side-Effect Containment",
+      "cause": "IO and integration effects are entangled with domain logic",
+      "intent": "Separate deterministic logic from external side effects",
+      "specification": "Side-effect adapters must be isolated from core computation; domain logic should call adapter interfaces instead of direct IO/network APIs.",
+      "acceptance_criteria": [
+        "Adapter interfaces are defined and documented.",
+        "Core logic can execute with mocked adapters.",
+        "External calls include error mapping to domain error model."
+      ],
+      "source_units": [
+        "OutputWriter",
+        "UiRichUtils"
+      ],
+      "priority": "P2",
+      "severity": 7,
+      "ff_input_for_next_stage": "CAUS-OUTPUT-13"
+    },
+    {
+      "id": "CAUS-OUTPUT-15",
+      "domain": "OUTPUT",
+      "title": "OUTPUT Verification Readiness",
+      "cause": "Need forward traceability to regeneration/certification",
+      "intent": "Ensure each domain can be regenerated and certified deterministically",
+      "specification": "Each domain unit shall provide requirement-to-operation trace links and objective test criteria to support regeneration outputs and certification evidence.",
+      "acceptance_criteria": [
+        "Every unit has mapped requirements and measurable assertions.",
+        "Trace links from requirement IDs to operations are complete.",
+        "Certification evidence bundle format is defined per domain."
+      ],
+      "source_units": [
+        "FormattersColors",
+        "FormattersJson",
+        "FormattersXml",
+        "LexersMetadata",
+        "OutputModels",
+        "OutputProcessing",
+        "OutputStreams",
+        "OutputUtils",
+        "OutputWriter",
+        "UiManPages",
+        "UiPalette",
+        "UiRichHelp",
+        "UiRichPalette",
+        "UiRichProgress",
+        "UiRichUtils"
+      ],
+      "priority": "P2",
+      "severity": 7,
+      "ff_input_for_next_stage": "CAUS-OUTPUT-15"
+    },
+    {
+      "id": "CAUS-CLI-21",
+      "domain": "CLI",
+      "title": "CLI Boundary Contract",
+      "cause": "Behavioral coupling across domain operations",
+      "intent": "Stabilize unit interactions with explicit interface contracts",
+      "specification": "All CLI units must expose explicit request/response contracts for public operations and avoid implicit data mutation across unit boundaries.",
+      "acceptance_criteria": [
+        "Every unit lists public operations and their input/output schema.",
+        "Cross-unit calls reference contract names rather than internal symbols.",
+        "No undocumented mutable data passed across domain unit boundaries."
+      ],
+      "source_units": [
+        "CliArgparser",
+        "CliArgtypes",
+        "CliDefinition",
+        "CliDicts",
+        "CliOptions",
+        "CliRequestitems",
+        "CliUtils",
+        "NestedJsonErrors",
+        "NestedJsonInterpret",
+        "NestedJsonParse",
+        "NestedJsonTokens"
+      ],
+      "priority": "P2",
+      "severity": 7,
+      "ff_input_for_next_stage": "CAUS-CLI-21"
+    },
+    {
+      "id": "CAUS-CLI-22",
+      "domain": "CLI",
+      "title": "CLI State Isolation",
+      "cause": "State mutation pressure observed in interpreted functions",
+      "intent": "Reduce causal defects from hidden shared state",
+      "specification": "Stateful behaviors must be isolated behind dedicated services with controlled lifecycle; state reads/writes should be explicit and testable.",
+      "acceptance_criteria": [
+        "Each stateful unit declares owned state and mutation points.",
+        "State mutation paths are covered by deterministic tests.",
+        "No state access through global variables without wrappers."
+      ],
+      "source_units": [
+        "CliArgparser",
+        "CliArgtypes",
+        "CliOptions",
+        "CliRequestitems",
+        "CliUtils",
+        "NestedJsonErrors",
+        "NestedJsonInterpret",
+        "NestedJsonTokens"
+      ],
+      "priority": "P1",
+      "severity": 8,
+      "ff_input_for_next_stage": "CAUS-CLI-22"
+    },
+    {
+      "id": "CAUS-CLI-25",
+      "domain": "CLI",
+      "title": "CLI Verification Readiness",
+      "cause": "Need forward traceability to regeneration/certification",
+      "intent": "Ensure each domain can be regenerated and certified deterministically",
+      "specification": "Each domain unit shall provide requirement-to-operation trace links and objective test criteria to support regeneration outputs and certification evidence.",
+      "acceptance_criteria": [
+        "Every unit has mapped requirements and measurable assertions.",
+        "Trace links from requirement IDs to operations are complete.",
+        "Certification evidence bundle format is defined per domain."
+      ],
+      "source_units": [
+        "CliArgparser",
+        "CliArgtypes",
+        "CliDefinition",
+        "CliDicts",
+        "CliOptions",
+        "CliRequestitems",
+        "CliUtils",
+        "NestedJsonErrors",
+        "NestedJsonInterpret",
+        "NestedJsonParse",
+        "NestedJsonTokens"
+      ],
+      "priority": "P2",
+      "severity": 7,
+      "ff_input_for_next_stage": "CAUS-CLI-25"
+    },
+    {
+      "id": "CAUS-PLUGINMGMT-31",
+      "domain": "PLUGIN_MGMT",
+      "title": "PLUGIN_MGMT Boundary Contract",
+      "cause": "Behavioral coupling across domain operations",
+      "intent": "Stabilize unit interactions with explicit interface contracts",
+      "specification": "All PLUGIN_MGMT units must expose explicit request/response contracts for public operations and avoid implicit data mutation across unit boundaries.",
+      "acceptance_criteria": [
+        "Every unit lists public operations and their input/output schema.",
+        "Cross-unit calls reference contract names rather than internal symbols.",
+        "No undocumented mutable data passed across domain unit boundaries."
+      ],
+      "source_units": [
+        "ManagerCli",
+        "ManagerCompat",
+        "ManagerMain",
+        "PluginsBase",
+        "PluginsManager",
+        "TasksPlugins",
+        "TasksSessions"
+      ],
+      "priority": "P2",
+      "severity": 5,
+      "ff_input_for_next_stage": "CAUS-PLUGINMGMT-31"
+    },
+    {
+      "id": "CAUS-PLUGINMGMT-32",
+      "domain": "PLUGIN_MGMT",
+      "title": "PLUGIN_MGMT State Isolation",
+      "cause": "State mutation pressure observed in interpreted functions",
+      "intent": "Reduce causal defects from hidden shared state",
+      "specification": "Stateful behaviors must be isolated behind dedicated services with controlled lifecycle; state reads/writes should be explicit and testable.",
+      "acceptance_criteria": [
+        "Each stateful unit declares owned state and mutation points.",
+        "State mutation paths are covered by deterministic tests.",
+        "No state access through global variables without wrappers."
+      ],
+      "source_units": [
+        "ManagerCli",
+        "PluginsBase",
+        "TasksSessions"
+      ],
+      "priority": "P2",
+      "severity": 6,
+      "ff_input_for_next_stage": "CAUS-PLUGINMGMT-32"
+    },
+    {
+      "id": "CAUS-PLUGINMGMT-33",
+      "domain": "PLUGIN_MGMT",
+      "title": "PLUGIN_MGMT Side-Effect Containment",
+      "cause": "IO and integration effects are entangled with domain logic",
+      "intent": "Separate deterministic logic from external side effects",
+      "specification": "Side-effect adapters must be isolated from core computation; domain logic should call adapter interfaces instead of direct IO/network APIs.",
+      "acceptance_criteria": [
+        "Adapter interfaces are defined and documented.",
+        "Core logic can execute with mocked adapters.",
+        "External calls include error mapping to domain error model."
+      ],
+      "source_units": [
+        "ManagerCompat",
+        "ManagerMain",
+        "PluginsManager",
+        "TasksPlugins"
+      ],
+      "priority": "P1",
+      "severity": 9,
+      "ff_input_for_next_stage": "CAUS-PLUGINMGMT-33"
+    },
+    {
+      "id": "CAUS-PLUGINMGMT-35",
+      "domain": "PLUGIN_MGMT",
+      "title": "PLUGIN_MGMT Verification Readiness",
+      "cause": "Need forward traceability to regeneration/certification",
+      "intent": "Ensure each domain can be regenerated and certified deterministically",
+      "specification": "Each domain unit shall provide requirement-to-operation trace links and objective test criteria to support regeneration outputs and certification evidence.",
+      "acceptance_criteria": [
+        "Every unit has mapped requirements and measurable assertions.",
+        "Trace links from requirement IDs to operations are complete.",
+        "Certification evidence bundle format is defined per domain."
+      ],
+      "source_units": [
+        "ManagerCli",
+        "ManagerCompat",
+        "ManagerMain",
+        "PluginsBase",
+        "PluginsManager",
+        "TasksPlugins",
+        "TasksSessions"
+      ],
+      "priority": "P2",
+      "severity": 5,
+      "ff_input_for_next_stage": "CAUS-PLUGINMGMT-35"
+    },
+    {
+      "id": "CAUS-SESSIONAUT-41",
+      "domain": "SESSION_AUTH",
+      "title": "SESSION_AUTH Boundary Contract",
+      "cause": "Behavioral coupling across domain operations",
+      "intent": "Stabilize unit interactions with explicit interface contracts",
+      "specification": "All SESSION_AUTH units must expose explicit request/response contracts for public operations and avoid implicit data mutation across unit boundaries.",
+      "acceptance_criteria": [
+        "Every unit lists public operations and their input/output schema.",
+        "Cross-unit calls reference contract names rather than internal symbols.",
+        "No undocumented mutable data passed across domain unit boundaries."
+      ],
+      "source_units": [
+        "HttpieCookies",
+        "HttpieSessions",
+        "HttpieSsl",
+        "LegacyV310SessionCookieFormat",
+        "LegacyV320SessionHeaderFormat"
+      ],
+      "priority": "P2",
+      "severity": 5,
+      "ff_input_for_next_stage": "CAUS-SESSIONAUT-41"
+    },
+    {
+      "id": "CAUS-SESSIONAUT-42",
+      "domain": "SESSION_AUTH",
+      "title": "SESSION_AUTH State Isolation",
+      "cause": "State mutation pressure observed in interpreted functions",
+      "intent": "Reduce causal defects from hidden shared state",
+      "specification": "Stateful behaviors must be isolated behind dedicated services with controlled lifecycle; state reads/writes should be explicit and testable.",
+      "acceptance_criteria": [
+        "Each stateful unit declares owned state and mutation points.",
+        "State mutation paths are covered by deterministic tests.",
+        "No state access through global variables without wrappers."
+      ],
+      "source_units": [
+        "HttpieCookies",
+        "HttpieSessions",
+        "HttpieSsl",
+        "LegacyV310SessionCookieFormat",
+        "LegacyV320SessionHeaderFormat"
+      ],
+      "priority": "P1",
+      "severity": 8,
+      "ff_input_for_next_stage": "CAUS-SESSIONAUT-42"
+    },
+    {
+      "id": "CAUS-SESSIONAUT-45",
+      "domain": "SESSION_AUTH",
+      "title": "SESSION_AUTH Verification Readiness",
+      "cause": "Need forward traceability to regeneration/certification",
+      "intent": "Ensure each domain can be regenerated and certified deterministically",
+      "specification": "Each domain unit shall provide requirement-to-operation trace links and objective test criteria to support regeneration outputs and certification evidence.",
+      "acceptance_criteria": [
+        "Every unit has mapped requirements and measurable assertions.",
+        "Trace links from requirement IDs to operations are complete.",
+        "Certification evidence bundle format is defined per domain."
+      ],
+      "source_units": [
+        "HttpieCookies",
+        "HttpieSessions",
+        "HttpieSsl",
+        "LegacyV310SessionCookieFormat",
+        "LegacyV320SessionHeaderFormat"
+      ],
+      "priority": "P2",
+      "severity": 5,
+      "ff_input_for_next_stage": "CAUS-SESSIONAUT-45"
+    },
+    {
+      "id": "CAUS-INTERNAL-51",
+      "domain": "INTERNAL",
+      "title": "INTERNAL Boundary Contract",
+      "cause": "Behavioral coupling across domain operations",
+      "intent": "Stabilize unit interactions with explicit interface contracts",
+      "specification": "All INTERNAL units must expose explicit request/response contracts for public operations and avoid implicit data mutation across unit boundaries.",
+      "acceptance_criteria": [
+        "Every unit lists public operations and their input/output schema.",
+        "Cross-unit calls reference contract names rather than internal symbols.",
+        "No undocumented mutable data passed across domain unit boundaries."
+      ],
+      "source_units": [
+        "InternalDaemons",
+        "InternalUpdateWarnings"
+      ],
+      "priority": "P2",
+      "severity": 5,
+      "ff_input_for_next_stage": "CAUS-INTERNAL-51"
+    },
+    {
+      "id": "CAUS-INTERNAL-52",
+      "domain": "INTERNAL",
+      "title": "INTERNAL State Isolation",
+      "cause": "State mutation pressure observed in interpreted functions",
+      "intent": "Reduce causal defects from hidden shared state",
+      "specification": "Stateful behaviors must be isolated behind dedicated services with controlled lifecycle; state reads/writes should be explicit and testable.",
+      "acceptance_criteria": [
+        "Each stateful unit declares owned state and mutation points.",
+        "State mutation paths are covered by deterministic tests.",
+        "No state access through global variables without wrappers."
+      ],
+      "source_units": [
+        "InternalDaemons",
+        "InternalUpdateWarnings"
+      ],
+      "priority": "P2",
+      "severity": 6,
+      "ff_input_for_next_stage": "CAUS-INTERNAL-52"
+    },
+    {
+      "id": "CAUS-INTERNAL-55",
+      "domain": "INTERNAL",
+      "title": "INTERNAL Verification Readiness",
+      "cause": "Need forward traceability to regeneration/certification",
+      "intent": "Ensure each domain can be regenerated and certified deterministically",
+      "specification": "Each domain unit shall provide requirement-to-operation trace links and objective test criteria to support regeneration outputs and certification evidence.",
+      "acceptance_criteria": [
+        "Every unit has mapped requirements and measurable assertions.",
+        "Trace links from requirement IDs to operations are complete.",
+        "Certification evidence bundle format is defined per domain."
+      ],
+      "source_units": [
+        "InternalDaemons",
+        "InternalUpdateWarnings"
+      ],
+      "priority": "P2",
+      "severity": 5,
+      "ff_input_for_next_stage": "CAUS-INTERNAL-55"
+    }
+  ]
+}

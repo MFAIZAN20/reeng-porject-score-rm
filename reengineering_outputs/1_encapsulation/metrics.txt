@@ -1,0 +1,68 @@
+========== ENCAPSULATION METRICATION OUTPUT (SCORE/RM) ==========
+Scope: httpie/**/*.py only
+Generated: 2026-05-09
+Method: Static AST metrics + architecture-boundary estimation
+
+## Metric Definitions (formulas)
+- Coupling Count = cross-slice internal import edges.
+- Cohesion Score = intra-slice import edges / total internal import edges.
+- Global Variable Access Count = module-global refs + writes inside callable bodies.
+- Loose Code Blocks = top-level executable calls/control blocks.
+- Mixed-Responsibility Functions = callable spans >=25 lines touching >=3 responsibility categories.
+- Lack of Encapsulation Score = 100 * [0.35*cross_ratio + 0.25*global_ratio + 0.20*loose_ratio + 0.20*mixed_ratio].
+
+## Before Encapsulation
+- Coupling Count: 106
+- Cohesion Score: 0.483
+- Global Variable Access Count: 150
+- Lack of Encapsulation Score: 46.41
+- Number of Loose Code Blocks: 77
+- Number of Mixed-Responsibility Functions: 10
+
+## After Proposed Encapsulation (Estimated)
+- Coupling reduced to: 58
+- Cohesion improved to: 0.703
+- Global accesses reduced to: 60
+- Lack of Encapsulation Score reduced to: 15.38
+- Lack of encapsulation reduced by: 66.9%
+- Loose code blocks reduced to: 8
+- Mixed-responsibility functions reduced to: 4
+- Module boundaries improved by: 45.3%
+
+## Supporting Counts
+- Files scanned: 78
+- LOC scanned: 9817
+- Callable units: 461
+- Internal edges: 205
+- Intra-slice edges: 99
+- Cross-slice edges: 106
+
+## High-Risk Hotspots
+- httpie/core.py:32 raw_main (CC=40, span=112)
+- httpie/core.py:170 program (CC=28, span=98)
+- httpie/cli/argparser.py:282 _process_auth (CC=24, span=74)
+- httpie/client.py:43 collect_messages (CC=21, span=98)
+- httpie/output/formatters/colors.py:142 get_lexer (CC=17, span=53)
+- httpie/cli/nested_json/interpret.py:30 interpret (CC=16, span=75)
+- httpie/cli/nested_json/parse.py:23 parse (CC=15, span=102)
+- httpie/cli/nested_json/parse.py:127 tokenize (CC=12, span=52)
+- httpie/client.py:325 make_request_kwargs (CC=12, span=50)
+- httpie/cli/argparser.py:448 _parse_items (CC=12, span=43)
+- httpie/output/ui/rich_help.py:128 to_help_message (CC=11, span=103)
+- httpie/cli/argtypes.py:202 parse_format_options (CC=11, span=52)
+
+## Mixed-Responsibility Function Set
+- httpie/core.py:32 raw_main (categories=5, span=112, tags=network/filesystem/cli/output_ui/plugins)
+- httpie/cli/argparser.py:282 _process_auth (categories=4, span=74, tags=network/cli/plugins/session_auth)
+- httpie/manager/tasks/plugins.py:60 _install (categories=4, span=44, tags=cli/serialization/output_ui/plugins)
+- httpie/client.py:43 collect_messages (categories=3, span=98, tags=network/cli/session_auth)
+- httpie/core.py:170 program (categories=3, span=98, tags=network/cli/output_ui)
+- httpie/client.py:325 make_request_kwargs (categories=3, span=50, tags=cli/serialization/session_auth)
+- httpie/manager/tasks/plugins.py:148 _uninstall (categories=3, span=35, tags=filesystem/output_ui/plugins)
+- httpie/manager/tasks/sessions.py:30 upgrade_session (categories=3, span=31, tags=cli/output_ui/session_auth)
+- httpie/client.py:156 build_requests_session (categories=3, span=29, tags=network/plugins/session_auth)
+- httpie/internal/update_warnings.py:107 _get_update_status (categories=3, span=27, tags=filesystem/serialization/output_ui)
+
+## Reproducibility Notes
+- Baseline metrics are computed strictly from httpie/**/*.py.
+- After-values are explicit estimates tied to encapsulation boundaries, not code mutations.

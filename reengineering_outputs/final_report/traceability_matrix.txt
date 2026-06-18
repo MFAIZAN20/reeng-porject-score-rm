@@ -1,0 +1,27 @@
+SCORE/RM Final Traceability Matrix
+Generated: 2026-05-09
+
+ID | Status | Source Occurrences
+---|---|---
+CAUS-CLI-21 | PASS | src/config.rs;src/utils.rs;src/items.rs;src/cli.rs
+CAUS-CLI-22 | PASS | src/items.rs;src/cli.rs
+CAUS-CLI-25 | PASS | src/items.rs;src/cli.rs
+CAUS-CORERUNTIM-01 | PASS | src/utils.rs;src/response.rs;src/main.rs;src/request.rs
+CAUS-CORERUNTIM-02 | PASS | src/main.rs
+CAUS-CORERUNTIM-03 | PASS | src/utils.rs;src/request.rs;src/main.rs
+CAUS-CORERUNTIM-04 | PASS | src/config.rs;src/utils.rs;src/main.rs
+CAUS-CORERUNTIM-05 | PASS | src/main.rs;src/request.rs;src/response.rs
+CAUS-INTERNAL-51 | PASS | src/errors.rs;src/main.rs
+CAUS-INTERNAL-52 | PASS | src/main.rs
+CAUS-INTERNAL-55 | PASS | src/main.rs;src/errors.rs
+CAUS-OUTPUT-11 | PASS | src/utils.rs
+CAUS-OUTPUT-12 | PASS | src/format/json.rs
+CAUS-OUTPUT-13 | PASS | src/request.rs
+CAUS-OUTPUT-15 | PASS | src/format/xml.rs
+CAUS-PLUGINMGMT-31 | PASS | src/cli.rs;src/auth/mod.rs
+CAUS-PLUGINMGMT-32 | PASS | src/auth/mod.rs
+CAUS-PLUGINMGMT-33 | PASS | src/auth/mod.rs
+CAUS-PLUGINMGMT-35 | PASS | src/cli.rs;src/auth/mod.rs
+CAUS-SESSIONAUT-41 | PASS | src/sessions.rs;src/auth/basic.rs;src/auth/mod.rs;src/auth/bearer.rs;src/auth/digest.rs
+CAUS-SESSIONAUT-42 | PASS | src/auth/digest.rs;src/auth/bearer.rs;src/auth/basic.rs;src/auth/mod.rs
+CAUS-SESSIONAUT-45 | PASS | src/sessions.rs;src/auth/mod.rs
